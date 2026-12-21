@@ -1,12 +1,172 @@
 {
-  "paquetes": [
-    {
-      "nombre": "Sudamérica",
-      "archivo": "sudamerica.json",
-      "bytes": 2122891,
-      "clubes": 352,
-      "paises": 10,
-      "actualizado": "2026-12-21"
-    }
-  ]
+ "paquetes": [
+  {
+   "nombre": "Sudamérica",
+   "archivo": "sudamerica.json",
+   "bytes": 2125127,
+   "clubes": 352,
+   "paises": 10,
+   "actualizado": "2026-12-22"
+  },
+  {
+   "nombre": "Europa",
+   "archivo": "europa.json",
+   "bytes": 2303065,
+   "clubes": 368,
+   "paises": 14,
+   "actualizado": "2026-12-22",
+   "muro": [
+    [
+     "#ffffff",
+     "#febe10",
+     "l"
+    ],
+    [
+     "#a50044",
+     "#004d98",
+     "f"
+    ],
+    [
+     "#98c6eb",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#c8102e",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#ff0000",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#0000cc",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#e2001a",
+     "#000000",
+     "f"
+    ],
+    [
+     "#0b4ea2",
+     "#000000",
+     "f"
+    ],
+    [
+     "#000000",
+     "#ffffff",
+     "f"
+    ],
+    [
+     "#f00000",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#14349b",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#ff0000",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#cb3524",
+     "#ffffff",
+     "f"
+    ],
+    [
+     "#ffe300",
+     "#000000",
+     "l"
+    ],
+    [
+     "#12a0d7",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#ffffff",
+     "#d2122e",
+     "l"
+    ],
+    [
+     "#fe0000",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#0122eb",
+     "#ffffff",
+     "f"
+    ],
+    [
+     "#008057",
+     "#ffffff",
+     "h"
+    ],
+    [
+     "#ffffff",
+     "#018749",
+     "h"
+    ],
+    [
+     "#1b458f",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#a90432",
+     "#fdb912",
+     "m"
+    ],
+    [
+     "#ffed00",
+     "#002d72",
+     "f"
+    ],
+    [
+     "#e30613",
+     "#ffffff",
+     "f"
+    ],
+    [
+     "#ffffff",
+     "#aebbed",
+     "l"
+    ],
+    [
+     "#980729",
+     "#f2a900",
+     "l"
+    ],
+    [
+     "#88bff7",
+     "#ffffff",
+     "l"
+    ],
+    [
+     "#ffffff",
+     "#132257",
+     "l"
+    ],
+    [
+     "#ff0000",
+     "#ffffff",
+     "f"
+    ],
+    [
+     "#0bb363",
+     "#ffffff",
+     "f"
+    ]
+   ]
+  }
+ ]
 }
