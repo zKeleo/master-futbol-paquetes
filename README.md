@@ -2,6 +2,10 @@
 
 Paquetes de datos para el juego [Master Fútbol](https://zkeleo.github.io/master-futbol/). El juego los baja con un toque al empezar una partida.
 
-- `sudamerica.json`: las ligas de los diez países de Conmebol, con los escudos adentro del archivo.
+- `sudamerica.json`: el paquete que baja el juego. Las ligas y copas de los diez países de Conmebol, con escudos, estadios e historia de cada club.
+- `paquetes.json`: la lista que lee el juego (nombre, peso y cantidad de clubes).
+- `para-armar.json`: copia de trabajo para la página que baja los escudos que faltan. No se usa en el juego.
+
+Datos: Wikipedia (CC BY-SA 4.0), temporada 2026.
 
 Los nombres y escudos pertenecen a sus clubes. Este repositorio es un proyecto de aficionados, sin relación con los clubes ni con las federaciones.

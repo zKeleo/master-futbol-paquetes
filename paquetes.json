@@ -1,0 +1,12 @@
+{
+  "paquetes": [
+    {
+      "nombre": "Sudamérica",
+      "archivo": "sudamerica.json",
+      "bytes": 1503152,
+      "clubes": 352,
+      "paises": 10,
+      "actualizado": "2026-12-21"
+    }
+  ]
+}
