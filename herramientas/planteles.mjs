@@ -126,8 +126,9 @@ async function wikidata(){
 }
 // cuánta gente leyó la ficha de cada jugador en los últimos tres meses: es la mejor señal pública de quién está de moda
 async function vistas(F){
-  const V=new Map(),d=new Date(),mes=n=>new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+n,1)).toISOString().slice(0,10).replace(/-/g,''),ks=[...F.keys()].filter(k=>F.get(k));let n=0,mal=0;
-  const uno=async()=>{while(ks.length){const k=ks.pop(),w=k.slice(0,2),t=k.slice(3);for(let i=0;i<4;i++){
+  const V=new Map(),d=new Date(),mes=n=>new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+n,1)).toISOString().slice(0,10).replace(/-/g,''),peso=k=>{const f=F.get(k),s=f.s||[0,0],q=f.k||[0,0];return s[0]*6+q[0]+q[1]*1.5+(f.sj||0)*3;},ks=[...F.keys()].filter(k=>F.get(k)).sort((a,b)=>peso(a)-peso(b)),hasta=Date.now()+35*60e3;let n=0,mal=0; // primero los que más importan; a los 35 minutos corta con lo que haya
+  dice(`vistas: hay ${ks.length} para pedir`);
+  const uno=async()=>{while(ks.length&&Date.now()<hasta){const k=ks.pop(),w=k.slice(0,2),t=k.slice(3);for(let i=0;i<4;i++){
       try{pedidos++;const r=await fetch(`https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/${w}.wikipedia/all-access/user/${encodeURIComponent(t.replace(/ /g,'_'))}/monthly/${mes(-3)}/${mes(0)}`,{headers:{'user-agent':UA},signal:AbortSignal.timeout(30000)});
         if(r.status===404)break;if(!r.ok){await espera(r.status===429?8000*(i+1):2000);if(i===3)mal++;continue;}
         const j=await r.json();V.set(k,(j.items||[]).reduce((a,b)=>a+b.views,0));break;}catch(e){await espera(1500);if(i===3)mal++;}}
