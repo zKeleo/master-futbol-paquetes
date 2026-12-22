@@ -1,144 +1,554 @@
-0s 66 clubes
-151s Listo: 62 de 66 clubes, 1762 jugadores, 1592 con nacimiento (0 por Wikidata, 374 por el artículo en español), 286 pedidos
+0s 1634 clubes
+9s clubes en: 240 de 1607
+17s clubes en: 480 de 1607
+25s clubes en: 720 de 1607
+33s clubes en: 960 de 1607
+40s clubes en: 1200 de 1607
+47s clubes en: 1440 de 1607
+59s clubes en: 240 de 781
+66s clubes en: 480 de 781
+73s clubes en: 720 de 781
+83s clubes es: 240 de 615
+90s clubes es: 480 de 615
+121s busco los que faltan en: 50 de 394
+150s busco los que faltan en: 100 de 394
+176s busco los que faltan en: 150 de 394
+202s busco los que faltan en: 200 de 394
+228s busco los que faltan en: 250 de 394
+254s busco los que faltan en: 300 de 394
+278s busco los que faltan en: 350 de 394
+330s busco los que faltan es: 50 de 223
+354s busco los que faltan es: 100 de 223
+376s busco los que faltan es: 150 de 223
+397s busco los que faltan es: 200 de 223
+425s artículos en español: 240 de 1191
+434s artículos en español: 480 de 1191
+441s artículos en español: 720 de 1191
+449s artículos en español: 960 de 1191
+483s jugadores en: 2500 de 24180
+510s jugadores en: 5000 de 24180
+536s jugadores en: 7500 de 24180
+562s jugadores en: 10000 de 24180
+589s jugadores en: 12500 de 24180
+616s jugadores en: 15000 de 24180
+641s jugadores en: 17500 de 24180
+664s jugadores en: 20000 de 24180
+689s jugadores en: 22500 de 24180
+728s jugadores es: 2500 de 7477
+749s jugadores es: 5000 de 7477
+770s vistas: hay 20239 para pedir
+1512s vistas: 2500, sin dato 0
+2253s vistas: 5000, sin dato 0
+2890s vistas: 7014 listas, 0 fallaron
+2890s Listo: 1497 de 1634 clubes, 43061 jugadores, 33167 con nacimiento (0 por Wikidata, 4734 por el artículo en español), 9571 pedidos
 
 URU: 26/30 clubes, 739 jugadores, 610 con nacimiento. Faltan: Colón (0, Colón F.C.), Uruguay Montevideo (0, Uruguay Montevideo), Huracán (0, Huracán F.C.), Oriental (0, Club Oriental de Fútbol)
+ARG: 66/66 clubes, 1921 jugadores, 1676 con nacimiento
+BRA: 40/40 clubes, 1217 jugadores, 1065 con nacimiento
+PAR: 20/28 clubes, 676 jugadores, 473 con nacimiento. Faltan: 12 de Junio (sin artículo), Paraguarí AC (0, Paraguarí Atlético Club), Independiente CG (0, Independiente FBC), Benjamín Aceval (0, Club Dr. Benjamín Aceval), Fernando de la Mora (14, Club Fernando de la Mora), 3 de Noviembre (0, Club 3 de Noviembre), Guaireña (0, Guaireña F.C.), Encarnación FC (14, Encarnación F.C.)
+CHI: 32/32 clubes, 999 jugadores, 948 con nacimiento
+COL: 35/36 clubes, 1032 jugadores, 817 con nacimiento. Faltan: Jaguares (14, Jaguares de Córdoba)
+ECU: 26/28 clubes, 685 jugadores, 605 con nacimiento. Faltan: Atlético Rojiblanco (sin artículo), San Antonio (sin artículo)
+PER: 33/35 clubes, 876 jugadores, 709 con nacimiento. Faltan: Santos de Nasca (sin artículo), CNI (0, Institución Deportiva Colegio Nacional de Iquitos)
+BOL: 19/29 clubes, 611 jugadores, 569 con nacimiento. Faltan: San Juan FC (0, Integración del Norte San Juan Fútbol Club), San Martín de Yacuiba (sin artículo), Virginia (sin artículo), Atlético Independiente (sin artículo), 26 de Febrero (sin artículo), EM Huanuni (0, Club Empresa Minera Huanuni), Deportivo Tigres (sin artículo), Primero de Mayo (sin artículo), Tiquipaya FC (sin artículo), Ciudad Nueva Santa Cruz (sin artículo)
+VEN: 26/28 clubes, 726 jugadores, 572 con nacimiento. Faltan: Bolívar (sin artículo), Academia Puerto Cabello B (sin artículo)
+ENG: 44/44 clubes, 1260 jugadores, 1252 con nacimiento
+ESP: 42/42 clubes, 1109 jugadores, 1107 con nacimiento
+ITA: 40/40 clubes, 1149 jugadores, 1143 con nacimiento
 GER: 36/36 clubes, 1023 jugadores, 982 con nacimiento
+FRA: 36/36 clubes, 979 jugadores, 867 con nacimiento
+POR: 36/36 clubes, 1067 jugadores, 834 con nacimiento
+NED: 38/38 clubes, 1072 jugadores, 888 con nacimiento
+BEL: 33/33 clubes, 951 jugadores, 783 con nacimiento
+TUR: 38/38 clubes, 1112 jugadores, 831 con nacimiento
+SCO: 22/22 clubes, 578 jugadores, 491 con nacimiento
+GRE: 30/30 clubes, 938 jugadores, 697 con nacimiento
+SUI: 22/22 clubes, 626 jugadores, 471 con nacimiento
+AUT: 28/28 clubes, 749 jugadores, 486 con nacimiento
+DEN: 24/24 clubes, 639 jugadores, 462 con nacimiento
+NOR: 16/16 clubes, 435 jugadores, 389 con nacimiento
+SWE: 16/16 clubes, 433 jugadores, 413 con nacimiento
+POL: 18/18 clubes, 539 jugadores, 443 con nacimiento
+CZE: 16/16 clubes, 468 jugadores, 406 con nacimiento
+CRO: 10/10 clubes, 274 jugadores, 198 con nacimiento
+SRB: 14/14 clubes, 438 jugadores, 358 con nacimiento
+UKR: 15/16 clubes, 412 jugadores, 385 con nacimiento. Faltan: Bukovyna (0, FSC Bukovyna Chernivtsi)
+ROU: 16/16 clubes, 449 jugadores, 414 con nacimiento
+SVK: 1/1 clubes, 30 jugadores, 30 con nacimiento
+AZE: 1/1 clubes, 29 jugadores, 29 con nacimiento
+HUN: 1/1 clubes, 35 jugadores, 35 con nacimiento
+SVN: 1/1 clubes, 31 jugadores, 31 con nacimiento
+CYP: 2/2 clubes, 52 jugadores, 48 con nacimiento
+ISR: 1/1 clubes, 27 jugadores, 27 con nacimiento
+BUL: 2/2 clubes, 54 jugadores, 54 con nacimiento
+ARM: 1/1 clubes, 30 jugadores, 22 con nacimiento
+FIN: 1/1 clubes, 31 jugadores, 31 con nacimiento
+GIB: 1/1 clubes, 26 jugadores, 18 con nacimiento
+BIH: 1/1 clubes, 34 jugadores, 34 con nacimiento
+KAZ: 1/1 clubes, 27 jugadores, 27 con nacimiento
+LVA: 1/1 clubes, 27 jugadores, 27 con nacimiento
+AND: 1/1 clubes, 27 jugadores, 24 con nacimiento
+LTU: 1/1 clubes, 27 jugadores, 24 con nacimiento
+GEO: 1/1 clubes, 31 jugadores, 20 con nacimiento
+ALB: 1/1 clubes, 28 jugadores, 20 con nacimiento
+MEX: 34/34 clubes, 891 jugadores, 857 con nacimiento
+USA: 52/52 clubes, 1393 jugadores, 1278 con nacimiento
+CAN: 11/11 clubes, 287 jugadores, 277 con nacimiento
+CRC: 9/10 clubes, 240 jugadores, 217 con nacimiento. Faltan: Inter San Carlos (sin artículo)
+GUA: 10/12 clubes, 276 jugadores, 242 con nacimiento. Faltan: Cobán Imperial (7, Club Deportivo Cobán Imperial), San Pedro (sin artículo)
+HON: 11/12 clubes, 300 jugadores, 268 con nacimiento. Faltan: Lobos UPNFM (sin artículo)
+SLV: 12/12 clubes, 281 jugadores, 178 con nacimiento
+PAN: 11/12 clubes, 267 jugadores, 205 con nacimiento. Faltan: Unión Coclé (0, Unión Coclé Fútbol Club)
+NCA: 9/10 clubes, 220 jugadores, 41 con nacimiento. Faltan: Walter Ferretti (0, Club Deportivo Walter Ferretti)
+JAM: 10/14 clubes, 262 jugadores, 68 con nacimiento. Faltan: Racing United (0, Jamaica Premier League), Chapelton Maroons (sin artículo), Treasure Beach (0, Treasure Beach F.C.), Tru-Juice (sin artículo)
+BLZ: 1/1 clubes, 32 jugadores, 6 con nacimiento
+DOM: 2/3 clubes, 53 jugadores, 1 con nacimiento. Faltan: Delfines del Este (0, Delfines del Este Fútbol Club)
+HAI: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Violette (0, Violette Athletic Club)
+SUR: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Broki (sin artículo)
+TRI: 1/2 clubes, 28 jugadores, 1 con nacimiento. Faltan: Defence Force (0, Defence Force F.C.)
+KSA: 36/36 clubes, 1106 jugadores, 627 con nacimiento
+JPN: 40/40 clubes, 1392 jugadores, 1108 con nacimiento
+KOR: 29/29 clubes, 1023 jugadores, 621 con nacimiento
+AUS: 11/11 clubes, 308 jugadores, 238 con nacimiento
+NZL: 9/14 clubes, 229 jugadores, 113 con nacimiento. Faltan: Birkenhead United (0, Birkenhead United AFC), Cashmere Technical (0, Cashmere Technical FC), Miramar Rangers (0, Miramar Rangers AFC), Auckland FC Reserves (sin artículo), Ferrymead Bays (0, Ferrymead Bays FC)
+CHN: 16/16 clubes, 503 jugadores, 484 con nacimiento
+QAT: 12/12 clubes, 344 jugadores, 258 con nacimiento
+UAE: 14/14 clubes, 466 jugadores, 300 con nacimiento
+IRN: 18/18 clubes, 528 jugadores, 246 con nacimiento
+UZB: 16/16 clubes, 401 jugadores, 343 con nacimiento
+THA: 16/16 clubes, 484 jugadores, 316 con nacimiento
+IND: 13/13 clubes, 363 jugadores, 283 con nacimiento
+IRQ: 2/2 clubes, 48 jugadores, 35 con nacimiento
+JOR: 2/2 clubes, 63 jugadores, 53 con nacimiento
+MAS: 2/2 clubes, 73 jugadores, 68 con nacimiento
+VIE: 2/2 clubes, 58 jugadores, 26 con nacimiento
+BHR: 1/2 clubes, 29 jugadores, 19 con nacimiento. Faltan: Al-Khaldiya (0, Al-Khaldiya SC)
+OMA: 1/2 clubes, 20 jugadores, 2 con nacimiento. Faltan: Al-Nahda (0, Al-Nahda Club)
+KUW: 3/3 clubes, 81 jugadores, 32 con nacimiento
+TKM: 2/2 clubes, 69 jugadores, 12 con nacimiento
+IDN: 2/2 clubes, 65 jugadores, 46 con nacimiento
+SGP: 2/2 clubes, 53 jugadores, 46 con nacimiento
+HKG: 2/2 clubes, 56 jugadores, 31 con nacimiento
+CAM: 2/2 clubes, 65 jugadores, 47 con nacimiento
+LBN: 2/2 clubes, 57 jugadores, 14 con nacimiento
+TJK: 1/2 clubes, 21 jugadores, 21 con nacimiento. Faltan: Regar-TadAZ (sin artículo)
+SYR: 0/2 clubes, 0 jugadores, 0 con nacimiento. Faltan: Al-Ittihad Ahli (sin artículo), Homs Al-Fidaa (0, Homs Al Fidaa SC)
+BAN: 1/1 clubes, 31 jugadores, 10 con nacimiento
+BHU: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Paro (0, Paro FC)
+PHI: 1/1 clubes, 23 jugadores, 1 con nacimiento
+MYA: 2/2 clubes, 63 jugadores, 21 con nacimiento
+TPE: 1/2 clubes, 25 jugadores, 0 con nacimiento. Faltan: Hang Yuan (sin artículo)
+BRU: 1/1 clubes, 25 jugadores, 0 con nacimiento
+FIJ: 1/2 clubes, 22 jugadores, 21 con nacimiento. Faltan: Bula FC (sin artículo)
+PNG: 1/2 clubes, 17 jugadores, 2 con nacimiento. Faltan: PNG Hekari (sin artículo)
+SOL: 1/2 clubes, 24 jugadores, 0 con nacimiento. Faltan: Solomon Kings (sin artículo)
+TAH: 2/2 clubes, 42 jugadores, 21 con nacimiento
+VAN: 2/2 clubes, 47 jugadores, 17 con nacimiento
+NCL: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Tiga Sport (sin artículo)
+ASA: 1/1 clubes, 17 jugadores, 4 con nacimiento
+COK: 1/1 clubes, 18 jugadores, 2 con nacimiento
+SAM: 1/1 clubes, 18 jugadores, 0 con nacimiento
+TGA: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Nukuhetulu (0, Nukuhetulu FC)
+EGY: 19/20 clubes, 607 jugadores, 352 con nacimiento. Faltan: Abou Qir (13, Abou Qir Fertilizers SC)
+MAR: 11/16 clubes, 305 jugadores, 118 con nacimiento. Faltan: IR Tanger (0, Ittihad Tanger), COD Meknès (0, COD Meknès), RCA Zemamra (0, RCA Zemamra), US Amal Tiznit (sin artículo), WS Témara (sin artículo)
+ALG: 16/16 clubes, 446 jugadores, 171 con nacimiento
+TUN: 14/16 clubes, 393 jugadores, 87 con nacimiento. Faltan: ES Hammam Sousse (0, ES Hammam Sousse), PS Sakiet Eddaïer (0, PS Sakiet Eddaïer)
+RSA: 13/16 clubes, 434 jugadores, 244 con nacimiento. Faltan: Siwelele (0, Siwelele F.C.), Marumo Gallants (0, Marumo Gallants FC), Kruger United (0, Kruger United)
+NGA: 16/20 clubes, 450 jugadores, 22 con nacimiento. Faltan: Ikorodu City (13, Ikorodu City F.C.), Niger Tornadoes (0, Niger Tornadoes F.C.), Warri Wolves (0, Warri Wolves F.C.), Barau (0, Barau F.C.)
+GHA: 8/18 clubes, 211 jugadores, 39 con nacimiento. Faltan: Bibiani Gold Stars (0, Bibiani Gold Stars F.C.), Samartex (0, FC Samartex 1996), Ashanti Gold (sin artículo), Heart of Lions (0, Heart of Lions F.C.), Vision (0, Vision F.C.), Holy Stars (sin artículo), Swedru All Blacks (sin artículo), Young Apostles (sin artículo), Debibi United (sin artículo), Port City (sin artículo)
+CIV: 5/16 clubes, 137 jugadores, 14 con nacimiento. Faltan: Stella Club (0, Stella Club d'Adjamé), CO Korhogo (0, CO Korhogo), Bouaké FC (0, Bouaké FC), FC Mouna (sin artículo), SOFC Abobo (sin artículo), ES Agboville (sin artículo), Zoman FC (sin artículo), US Tchologo (sin artículo), Inova (sin artículo), Yamoussoukro FC (sin artículo), OFC Adiaké (sin artículo)
+SEN: 3/16 clubes, 87 jugadores, 8 con nacimiento. Faltan: Teungueth (0, Teungueth FC), US Gorée (0, Union Sportive Gorée), AS Pikine (0, AS Pikine), Diambars (0, Diambars FC), US Ouakam (0, US Ouakam), La Linguère (0, ASCE La Linguère), Guédiawaye FC (2, Guédiawaye FC), Stade de Mbour (sin artículo), AJEL Rufisque (sin artículo), Wally Daan (sin artículo), Dakar Sacré-Cœur (11, AS Dakar Sacré-Cœur), ASC HLM (0, ASC HLM), Essamaye (sin artículo)
+COD: 2/26 clubes, 72 jugadores, 38 con nacimiento. Faltan: Aigles du Congo (0, Aigles du Congo), Maniema Union (0, AS Maniema Union), Saint-Éloi Lupopo (0, FC Saint-Éloi Lupopo), CS Don Bosco (0, CS Don Bosco), Sanga Balende (0, SM Sanga Balende), AS Simba (0, AS Simba), Lubumbashi Sport (0, Lubumbashi Sport), Dauphins Noirs (sin artículo), AC Rangers (0, Académic Club Rangers), FC Renaissance (0, FC Renaissance du Congo), Céleste FC (sin artículo), MK Étanchéité (sin artículo), Blessing FC (0, Blessing FC), AS Saint-Luc (0, AS Saint-Luc), Anges Verts (sin artículo), CS Manika (sin artículo), AS Malole (sin artículo), FC Tanganyika (sin artículo), New Soger (sin artículo), AS Butras (sin artículo), Étoile du Kivu (sin artículo), New Jak (sin artículo), Étoile du Congo (3, Étoile du Congo), Novakin (sin artículo)
+SDN: 1/1 clubes, 45 jugadores, 0 con nacimiento
+TAN: 4/4 clubes, 100 jugadores, 25 con nacimiento
+ANG: 3/3 clubes, 81 jugadores, 48 con nacimiento
+MTN: 0/1 clubes, 14 jugadores, 14 con nacimiento. Faltan: FC Nouadhibou (14, FC Nouadhibou)
+GUI: 1/1 clubes, 27 jugadores, 14 con nacimiento
+CMR: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Colombe Sportive (0, Colombe Sportive)
+LBY: 1/1 clubes, 34 jugadores, 1 con nacimiento
+MLI: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Real Bamako (0, AS Real Bamako)
+MOZ: 1/1 clubes, 24 jugadores, 0 con nacimiento
+TOG: 1/1 clubes, 28 jugadores, 0 con nacimiento
+ZAM: 1/1 clubes, 31 jugadores, 0 con nacimiento
 
-Años: {"2020":1,"2024":3,"2025":4,"2026":54,"2027":1,"?":3}
+Años: {"2012":3,"2013":2,"2014":3,"2015":4,"2016":2,"2017":1,"2018":1,"2019":3,"2020":6,"2021":5,"2022":14,"2023":19,"2024":37,"2025":104,"2026":1224,"2027":59,"?":147}
 
 Nombre distinto:
+ARG Estudiantes de Río Cuarto -> Asociación Atlética Estudiantes
+ARG San Martín de San Juan -> Atlético Club San Martín
+ARG Estudiantes de Caseros -> Club Atlético Estudiantes
+BRA América Mineiro -> América Futebol Clube (MG)
+BRA CRB -> Clube de Regatas Brasil
+BRA Botafogo-SP -> Botafogo Futebol Clube (Ribeirão Preto)
+PAR General Caballero JLM -> Club General Caballero (J. León Mallorquín)
+COL Fortaleza CEIF -> Fortaleza F.C.
+COL Alianza FC -> Alianza Valledupar F.C.
+ECU Barcelona SC -> Barcelona S.C.
+PER ADT -> Asociación Deportiva Tarma
+PER UTC -> Universidad Técnica de Cajamarca
+BOL Universitario de Vinto -> Fútbol Club Universitario
+BOL ABB -> Academia del Balompié Boliviano
+PAR Paraguarí AC -> Paraguarí Atlético Club
+PAR Independiente CG -> Independiente FBC
+PAR Encarnación FC -> Encarnación F.C.
+COL Bogotá F. C. -> Bogotá Fútbol Club
+COL Atlético F. C. -> Atlético Fútbol Club
+ECU Independiente Juniors -> Independiente del Valle
+PER ADA Jaén -> Asociación Deportiva Agropecuaria
+PER Sport Huancayo II -> Sport Huancayo
+PER Comerciantes FC -> Asociación Deportiva Comerciantes Fútbol Club
+PER CNI -> Institución Deportiva Colegio Nacional de Iquitos
+BOL San Juan FC -> Integración del Norte San Juan Fútbol Club
 GER Augsburgo -> FC Augsburg
 GER Colonia -> 1. FC Köln
 GER Hertha Berlín -> Hertha BSC
 GER Wolfsburgo -> VfL Wolfsburg
 GER Magdeburgo -> 1. FC Magdeburg
 GER Núremberg -> 1. FC Nürnberg
+FRA PSG -> Paris Saint-Germain FC
+FRA Marsella -> Olympique de Marseille
+FRA Rennes -> Stade Rennais FC
+FRA Estrasburgo -> RC Strasbourg Alsace
+POR Vitória de Guimarães -> Vitória S.C.
+POR AFS -> AVS Futebol SAD
+POR Lusitânia Lourosa -> Lusitânia F.C.
+BEL Union SG -> Royale Union Saint-Gilloise
+BEL Gent -> K. A. A. Gante
+BEL Mechelen -> KV Malinas
+SCO Hearts -> Heart of Midlothian F.C.
+SCO Inverness CT -> Inverness Caledonian Thistle F.C.
+GRE AEK Atenas -> AEK Athens F.C.
+GRE AEL -> Athlitiki Enosi Larissa F.C.
+SUI Lausanne-Sport -> Football Club Lausana-Sport
+AUT Red Bull Salzburgo -> FC Red Bull Salzburg
+AUT Rapid Viena -> SK Rapid Wien
+AUT LASK -> Linzer Athletik-Sport-Klub
+AUT Austria Viena -> FK Austria Wien
+AUT Austria Viena II -> FK Austria Viena
+AUT Rapid Viena II -> Sportklub Rapid Viena
+AUT Sturm Graz II -> SK Sturm Graz
+DEN Copenhague -> F.C. Copenhagen
+DEN AB -> Akademisk Boldklub
+NOR HamKam -> Hamarkameratene
+POL Legia Varsovia -> Legia Warsaw
+POL Wisła Cracovia -> Wisła Kraków
+POL Wieczysta Cracovia -> Wieczysta Kraków
+CZE Slavia Praga -> SK Slavia Prague
+CZE Sparta Praga -> AC Sparta Prague
+UKR Zorya Luhansk -> FC Zoryá Lugansk
+UKR Chornomorets Odesa -> FC Chornomorets Odessa
+UKR Obolon Kyiv -> FC Obolón-Brovar
+ROU Dinamo Bucarest -> FC Dinamo București
+ROU Rapid Bucarest -> FC Rapid București
+FIN KuPS -> Kuopion Palloseura
+LVA Riga FC -> Riga Football Club
+USA Nashville SC -> Nashville Soccer Club
+GUA Antigua GFC -> Antigua Guatemala Fútbol Club
+HON Génesis PN -> Club Deportivo Génesis Policía Nacional
+PAN Sporting San Miguelito -> Academia de Fútbol Sporting 1989 de Panamá
+JAM Racing United -> Jamaica Premier League
+KSA Al-Hilal -> Al Hilal SFC
+KSA Al-Ittihad -> Al-Ahli Saudi Football Club
+KSA Al-Qadsiah -> Al Qadsiah FC
+KSA Al-Shabab -> Al Shabab Club
+KSA Al-Taawoun -> Al Taawoun FC
+KSA Al-Fateh -> Al Fateh SC
+KSA Al-Faisaly -> Al Faisaly FC
+KSA Al-Raed -> Al Raed S.FC
+KSA Al-Wehda -> Al Wehda FC
+KSA Al-Adalah -> Al Adalah Club
+QAT Al-Duhail -> Al Duhail SC
+QAT Al-Ahli -> Al Ahli Sports Club
+QAT Al-Shahaniya -> Al Shahaniya SC
+UAE Al-Ain -> Al Ain FC
+UAE Al-Wasl -> Al Wasl F.C.
+UAE Al-Jazira -> Al Jazira Club
+UAE Al-Dhafra -> Al Dhafra FC
+NZL Wellington Phoenix Reserves -> Wellington Phoenix Football Club
+MAS Johor Darul Ta'zim -> Johor Darul Takzim FC
+VIE Thể Công-Viettel -> Thể Công–Viettel FC
+KUW Al-Kuwait -> Al-Shabab SC (Kuwait)
+KUW Al-Qadsia -> Qadsia SC
+LBN Al-Ansar -> Al Ansar FC
+SYR Homs Al-Fidaa -> Homs Al Fidaa SC
+MAR FUS Rabat -> Fath Union Sport
+MAR MA Tétouan -> Mogreb Atlético Tetuán
+CIV FC San-Pédro -> FC San Pédro
+SEN Jaraaf -> Association Sportive et Culturelle Diaraf
 
 Muestra:
-Sebastián Britos
-| youth_clubs1 = [[Club Atlético Las Delicias]]
-| youth_years1 = –2009
-| years1 = 2010–2011
-| clubs1 = [[C.A. Bella Vista|Bella Vista]]
-| caps1 = 23
-| years2 = 2012
-| clubs2 = [[Montevideo Wanderers F.C.|Montevideo Wanderers]]
-| caps2 = 4
-| years3 = 2012–2013
-| clubs3 = [[Oriente Petrolero]]
-| caps3 = 14
-| years4 = 2013–2015
-| clubs4 = [[Liverpool F.C. (Montevideo)|Liverpool Montevideo]]
-| caps4 = 10
-| years5 = 2015
-| clubs5 = [[Cortuluá]]
-| caps5 = 11
-| years6 = 2015–2017
-| clubs6 = [[C.A. Cerro|CA Cerro]]
-| caps6 = 17
-| years7 = 2017
-| clubs7 = → [[El Tanque Sisley|Tanque Sisley]] <small>(loan)</small>
-| caps7 = 16
-| years8 = 2018–2019
-| clubs8 = [[Juventud de Las Piedras|Juventud]]
-| caps8 = 41
-| years9 = 2019–2020
-| clubs9 = [[Atlante F.C.|Atlante]]
-| caps9 = 9
-| years10 = 2020
-| clubs10 = [[Rocha F.C.]]
-| caps10 = 0
-| years11 = 2020
-| clubs11 = [[Central Español]]
-| caps11 = 7
-| years12 = 2021–2023
-| clubs12 = [[Liverpool F.C. (Montevideo)|Liverpool]]
-| caps12 = 73
-| years13 = 2024–2025
-| clubs13 = [[Universitario de Deportes]]
-| caps13 = 59
-| years14 = 2026-
-| clubs14 = [[Peñarol]]
-| caps14 = 5
-| national_years1 = 
-| national_team1 = 
-| national_caps1 = 
-| national_goals1 = 
-| national_team_update = 
-Germán Pezzella
-| youth_years1 = 
-| youth_clubs1 = Kilómetro Cinco
-| youth_years2 = 
-| youth_clubs2 = Juventud Unida
-| youth_years3 = 2000–2005
-| youth_clubs3 = [[Club Olimpo|Olimpo]]
-| youth_years4 = 2005–2011
-| youth_clubs4 = [[Club Atlético River Plate|River Plate]]
-| years1 = 2011–2015
-| clubs1 = [[Club Atlético River Plate|River Plate]]
-| caps1 = 43
-| years2 = 2015–2018
-| clubs2 = [[Real Betis|Betis]]
-| caps2 = 61
-| years3 = 2017–2018
-| clubs3 = → [[ACF Fiorentina|Fiorentina]] (loan)
-| caps3 = 34
-| years4 = 2018–2021
-| clubs4 = [[ACF Fiorentina|Fiorentina]]
-| caps4 = 97
-| years5 = 2021–2024
-| clubs5 = [[Real Betis|Betis]]
-| caps5 = 86
-| years6 = 2024–2026
-| clubs6 = [[Club Atlético River Plate|River Plate]]
-| caps6 = 31
-| years7 = 2026–
-| clubs7 = [[Peñarol]]
-| caps7 = 11
-| national_years1 = 2009–2011
-| national_team1 = [[Argentina national under-20 football team|Argentina U20]]
-| national_caps1 = 15
-| national_goals1 = 0
-| national_years2 = 2011
-| national_team2 = [[Argentina national under-23 football team|Argentina U23]]
-| national_caps2 = 5
-| national_goals2 = 2
-| national_years3 = 2017–2024
-| national_team3 = [[Argentina national football team|Argentina]]
-| national_caps3 = 42
-| national_goals3 = 3
-| national_team_update = 10 October 2024 (UTC)
-'''Germán Alejo Pezzella''' ({{IPA|es|xeɾˈman aˈlexo peˈsela}}; born 27 June 1991) is an Argentine professional [[Association football|footballer]] who plays as a [[centre-back]] for [[Liga AUF Uruguaya|Uruguayan Primera División]] club [[Pe
-Eric Remedi
-| youth_years1 = 
-| youth_clubs1 = Palermo de Paraná
-| youth_years2 = 
-| youth_clubs2 = Belgrano de Paraná
-| youth_years3 = 
-| youth_clubs3 = [[Club Atlético Banfield|Banfield]]
-| years1 = 2015–2018
-| clubs1 = [[Club Atlético Banfield|Banfield]]
-| caps1 = 55
-| years2 = 2018–2021
-| clubs2 = [[Atlanta United FC|Atlanta United]]
-| caps2 = 59
-| years3 = 2021–2022
-| clubs3 = [[San Jose Earthquakes]]
-| caps3 = 54
-| years4 = 2023
-| clubs4 = [[Club Atlético Banfield|Banfield]]
-| caps4 = 38
-| years5 = 2024
-| clubs5 = [[San Lorenzo de Almagro|San Lorenzo]]
-| caps5 = 25
-| years6 = 2025–
-| clubs6 = [[Peñarol]]
-| caps6 = 25
-| national_years1 = 
-| national_team1 = 
-| national_caps1 = 
-| national_goals1 = 
-| national_team_update = 
+## Juan Giménez
+ort description|Argentine comic book artist (1943–2020)}}
+{{Infobox comics creator
+| image = Juan Giménez, dibuixant de còmic (2006).jpg
+| image_size = 
+| caption = Giménez in 2006
+| birth_name =
+| birth_date = {{birth date|df=yes|1943|11|26}}
+| birth_place = [[Mendoza, Argentina]]
+| death_date = {{death date and age|d
+## Alan Núñez
+Núñez|Duarte|lang=Spanish}}
+{{No sigcov|date=March 2025}}
+{{Infobox footballer
+| name = Alan Núñez
+| full_name = Alan Herminio Núñez Duarte
+| birth_date = October 1, 2004
+| birth_place = [[Luque]], [[Paraguay]]
+| height = 1.78 m
+| position = [[Right-back]]
+| current_club = [[Argentinos Juniors]]<br>(on loan from [[Cerr
+## Yaqub
+ew of Jacob}}
+{{redirect2|Yaqub|Yacoub|other uses|Yakub}}
+{{Infobox religious biography
+| religion         = [[Islam]]
+| honorific_prefix = [[Prophets and messengers in Islam|Prophet]]
+| name             = Ya'qub
+| native_name      = يعقوب <br>[[Jacob]]
+| native_name_lang = ar
+| honorific_suffix = [[Islamic honorifics|
+## Rodrigo Castro
+immer (born 1978)}}
+{{Use dmy dates|date=September 2021}}
+{{Infobox swimmer
+| name = Rodrigo Castro
+| image = 
+| image_size = 200px
+| caption = 
+| full_name = Rodrigo Octávio Coelho da Rocha e Castro 
+| nickname = 
+| nationality = {{BRA}}
+| birth_date = {{birth date and age|df=yes|1978|12|21}}
+| birth_place = [[Belo Ho
+## Gustavo Caballero
+ 2024}}
+{{Fnh|Caballero|González|lang=Hispanic American}}
+{{Infobox footballer
+| name = Gustavo Caballero
+| image = Gustavo Caballero France v Paraguay 4 July 2026-154 (cropped).jpg
+| caption = Caballero with [[Paraguay national football team|Paraguay]] in 2026
+| full_name = Gustavo Rubén Caballero González
+| birth_dat
+## Víctor Cabañas
+cription|Paraguayan professional footballer (born 2003)}}
+{{Infobox footballer
+| name = Víctor Cabañas
+| full_name = Víctor Ramón Cabañas
+| birth_date = {{birth date and age|2003|02|13|df=y}}
+| birth_place = United States
+| height = 1.75 m
+| position = [[Right-back]]
+| current_club = [[Cerro Porteño]]
+| club_number = 3
+## Johan García
+wimmer (born 1982)}}
+{{Use dmy dates|date=November 2022}}
+{{Infobox swimmer
+| name           = 
+| image          = 
+| image_size     = 
+| alt            = 
+| caption        = 
+| birth_name     = 
+| full_name      = 
+| nickname       = 
+| nationality    = 
+| national_team  = 
+| birth_date     = {{Birth date and age|1982
+## Nicolas Aguirre
+{{short description|Argentine basketball player}}
+{{Infobox basketball biography
+| name = Nicolás Aguirre
+| image = Nicolás Aguirre 2019.jpeg
+| caption = Aguirre with San Lorenzo in 2019
+| number = 7
+| position = [[Point guard]] / [[shooting guard]]
+| height_ft = 6
+| height_in = 3
+| weight_lb = 185
+| team = Fla
+## Rosario Central
+io Central Station}}
+{{use dmy dates|date=November 2024}}
+{{Infobox football club
+| name = Rosario Central
+| current = 2026 Rosario Central season
+| image = Rosario Central logo.svg
+| image_size = 175px
+| full_name = Club Atlético Rosario Central
+| nickname = '' Canalla<br> Los Guerreros''
+| founded = {{Start date and 
+## Jorge Ayala
+ort description|Colombian-American gangster (born 1957)}}
+{{Infobox person
+| name            = Jorge "Rivi" Ayala
+| image           = Jorge „Rivi“ Ayala.png
+| caption         = Mugshot of Rivi, 1985
+| birth_name      = <!-- only use if different from name -->
+| birth_date      = {{Birth date and age|1964|09|6|df=y}}<re
+## Antonio Russo
+}}
+{{For|the football player|Antonio Russo (footballer)}}
+{{Infobox person
+| name                  = Antonio Russo
+| image                 = Antonio Russo.jpg
+| birth_name             =
+| birth_date             = {{Birth date|1960|6|3|df=y}}
+| birth_place            = [[Francavilla al Mare]], [[Italy]]
+| death_date    
+## Nicola Pietrangeli
+ember 2021}}
+{{More citations needed|date=December 2025}}
+{{Infobox tennis biography
+|name                  = Nicola Pietrangeli
+|image                 = Nicola Pietrangeli cropped.jpg
+|caption               = Pietrangeli in 1996
+|country               = {{ITA}}
+|full_name             = Nicola Chirinsky Pietrangeli
+|bi
+## Lars Gindorf
+{{Short description|German footballer}}
+{{Infobox footballer
+| name = Lars Gindorf
+| full_name = Lars Timo Gindorf
+| image = 
+| birth_date = {{Birth date and age|df=yes|2001|8|13}}
+| birth_place = [[Wadgassen]], Germany
+| height = 1.81 m<ref>{{WorldFootball.net}}</ref>
+| position = [[Midfielder]]
+| cu
+## Nosa Edward Obaretin
+footballer (born 2003)}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox footballer
+| name = Nosa Edward Obaretin
+| birth_date = {{birth date and age|2003|1|26|df=y}}
+| birth_place = [[Forlì]], Italy
+| height = 1.93 m
+| position = {{hlist|[[Centre back]]|[[left back]]}}
+| current_club = [[FC Lorient|Lorient]]<br>(on loan fr
+## Bjarn Zorgdrager
+tballer (born 2004)}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox footballer
+| birth_date = {{birth date and age|2004|4|13|df=y}}
+| birth_place = [[Terschelling]], Netherlands
+| position = [[Right back]]
+| current_club = [[RKC Waalwijk]]
+| club_number = 2
+| youth_years1 =
+| youth_clubs1 = SC Terschelling
+| youth_year
+## Luuk Vogels
+baller (born 2003)}}
+{{Use dmy dates|date=February 2026}}
+{{Infobox footballer
+| birth_date = {{birth date and age|2003|7|6|df=y}}
+| height = 6 ft 3 in
+| position = [[Goalkeeper]]
+| current_club = [[RKC Waalwijk]]
+| club_number = 31
+| years1 = 2022–2024
+| clubs1 = [[OJC Rosmalen]]
+| caps1 = 0
+| goals1 = 0
+| years2 = 20
+## Adam Žulevič
+scription|Slovak footballer (born 2007)}}
+{{Football player infobox
+| name = Adam Žulevič
+| full_name = Adam Žulevič
+| image =
+| caption = Žulevič after scoring his debut goal against [[AS Trenčín]]
+| birth_date = {{Birth date and age|2007|9|14|df=yes}}
+| birth_place = [[Medzilaborce]], [[Slovakia]]<ref>https://www.nov
+## David Ungar
+{{short description|American computer scientist}}
+{{Infobox scientist
+| name         = David Ungar
+| other_names  = David Michael Ungar
+| image        = David Ungar.jpg
+| caption      = 
+| birth_date   = 
+| birth_place  =
+| residence    = 
+| citizenship  = American
+| nationality  = 
+| fields       = [[Computer 
+## Ebrima Singhateh
+aller (born 2003)}}
+{{Use dmy dates|date=September 2025}}
+{{Infobox footballer
+| name = Ebrima Singhateh
+| image =
+| caption = Singhateh in 2024
+| birth_date = {{birth date and age|2003|9|10|df=y}}
+| birth_place = Kunkujang Keitaya, Gambia
+| height = 1.86 m
+| position = [[Forward (association football)|Forward]]
+| curr
+## Sahmkou Camara
+aller (born 2003)}}
+{{Use dmy dates|date=September 2025}}
+{{Infobox footballer
+|name = Sahmkou Camara
+|full_name = Sahmkou Diaby Camara
+|birth_date = {{birth date and age|2003|6|10|df=y}}
+|birth_place = France
+|height = 1.93 m
+|position = [[Central defender]]
+|current_club = [[ŠK Slovan Bratislava|Slovan Bratislava]]<b
+## Kenderson Navarro
+aller (born 2002)}}
+{{Use dmy dates|date=September 2025}}
+{{Infobox footballer
+| height = 6'3"
+| position = [[Goalkeeper (association football)|Goalkeeper]]
+| current_club = [[C.S.D. Municipal|Municipal]]
+| club_update = 5 October 2025
+| national_team_update = 5 October 2025
+| birth_date = {{birth date and age|2002|02|
+## Ethan Cox (soccer)
+glish|date=March 2016}}
+{{Use dmy dates|date=March 2016}}
+{{Infobox football club
+| name = Adelaide United
+| image = Adelaide United Football Club logo.svg
+| upright = 0.8
+| full_name = Adelaide United Football Club
+| nickname = ''The Reds''
+| founded = {{Start date and age|2003|9|12|df=yes}}
+| stadium = [[Hindmarsh St
+## Alexander Robinson (soccer)
+cer player (born 2005)}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox footballer
+| birth_date = {{birth date and age|2005|3|9|df=y}}
+| birth_place = [[Penrith, New South Wales]], Australia
+| image = Alexander Robinson (soccer).jpg
+| caption = Robinson playing for {{A-League team|MAC}} in 2026
+| height = 1.87 m
+| position
+## Saidazamat Mirsaidov
+{{Short description|Uzbek footballer}}
+{{Infobox footballer
+ | name               = Saidazamat Mirsaidov
+ | image              = Saidazamat Mirsaidov.jpg
+ | full_name          = 
+ | height             = {{height|m=1.78}}
+ | birth_date         = {{Birth date and age|df=yes|2001|7|19}}
+ | birth_place  
+## Umar Adkhamzoda
+{{short description|Uzbek footballer}}
+{{Infobox footballer
+ | name            = Umar Adhamzoda
+ | image           = 
+ | full_name       = Umar Adhamzoda
+ | birth_date      = {{Birth date and age|1998|04|4}}
+ | birth_place     = Tashkent, Uzbekistan
+ | height          = 1.75 m
+ | position        = [[
 
 Vacíos:
 --- Colón (Colón F.C.)
@@ -156,3 +566,279 @@ Vacíos:
 * '''Temporadas en [[Primera División de Uruguay|Primera División]]:''' 0
 * '''Temporadas en [[Segunda categoría de fútbol en Uruguay|Segunda División]]:''' 15° (1980-1987 / 2015-16 / 2017-2018 / 2023-presente)
 * '''Temporadas en [[Primera División Amateur de Uruguay|Primera C]]:''' 30 (1979 / 1988-1997 / 1999-2008/09 / 2010/
+--- Paraguarí AC (Paraguarí Atlético Club)
+(sin sección de plantel)
+--- Independiente CG (Independiente FBC)
+== Jugadores destacados ==
+* [[Cristóbal Cubilla]]
+* [[Julián Coronel]]
+*[[Luis Bordon C.]]
+* [[Pedro Antonio López Alfonzo]]
+* [[Marcelo López ]]
+* [[Lorenzo Melgarejo]]
+
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Independiente de Campo Grande}}
+
+== Datos del club ==
+<small>'''Nota:''' actualizado a la temporada 2027.</small>
+
+=== Competencias oficiales de la APF ===
+
+* '''Temporadas en [[Primera División de Paraguay|Primera División]] (4):''' ([[Torneo Apertura 2011 (Paraguay)|2011]]-[[Tor
+--- Benjamín Aceval (Club Dr. Benjamín Aceval)
+(sin sección de plantel)
+--- 3 de Noviembre (Club 3 de Noviembre)
+(sin sección de plantel)
+--- Guaireña (Guaireña F.C.)
+(sin sección de plantel)
+--- CNI (Institución Deportiva Colegio Nacional de Iquitos)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Colegio Nacional de Iquitos}}
+
+Notables jugadores de fútbol jugado por la CNI como el equipo nacional de titulares [[Ottorino Sartor]], [[Juan Cáceres|Juan "Papelito" Cáceres]] y [[Ramón Quiroga]], defensores como [[César Adriazola]], Juan Manuel Toyco, [[Roberto Arrelucea]], [[Ernesto Guillén]], Florentino Bernaola, Rufino Bernales e [[Israel Quijandría]], además de los delanteros [[Juan José Oré]], Bernabé Navarro, [[Ernesto Neyra]], [[Juan del Ág
+--- San Juan FC (Integración del Norte San Juan Fútbol Club)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Integración del Norte San Juan Fútbol Club}}
+
+== Entrenadores ==
+* {{bandera|ESP}} [[David Perdiguero Márquez|David Perdiguero]] (2026–)
+
+== Palmarés ==
+=== Torneos nacionales ===
+{| border="1" cellspacing="0" style="background: #f9f9f9; border: 2px #aaa solid; border-collapse: collapse; border-color: white; color:black; font-size: 95%;" width="100%"
+|- bgcolor="#c2d2e5"
+! width=20%|{{bandera|tamaño=15px|Bolivia}} Competición nacional
+! width=30%|Tí
+--- EM Huanuni (Club Empresa Minera Huanuni)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Club Empresa Minera Huanuni}}
+
+== Entrenadores ==
+{{AP|Categoría:Entrenadores del Club Empresa Minera Huanuni}}
+
+=== Cronología ===
+Los [[entrenador interino|entrenadores interinos]] aparecen en ''cursiva''.
+
+* {{bandera|Bolivia}} [[Ramiro Vargas]] <small>(2010)</small>
+* {{bandera|Bolivia}} Donato Morochi <small>(2010)</small>
+* {{bandera|Bolivia}} Williams Martínez <small>(2011)</small>
+* {{bandera|Argentina}} [[Domingo Alberto Sánchez|Domingo Sán
+--- Bukovyna (FSC Bukovyna Chernivtsi)
+(sin sección de plantel)
+--- Unión Coclé (Unión Coclé Fútbol Club)
+== Jugadores ==
+30 Juan Martínez {{bandera|Colombia}} 
+
+94 Frederick Gutiérrez {{bandera|Panamá}}
+
+16 Víctor Vásquez {{bandera|Panamá}}
+
+13 Luis Araúz {{bandera|Panamá}}
+
+7 Frederick Rodríguez {{bandera|Panamá}}
+
+8 Ricardo Martínez {{bandera|Panamá}}
+
+18 Henry López {{bandera|Panamá}}
+
+5 Stephen Smith {{bandera|Panamá}}
+
+2 José Herrera {{bandera|Panamá}}
+
+20 Andrés Villalobos {{bandera|Colombia}}
+
+6 Yaamell Menchaca {{bandera|Panamá}}
+
+9 Franklin Córdoba {{bandera|Panamá}}
+
+14 Keider Ortiz {{ban
+--- Walter Ferretti (Club Deportivo Walter Ferretti)
+== Plantel y cuerpo técnico ==
+''Última actualización: 12 de agosto, 2025''
+
+=== Jugadores ===
+
+{| class="wikitable sortable"
+! N.º
+! Posición
+! Nacionalidad
+! Nombre
+|-
+| align="center" |1
+| [[Guardameta_(fútbol)|ARQ]]
+| {{flagicon|NCA}} [[Nicaragua|NI]]
+| Cristhian Cerpa
+|-
+| align="center" |
+| [[Guardameta_(fútbol)|ARQ]]
+| {{flagicon|NCA}} [[Nicaragua|NI]]
+| 
+|-
+| align="center" |24
+|[[Guardameta_(fútbol)|ARQ]]
+|{{flagicon|NCA}} [[Nicaragua|NI]]
+|Huberts Ibarra
+|-
+| align="center" | 2
+| [[Def
+--- Racing United (Jamaica Premier League)
+=== Players ===
+;Most goals by a player in a single season
+* 25 goals 
+** [[Christopher Nicholas]] ([[2004–05 National Premier League|2004–05]])
+;Most goals by a player in a single game
+* 10 goals
+** [[Devon Hodges]] ([[Rivoli United F.C.|Rivoli United]]) 15–0 against Invaders United, 29 May 2005.<ref>{{Cite web |date=2010-07-20 |title=Premier League teams hound Hodges |url=https://www.jamaicaobserver.com/sports/premier-league-teams-hound-hodges/ |access-date=2023-12-01 |website=Jamaica Observer
+--- Treasure Beach (Treasure Beach F.C.)
+(sin sección de plantel)
+--- Delfines del Este (Delfines del Este Fútbol Club)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Delfines del Este Fútbol Club}}
+
+== Entrenadores ==
+
+{| align=center border=1 width=40% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|- bgcolor=blue style="color:white;"
+!width=72%|Entrenador 
+!width=28%|Período
+|-
+|align=left|{{bandera|CUB}} [[Clemente Domingo Hernández|Clemente Hernández]]||2015 - 
+|-
+|align=left|{{bandera|URU}} [[Miguel Bado]]||
+--- Violette (Violette Athletic Club)
+(sin sección de plantel)
+--- Defence Force (Defence Force F.C.)
+== Jugadores ==
+
+{{AP|Categoría:Futbolistas del Defence Force FC}}
+
+== Palmarés ==
+
+=== Torneos nacionales (37) ===
+* '''[[TT Pro League|Primera División de Trinidad y Tobago]] (26):'''
+** '''Liga de Puerto España (2):''' 1972, 1973
+** '''Liga Nacional (17)''' 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1984, 1985, 1987, 1989, 1990, 1992, 1993, 1995, 1996, 1997
+** '''TT Pro League (7):''' 1999, 2010-11, 2012-13, [[TT Pro League 2019-20|2019-20]], 2023, 2024–2025, 2025–2026 
+** '''TT Premier Footba
+--- Birkenhead United (Birkenhead United AFC)
+(sin sección de plantel)
+--- Cashmere Technical (Cashmere Technical FC)
+(sin sección de plantel)
+--- Miramar Rangers (Miramar Rangers AFC)
+(sin sección de plantel)
+--- Ferrymead Bays (Ferrymead Bays FC)
+(sin sección de plantel)
+--- Al-Khaldiya (Al-Khaldiya SC)
+(sin sección de plantel)
+--- Al-Nahda (Al-Nahda Club)
+== Jugadores destacados ==
+*{{bandera|Brasil}} [[Vítor Hugo Manique de Jesus|Vitor Hugo]]
+*{{bandera|Camerún}} [[Makadji Boukar]]
+*{{bandera|CIV}} [[Dadi Yakum]]
+*{{bandera|Kuwait}} [[Fahad Al Fahad Alhamad]]
+*{{bandera|Nigeria}} [[Sunday Charles Mankpam]]
+*{{bandera|Omán}} [[Mohamed Shibh]]
+*{{bandera|Togo}} [[Libambami Yedibahoma]]
+
+== Enlaces externos ==
+* [http://www.nahdhah.com/ Página oficial]
+* [http://www.rsssf.com/tableso/omancuphist.html Lista de Copas]
+* [https://web.archive.org/web/2
+--- Homs Al-Fidaa (Homs Al Fidaa SC)
+(sin sección de plantel)
+--- Paro (Paro FC)
+(sin sección de plantel)
+--- Nukuhetulu (Nukuhetulu FC)
+(sin sección de plantel)
+--- IR Tanger (Ittihad Tanger)
+(sin sección de plantel)
+--- COD Meknès (COD Meknès)
+(sin sección de plantel)
+--- RCA Zemamra (RCA Zemamra)
+(sin sección de plantel)
+--- ES Hammam Sousse (ES Hammam Sousse)
+(sin sección de plantel)
+--- PS Sakiet Eddaïer (PS Sakiet Eddaïer)
+(sin sección de plantel)
+--- Siwelele (Siwelele F.C.)
+(sin sección de plantel)
+--- Marumo Gallants (Marumo Gallants FC)
+(sin sección de plantel)
+--- Kruger United (Kruger United)
+(sin sección de plantel)
+--- Niger Tornadoes (Niger Tornadoes F.C.)
+(sin sección de plantel)
+--- Warri Wolves (Warri Wolves F.C.)
+(sin sección de plantel)
+--- Barau (Barau F.C.)
+(sin sección de plantel)
+--- Bibiani Gold Stars (Bibiani Gold Stars F.C.)
+(sin sección de plantel)
+--- Samartex (FC Samartex 1996)
+(sin sección de plantel)
+--- Heart of Lions (Heart of Lions F.C.)
+(sin sección de plantel)
+--- Vision (Vision F.C.)
+(sin sección de plantel)
+--- Stella Club (Stella Club d'Adjamé)
+(sin sección de plantel)
+--- CO Korhogo (CO Korhogo)
+==Jugadores==
+{{ap|categoría:futbolistas del CO Korhogo}}
+
+==Referencias==
+{{listaref}}
+
+==Enlaces externos==
+{{official|http://clubomnisportkorhogo.com/}}
+
+{{ORDENAR:Korhogo, CO}}
+
+[[Categoría:equipos de fútbol de Costa de Marfil]]
+[[Categoría:equipos de fútbol fundados en 1988]]
+--- Bouaké FC (Bouaké FC)
+(sin sección de plantel)
+--- Teungueth (Teungueth FC)
+(sin sección de plantel)
+--- US Gorée (Union Sportive Gorée)
+== Jugadores ==
+{{AP|categoría:futbolistas del Union Sportive Gorée}}
+
+=== Jugadores destacados ===
+* {{bandera|Senegal}} [[Alain Mendy]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tabless/senechamp.html Lista de Campeones]
+* [http://rsssf.com/tabless/senecuphist.html Lista de Copas]
+* [http://es.soccerway.com/teams/senegal/union-sportive-goreenne/ soccerway.com]
+* [http://scoreshelf.com/wmbb/en/US_Goree Torneos Continentales]
+
+{{ORDENAR:Goree, Union Sportive}}
+
+
+--- AS Pikine (AS Pikine)
+(sin sección de plantel)
+--- Diambars (Diambars FC)
+(sin sección de plantel)
+--- US Ouakam (US Ouakam)
+(sin sección de plantel)
+--- La Linguère (ASCE La Linguère)
+(sin sección de plantel)
+--- ASC HLM (ASC HLM)
+(sin sección de plantel)
+--- Aigles du Congo (Aigles du Congo)
+(sin sección de plantel)
+--- Maniema Union (AS Maniema Union)
+(sin sección de plantel)
+--- Saint-Éloi Lupopo (FC Saint-Éloi Lupopo)
+(sin sección de plantel)
+--- CS Don Bosco (CS Don Bosco)
+(sin sección de plantel)
+--- Sanga Balende (SM Sanga Balende)
+(sin sección de plantel)
+--- AS Simba (AS Simba)
+(sin sección de plantel)
