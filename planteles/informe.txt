@@ -1,46 +1,158 @@
-0s 30 clubes
-26s Listo: 27 de 30 clubes, 794 jugadores, 561 con nacimiento (12 por Wikidata, 56 por el artículo en español), 24 pedidos
+0s 66 clubes
+151s Listo: 62 de 66 clubes, 1762 jugadores, 1592 con nacimiento (0 por Wikidata, 374 por el artículo en español), 286 pedidos
 
-PAR: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Guaireña (0, Guaireña F.C.)
-GER: 3/3 clubes, 93 jugadores, 86 con nacimiento
-BEL: 2/2 clubes, 58 jugadores, 58 con nacimiento
-TUR: 1/1 clubes, 29 jugadores, 24 con nacimiento
-GRE: 1/1 clubes, 28 jugadores, 12 con nacimiento
-AUT: 1/1 clubes, 28 jugadores, 18 con nacimiento
-SWE: 2/2 clubes, 57 jugadores, 49 con nacimiento
-UKR: 2/2 clubes, 47 jugadores, 33 con nacimiento
-SVK: 1/1 clubes, 30 jugadores, 30 con nacimiento
-CYP: 1/1 clubes, 27 jugadores, 23 con nacimiento
-LTU: 1/1 clubes, 27 jugadores, 24 con nacimiento
-JAM: 0/2 clubes, 0 jugadores, 0 con nacimiento. Faltan: Racing United (0, Jamaica Premier League), Treasure Beach (0, Treasure Beach F.C.)
-KSA: 1/1 clubes, 28 jugadores, 14 con nacimiento
-UAE: 5/5 clubes, 165 jugadores, 87 con nacimiento
-IRQ: 1/1 clubes, 25 jugadores, 12 con nacimiento
-JOR: 1/1 clubes, 29 jugadores, 28 con nacimiento
-MAS: 1/1 clubes, 34 jugadores, 29 con nacimiento
-BHR: 1/1 clubes, 29 jugadores, 19 con nacimiento
-LBN: 1/1 clubes, 29 jugadores, 11 con nacimiento
-MAR: 1/1 clubes, 31 jugadores, 4 con nacimiento
+URU: 26/30 clubes, 739 jugadores, 610 con nacimiento. Faltan: Colón (0, Colón F.C.), Uruguay Montevideo (0, Uruguay Montevideo), Huracán (0, Huracán F.C.), Oriental (0, Club Oriental de Fútbol)
+GER: 36/36 clubes, 1023 jugadores, 982 con nacimiento
 
-Años: {"2024":1,"2025":1,"2026":22,"?":6}
+Años: {"2020":1,"2024":3,"2025":4,"2026":54,"2027":1,"?":3}
 
 Nombre distinto:
+GER Augsburgo -> FC Augsburg
 GER Colonia -> 1. FC Köln
+GER Hertha Berlín -> Hertha BSC
+GER Wolfsburgo -> VfL Wolfsburg
+GER Magdeburgo -> 1. FC Magdeburg
 GER Núremberg -> 1. FC Nürnberg
-JAM Racing United -> Jamaica Premier League
-UAE Al-Dhafra -> Al Dhafra FC
-LBN Al-Ansar -> Al Ansar FC
+
+Muestra:
+Sebastián Britos
+| youth_clubs1 = [[Club Atlético Las Delicias]]
+| youth_years1 = –2009
+| years1 = 2010–2011
+| clubs1 = [[C.A. Bella Vista|Bella Vista]]
+| caps1 = 23
+| years2 = 2012
+| clubs2 = [[Montevideo Wanderers F.C.|Montevideo Wanderers]]
+| caps2 = 4
+| years3 = 2012–2013
+| clubs3 = [[Oriente Petrolero]]
+| caps3 = 14
+| years4 = 2013–2015
+| clubs4 = [[Liverpool F.C. (Montevideo)|Liverpool Montevideo]]
+| caps4 = 10
+| years5 = 2015
+| clubs5 = [[Cortuluá]]
+| caps5 = 11
+| years6 = 2015–2017
+| clubs6 = [[C.A. Cerro|CA Cerro]]
+| caps6 = 17
+| years7 = 2017
+| clubs7 = → [[El Tanque Sisley|Tanque Sisley]] <small>(loan)</small>
+| caps7 = 16
+| years8 = 2018–2019
+| clubs8 = [[Juventud de Las Piedras|Juventud]]
+| caps8 = 41
+| years9 = 2019–2020
+| clubs9 = [[Atlante F.C.|Atlante]]
+| caps9 = 9
+| years10 = 2020
+| clubs10 = [[Rocha F.C.]]
+| caps10 = 0
+| years11 = 2020
+| clubs11 = [[Central Español]]
+| caps11 = 7
+| years12 = 2021–2023
+| clubs12 = [[Liverpool F.C. (Montevideo)|Liverpool]]
+| caps12 = 73
+| years13 = 2024–2025
+| clubs13 = [[Universitario de Deportes]]
+| caps13 = 59
+| years14 = 2026-
+| clubs14 = [[Peñarol]]
+| caps14 = 5
+| national_years1 = 
+| national_team1 = 
+| national_caps1 = 
+| national_goals1 = 
+| national_team_update = 
+Germán Pezzella
+| youth_years1 = 
+| youth_clubs1 = Kilómetro Cinco
+| youth_years2 = 
+| youth_clubs2 = Juventud Unida
+| youth_years3 = 2000–2005
+| youth_clubs3 = [[Club Olimpo|Olimpo]]
+| youth_years4 = 2005–2011
+| youth_clubs4 = [[Club Atlético River Plate|River Plate]]
+| years1 = 2011–2015
+| clubs1 = [[Club Atlético River Plate|River Plate]]
+| caps1 = 43
+| years2 = 2015–2018
+| clubs2 = [[Real Betis|Betis]]
+| caps2 = 61
+| years3 = 2017–2018
+| clubs3 = → [[ACF Fiorentina|Fiorentina]] (loan)
+| caps3 = 34
+| years4 = 2018–2021
+| clubs4 = [[ACF Fiorentina|Fiorentina]]
+| caps4 = 97
+| years5 = 2021–2024
+| clubs5 = [[Real Betis|Betis]]
+| caps5 = 86
+| years6 = 2024–2026
+| clubs6 = [[Club Atlético River Plate|River Plate]]
+| caps6 = 31
+| years7 = 2026–
+| clubs7 = [[Peñarol]]
+| caps7 = 11
+| national_years1 = 2009–2011
+| national_team1 = [[Argentina national under-20 football team|Argentina U20]]
+| national_caps1 = 15
+| national_goals1 = 0
+| national_years2 = 2011
+| national_team2 = [[Argentina national under-23 football team|Argentina U23]]
+| national_caps2 = 5
+| national_goals2 = 2
+| national_years3 = 2017–2024
+| national_team3 = [[Argentina national football team|Argentina]]
+| national_caps3 = 42
+| national_goals3 = 3
+| national_team_update = 10 October 2024 (UTC)
+'''Germán Alejo Pezzella''' ({{IPA|es|xeɾˈman aˈlexo peˈsela}}; born 27 June 1991) is an Argentine professional [[Association football|footballer]] who plays as a [[centre-back]] for [[Liga AUF Uruguaya|Uruguayan Primera División]] club [[Pe
+Eric Remedi
+| youth_years1 = 
+| youth_clubs1 = Palermo de Paraná
+| youth_years2 = 
+| youth_clubs2 = Belgrano de Paraná
+| youth_years3 = 
+| youth_clubs3 = [[Club Atlético Banfield|Banfield]]
+| years1 = 2015–2018
+| clubs1 = [[Club Atlético Banfield|Banfield]]
+| caps1 = 55
+| years2 = 2018–2021
+| clubs2 = [[Atlanta United FC|Atlanta United]]
+| caps2 = 59
+| years3 = 2021–2022
+| clubs3 = [[San Jose Earthquakes]]
+| caps3 = 54
+| years4 = 2023
+| clubs4 = [[Club Atlético Banfield|Banfield]]
+| caps4 = 38
+| years5 = 2024
+| clubs5 = [[San Lorenzo de Almagro|San Lorenzo]]
+| caps5 = 25
+| years6 = 2025–
+| clubs6 = [[Peñarol]]
+| caps6 = 25
+| national_years1 = 
+| national_team1 = 
+| national_caps1 = 
+| national_goals1 = 
+| national_team_update = 
 
 Vacíos:
---- Guaireña (Guaireña F.C.)
+--- Colón (Colón F.C.)
 (sin sección de plantel)
---- Racing United (Jamaica Premier League)
-=== Players ===
-;Most goals by a player in a single season
-* 25 goals 
-** [[Christopher Nicholas]] ([[2004–05 National Premier League|2004–05]])
-;Most goals by a player in a single game
-* 10 goals
-** [[Devon Hodges]] ([[Rivoli United F.C.|Rivoli United]]) 15–0 against Invaders United, 29 May 2005.<ref>{{Cite web |date=2010-07-20 |title=Premier League teams hound Hodges |url=https://www.jamaicaobserver.com/sports/premier-league-teams-hound-hodges/ |access-date=2023-12-01 |website=Jamaica Observer
---- Treasure Beach (Treasure Beach F.C.)
+--- Uruguay Montevideo (Uruguay Montevideo)
 (sin sección de plantel)
+--- Huracán (Huracán F.C.)
+(sin sección de plantel)
+--- Oriental (Club Oriental de Fútbol)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Club Oriental de Football}}
+
+== Estadísticas del club ==
+<small>Datos actualizados hasta la temporada 2026 inclusive.</small>
+* '''Temporadas en [[Primera División de Uruguay|Primera División]]:''' 0
+* '''Temporadas en [[Segunda categoría de fútbol en Uruguay|Segunda División]]:''' 15° (1980-1987 / 2015-16 / 2017-2018 / 2023-presente)
+* '''Temporadas en [[Primera División Amateur de Uruguay|Primera C]]:''' 30 (1979 / 1988-1997 / 1999-2008/09 / 2010/
