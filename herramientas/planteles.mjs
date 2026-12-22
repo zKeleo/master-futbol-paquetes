@@ -80,6 +80,7 @@ function sirve(c,t,x){
 const esClub=x=>/\{\{\s*(?:infobox[ _]football[ _]club|football club infobox|ficha de equipo de f[uú]tbol|ficha de club deportivo)/i.test(x);
 const num=s=>{const m=/\d+/.exec(limpio(s).replace(/[,.](?=\d{3})/g,''));return m?+m[0]:0;};
 function fichaJug(x){
+  x=x.replace(/<!--[\s\S]*?-->/g,'');
   const t=plantillas(x,/\{\{\s*infobox[ _](?:football|soccer)[ _](?:biography|player)[^|]*\|/gi)[0];if(!t)return null;const p=param(t),o={};
   const b=/\{\{\s*birth[ -]?(?:date|based)[^|}]*((?:\|[^|}]*)+)/i.exec(p.birth_date||p.dateofbirth||'');if(b){const v=b[1].split('|').map(s=>s.trim()).filter(s=>/^\d+$/.test(s));if(v[0]&&v[0].length===4)o.f=[+v[0],+v[1]||1,+v[2]||1].join('-');}
   o.q=limpio((p.position||'').replace(/\[\[([^\]|]+\|)?([^\]]+)\]\]/g,'$2')).slice(0,60);
@@ -142,7 +143,7 @@ async function main(){
   const E={};{const l=clubes.filter(c=>P[c.id].w==='en'),es={};for(const g of trozos(l,50)){const j=await api('en',{action:'query',prop:'langlinks',lllang:'es',lllimit:'500',titles:g.map(c=>P[c.id].t).join('|')});for(const p of j.query&&j.query.pages||[])if(p.langlinks&&p.langlinks[0])es[p.title]=p.langlinks[0].title;}
     const T=l.filter(c=>es[P[c.id].t]);let k=0;for(const g of trozos(T,12)){const r=await textos('es',g.map(c=>es[P[c.id].t]));for(const c of g){const x=r[es[P[c.id].t]];if(!x)continue;const js=plantelDe(x.x),m=E[c.id]={};for(const j of js)if(j.f)m[base(j.n).trim()]=j.f;}k+=g.length;if(k%240===0)dice(`artículos en español: ${k} de ${T.length}`);}}
   const F=new Map();for(const w of['en','es']){const ts=[...new Set(clubes.flatMap(c=>P[c.id].w===w?P[c.id].j.filter(j=>j.a).map(j=>j.a):[]))];let k=0;
-    for(const g of trozos(ts,50)){const r=await textos(w,g,true);for(const t of g){let v=null;try{v=r[t]?fichaJug(r[t].x):null;}catch(e){}if(MUESTRA.length<3&&r[t]&&/national/i.test(r[t].x)&&v&&v.k[0]>60)MUESTRA.push(t+'\n'+(r[t].x.match(/^.*(?:national|years|clubs|caps).*$/gmi)||[]).join('\n').slice(0,1500));F.set(w+':'+t,v);}k+=g.length;if(k%2500===0)dice(`jugadores ${w}: ${k} de ${ts.length}`);}}
+    for(const g of trozos(ts,50)){const r=await textos(w,g,true);for(const t of g){let v=null;try{v=r[t]?fichaJug(r[t].x):null;}catch(e){}if(MUESTRA.length<25&&r[t]&&!v&&/infobox/i.test(r[t].x))MUESTRA.push('## '+t+'\n'+r[t].x.slice(Math.max(0,r[t].x.search(/infobox/i)-60),r[t].x.search(/infobox/i)+260));F.set(w+':'+t,v);}k+=g.length;if(k%2500===0)dice(`jugadores ${w}: ${k} de ${ts.length}`);}}
   const W=process.env.CON_WIKIDATA?await wikidata():{};
   const pais={};for(const c of clubes){const o=W[P[c.id].wd];if(!o)continue;const m=pais[c.p]=pais[c.p]||{};for(const n in o)m[n]={...(m[n]||{}),...o[n]};}
   const uno=o=>{const v=Object.values(o||{});return v.length===1?v[0]:null;};
