@@ -1,0 +1,27 @@
+name: Juntar planteles
+# Corre solo cuando cambia planteles/pedir.txt en esta rama. No tiene horario.
+on:
+  push:
+    branches: [planteles-datos]
+    paths: ['planteles/pedir.txt']
+permissions:
+  contents: write
+concurrency: planteles
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: planteles-datos
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: PAISES="$(tr -d '\n ' < planteles/pedir.txt)" node herramientas/planteles.mjs
+      - run: |
+          git config user.name zKeleo
+          git config user.email zKeleo@users.noreply.github.com
+          git add planteles
+          git commit -m "Planteles juntados"
+          git push origin HEAD:planteles-datos
