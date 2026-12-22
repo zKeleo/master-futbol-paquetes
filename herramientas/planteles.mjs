@@ -124,14 +124,15 @@ async function wikidata(){
     k+=g.length;if(k%160===0)dice(`wikidata: ${k} de ${con.length} clubes`);await espera(600);}
   return W;
 }
-// cuánta gente buscó a cada jugador en los últimos dos meses: es la mejor señal pública de quién está de moda
+// cuánta gente leyó la ficha de cada jugador en los últimos tres meses: es la mejor señal pública de quién está de moda
 async function vistas(F){
-  const V=new Map();for(const w of['en','es']){const ts=[...F.keys()].filter(k=>k.startsWith(w+':')).map(k=>k.slice(3));let k=0;
-    for(const g of trozos(ts,50)){let c={};const m={};try{do{const j=await api(w,{action:'query',prop:'pageviews',pvipdays:'60',redirects:'1',titles:g.join('|'),...c});for(const r of[...(j.query&&j.query.normalized||[]),...(j.query&&j.query.redirects||[])])m[r.from]=r.to;
-        for(const p of j.query&&j.query.pages||[])if(p.pageviews)V.set(w+':'+p.title,Object.values(p.pageviews).reduce((a,b)=>a+(b||0),0));c=j.continue||null;}while(c);}catch(e){dice('vistas: '+e.message);}
-      for(const t of g){let f=t;for(let i=0;i<4&&m[f];i++)f=m[f];if(f!==t&&V.has(w+':'+f))V.set(w+':'+t,V.get(w+':'+f));}
-      k+=g.length;if(k%2500===0)dice(`vistas ${w}: ${k} de ${ts.length}`);}}
-  return V;
+  const V=new Map(),d=new Date(),mes=n=>new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+n,1)).toISOString().slice(0,10).replace(/-/g,''),ks=[...F.keys()].filter(k=>F.get(k));let n=0,mal=0;
+  const uno=async()=>{while(ks.length){const k=ks.pop(),w=k.slice(0,2),t=k.slice(3);for(let i=0;i<4;i++){
+      try{pedidos++;const r=await fetch(`https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/${w}.wikipedia/all-access/user/${encodeURIComponent(t.replace(/ /g,'_'))}/monthly/${mes(-3)}/${mes(0)}`,{headers:{'user-agent':UA},signal:AbortSignal.timeout(30000)});
+        if(r.status===404)break;if(!r.ok){await espera(r.status===429?8000*(i+1):2000);if(i===3)mal++;continue;}
+        const j=await r.json();V.set(k,(j.items||[]).reduce((a,b)=>a+b.views,0));break;}catch(e){await espera(1500);if(i===3)mal++;}}
+    await espera(60);if(++n%2500===0)dice(`vistas: ${n}, sin dato ${mal}`);}};
+  await Promise.all(Array.from({length:6},uno));dice(`vistas: ${V.size} listas, ${mal} fallaron`);return V;
 }
 async function main(){
   dice(`${clubes.length} clubes`);

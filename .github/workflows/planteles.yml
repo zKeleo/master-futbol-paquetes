@@ -6,7 +6,9 @@ on:
     paths: ['planteles/pedir.txt']
 permissions:
   contents: write
-concurrency: planteles
+concurrency:
+  group: planteles
+  cancel-in-progress: true
 jobs:
   juntar:
     runs-on: ubuntu-latest
