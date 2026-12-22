@@ -135,7 +135,20 @@ async function vistas(F){
     await espera(60);if(++n%2500===0)dice(`vistas: ${n}, sin dato ${mal}`);}};
   await Promise.all(Array.from({length:6},uno));dice(`vistas: ${V.size} listas, ${mal} fallaron`);return V;
 }
+// PAISES=COMPLETAR: a los clubes cuyo plantel salió del artículo en español (que no trae partidos ni goles) les busca la ficha de cada jugador en inglés
+async function completar(){
+  const l=Object.values(ANTES).filter(c=>c.w==='es'&&c.t&&c.j.length&&!c.j.some(j=>j.k)),A=new Map(),EN={};let k=0,n=0;dice(`completar: ${l.length} clubes`);
+  for(const g of trozos(l,12)){const r=await textos('es',g.map(c=>c.t));for(const c of g){const x=r[c.t];if(!x)continue;for(const j of plantelDe(x.x))if(j.a)A.set(c.t+'|'+base(j.n).trim(),j.a);}}
+  const ts=[...new Set(A.values())];dice(`completar: ${ts.length} artículos en español`);
+  for(const g of trozos(ts,50)){try{const j=await api('es',{action:'query',prop:'langlinks',lllang:'en',lllimit:'500',redirects:'1',titles:g.join('|')});const q=j.query||{},de={};for(const x of[...(q.normalized||[]),...(q.redirects||[])])de[x.to]=[...(de[x.to]||[]),x.from,...(de[x.from]||[])];
+      for(const p of q.pages||[])if(p.langlinks&&p.langlinks[0])for(const t of[p.title,...(de[p.title]||[])])EN[t]=p.langlinks[0].title;}catch(e){dice('langlinks '+e.message);}}
+  const te=[...new Set(ts.map(t=>EN[t]).filter(Boolean))],F={};dice(`completar: ${te.length} fichas en inglés`);
+  for(const g of trozos(te,50)){const r=await textos('en',g,true);for(const t of g){try{F[t]=r[t]?fichaJug(r[t].x):null;}catch(e){}}k+=g.length;if(k%1000===0)dice(`fichas ${k}`);}
+  for(const c of l)for(const j of c.j){const f=F[EN[A.get(c.t+'|'+base(j.n).trim())]];if(!f||(j.f&&f.f&&j.f.slice(0,4)!==f.f.slice(0,4)))continue;for(const x in f)if(j[x]==null)j[x]=f[x];n++;}
+  dice(`completar: ${n} jugadores`);const o=JSON.parse(fs.readFileSync('planteles/planteles.json','utf8'));o.clubes=ANTES;fs.writeFileSync('planteles/planteles.json',JSON.stringify(o));fs.writeFileSync('planteles/informe-completar.txt',LOG.join('\n'));
+}
 async function main(){
+  if(SOLO[0]==='COMPLETAR')return completar();
   dice(`${clubes.length} clubes`);
   {const l=clubes.filter(c=>TIT[c.id]);if(l.length){const r=await textos('en',l.map(c=>TIT[c.id]));for(const c of l){const x=r[TIT[c.id]];if(x)anota(c,'en',x);else dice('sin título: '+TIT[c.id]);}}}
   if(SOLO[0]!=='TITULOS'){await pasada('en',c=>c.w||c.completo||c.n);await pasada('en',c=>/\bF\.?C\.?\b|club/i.test(c.n)?c.n:c.n+' FC');await pasada('es',c=>c.completo||c.n);
