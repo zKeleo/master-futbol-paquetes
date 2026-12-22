@@ -1,0 +1,58 @@
+0s 94 clubes
+85s Listo: 65 de 94 clubes, 1892 jugadores, 969 con nacimiento (176 por Wikidata), 125 pedidos
+
+URU: 26/30 clubes, 739 jugadores, 311 con nacimiento. Faltan: Colón (0, Colón F.C.), Uruguay Montevideo (0, Uruguay Montevideo), Huracán (0, Huracán F.C.), Oriental (0, Club Oriental de Fútbol)
+TUR: 37/38 clubes, 1081 jugadores, 636 con nacimiento. Faltan: Başakşehir (0, İstanbul Başakşehir Futbol Kulübü)
+COD: 2/26 clubes, 72 jugadores, 22 con nacimiento. Faltan: Aigles du Congo (0, Aigles du Congo), Maniema Union (0, AS Maniema Union), Saint-Éloi Lupopo (0, FC Saint-Éloi Lupopo), CS Don Bosco (0, CS Don Bosco), Sanga Balende (0, SM Sanga Balende), AS Simba (0, AS Simba), Lubumbashi Sport (0, Lubumbashi Sport), Dauphins Noirs (sin artículo), AC Rangers (0, Académic Club Rangers), FC Renaissance (0, FC Renaissance du Congo), Céleste FC (sin artículo), MK Étanchéité (sin artículo), Blessing FC (0, Blessing FC), AS Saint-Luc (0, AS Saint-Luc), Anges Verts (sin artículo), CS Manika (sin artículo), AS Malole (sin artículo), FC Tanganyika (sin artículo), New Soger (sin artículo), AS Butras (sin artículo), Étoile du Kivu (sin artículo), New Jak (sin artículo), Étoile du Congo (3, Étoile du Congo), Novakin (sin artículo)
+
+Años: {"2013":1,"2020":1,"2021":1,"2024":5,"2025":6,"2026":55,"2027":1,"?":24}
+
+Nombre distinto:
+
+Vacíos:
+--- Colón (Colón F.C.)
+(sin sección de plantel)
+--- Uruguay Montevideo (Uruguay Montevideo)
+(sin sección de plantel)
+--- Huracán (Huracán F.C.)
+(sin sección de plantel)
+--- Oriental (Club Oriental de Fútbol)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Club Oriental de Football}}
+
+== Estadísticas del club ==
+<small>Datos actualizados hasta la temporada 2026 inclusive.</small>
+* '''Temporadas en [[Primera División de Uruguay|Primera División]]:''' 0
+* '''Temporadas en [[Segunda categoría de fútbol en Uruguay|Segunda División]]:''' 15° (1980-1987 / 2015-16 / 2017-2018 / 2023-presente)
+* '''Temporadas en [[Primera División Amateur de Uruguay|Primera C]]:''' 30 (1979 / 1988-1997 / 1999-2008/09 / 2010/
+--- Başakşehir (İstanbul Başakşehir Futbol Kulübü)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del İstanbul Başakşehir Futbol Kulübü}}
+
+=== Plantel 2026/27 ===
+
+{{Equipo de fútbol inicio con esquema|equipo=İstanbul Başakşehir F.K.|temporada=2026/2027|edad=sí|procedencia=sí|internacional=sí|nota=sí|texto=navy|fondo=orange}}
+| colspan=9 bgcolor=orange style="color:navy;" align=center| '''Porteros'''
+{{Jugador de fútbol con esquema|no=1|nac=TUR|pos=POR|nombre=[[Volkan Babacan]]|edad={{edad|11|08|1988}}|nota=|procedencia=[[Manisaspor]]|internacional=
+--- Aigles du Congo (Aigles du Congo)
+(sin sección de plantel)
+--- Maniema Union (AS Maniema Union)
+(sin sección de plantel)
+--- Saint-Éloi Lupopo (FC Saint-Éloi Lupopo)
+(sin sección de plantel)
+--- CS Don Bosco (CS Don Bosco)
+(sin sección de plantel)
+--- Sanga Balende (SM Sanga Balende)
+(sin sección de plantel)
+--- AS Simba (AS Simba)
+(sin sección de plantel)
+--- Lubumbashi Sport (Lubumbashi Sport)
+(sin sección de plantel)
+--- AC Rangers (Académic Club Rangers)
+(sin sección de plantel)
+--- FC Renaissance (FC Renaissance du Congo)
+(sin sección de plantel)
+--- Blessing FC (Blessing FC)
+(sin sección de plantel)
+--- AS Saint-Luc (AS Saint-Luc)
+(sin sección de plantel)
