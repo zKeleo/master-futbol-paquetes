@@ -3,18 +3,18 @@
   {
    "nombre": "Sudamérica",
    "archivo": "sudamerica.json",
-   "bytes": 2125184,
+   "bytes": 2605187,
    "clubes": 352,
    "paises": 10,
-   "actualizado": "2026-12-22"
+   "actualizado": "2026-12-22 v19"
   },
   {
    "nombre": "Europa",
    "archivo": "europa.json",
-   "bytes": 3806266,
+   "bytes": 4696081,
    "clubes": 610,
    "paises": 22,
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-22 v19",
    "muro": [
     [
      "#f00000",
@@ -173,10 +173,10 @@
   {
    "nombre": "Norteamérica",
    "archivo": "norteamerica.json",
-   "bytes": 1041819,
+   "bytes": 1278079,
    "clubes": 187,
    "paises": 10,
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-22 v19",
    "muro": [
     [
      "#ffe14d",
@@ -333,10 +333,10 @@
   {
    "nombre": "Asia y Oceanía",
    "archivo": "asia.json",
-   "bytes": 1858437,
+   "bytes": 2272859,
    "clubes": 289,
    "paises": 12,
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-22 v19",
    "muro": [
     [
      "#0000df",
@@ -493,10 +493,10 @@
   {
    "nombre": "África",
    "archivo": "africa.json",
-   "bytes": 1172548,
+   "bytes": 1353914,
    "clubes": 196,
    "paises": 10,
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-22 v19",
    "muro": [
     [
      "#cc0000",
