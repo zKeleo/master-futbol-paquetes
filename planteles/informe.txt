@@ -1,13 +1,288 @@
-0s 94 clubes
-85s Listo: 65 de 94 clubes, 1892 jugadores, 969 con nacimiento (176 por Wikidata), 125 pedidos
+0s 1634 clubes
+9s clubes en: 240 de 1634
+17s clubes en: 480 de 1634
+25s clubes en: 720 de 1634
+33s clubes en: 960 de 1634
+41s clubes en: 1200 de 1634
+49s clubes en: 1440 de 1634
+62s clubes en: 240 de 808
+69s clubes en: 480 de 808
+76s clubes en: 720 de 808
+88s clubes es: 240 de 642
+95s clubes es: 480 de 642
+129s busco los que faltan en: 50 de 421
+158s busco los que faltan en: 100 de 421
+185s busco los que faltan en: 150 de 421
+214s busco los que faltan en: 200 de 421
+240s busco los que faltan en: 250 de 421
+269s busco los que faltan en: 300 de 421
+296s busco los que faltan en: 350 de 421
+322s busco los que faltan en: 400 de 421
+359s busco los que faltan es: 50 de 253
+381s busco los que faltan es: 100 de 253
+405s busco los que faltan es: 150 de 253
+427s busco los que faltan es: 200 de 253
+448s busco los que faltan es: 250 de 253
+468s artículos en español: 240 de 1159
+477s artículos en español: 480 de 1159
+485s artículos en español: 720 de 1159
+494s artículos en español: 960 de 1159
+528s jugadores en: 2500 de 23572
+556s jugadores en: 5000 de 23572
+584s jugadores en: 7500 de 23572
+612s jugadores en: 10000 de 23572
+639s jugadores en: 12500 de 23572
+666s jugadores en: 15000 de 23572
+692s jugadores en: 17500 de 23572
+714s jugadores en: 20000 de 23572
+739s jugadores en: 22500 de 23572
+775s jugadores es: 2500 de 7490
+797s jugadores es: 5000 de 7490
+910s wikidata: 160 de 1543 clubes
+957s wikidata: 320 de 1543 clubes
+1045s 502 en query.wikidata.org, espero
+1135s wikidata: 480 de 1543 clubes
+1256s wikidata: 640 de 1543 clubes
+1278s 429 en query.wikidata.org, espero
+1560s wikidata: 800 de 1543 clubes
+1586s 502 en query.wikidata.org, espero
+1672s wikidata: 960 de 1543 clubes
+1702s 429 en query.wikidata.org, espero
+1878s wikidata: 1120 de 1543 clubes
+1951s 502 en query.wikidata.org, espero
+1960s 502 en query.wikidata.org, espero
+1983s 502 en query.wikidata.org, espero
+1994s wikidata: 1280 de 1543 clubes
+2051s wikidata: 1440 de 1543 clubes
+2080s Listo: 1467 de 1634 clubes, 42203 jugadores, 32611 con nacimiento (833 por Wikidata, 4660 por el artículo en español), 1877 pedidos
 
-URU: 26/30 clubes, 739 jugadores, 311 con nacimiento. Faltan: Colón (0, Colón F.C.), Uruguay Montevideo (0, Uruguay Montevideo), Huracán (0, Huracán F.C.), Oriental (0, Club Oriental de Fútbol)
-TUR: 37/38 clubes, 1081 jugadores, 636 con nacimiento. Faltan: Başakşehir (0, İstanbul Başakşehir Futbol Kulübü)
-COD: 2/26 clubes, 72 jugadores, 22 con nacimiento. Faltan: Aigles du Congo (0, Aigles du Congo), Maniema Union (0, AS Maniema Union), Saint-Éloi Lupopo (0, FC Saint-Éloi Lupopo), CS Don Bosco (0, CS Don Bosco), Sanga Balende (0, SM Sanga Balende), AS Simba (0, AS Simba), Lubumbashi Sport (0, Lubumbashi Sport), Dauphins Noirs (sin artículo), AC Rangers (0, Académic Club Rangers), FC Renaissance (0, FC Renaissance du Congo), Céleste FC (sin artículo), MK Étanchéité (sin artículo), Blessing FC (0, Blessing FC), AS Saint-Luc (0, AS Saint-Luc), Anges Verts (sin artículo), CS Manika (sin artículo), AS Malole (sin artículo), FC Tanganyika (sin artículo), New Soger (sin artículo), AS Butras (sin artículo), Étoile du Kivu (sin artículo), New Jak (sin artículo), Étoile du Congo (3, Étoile du Congo), Novakin (sin artículo)
+URU: 26/30 clubes, 739 jugadores, 610 con nacimiento. Faltan: Colón (0, Colón F.C.), Uruguay Montevideo (0, Uruguay Montevideo), Huracán (0, Huracán F.C.), Oriental (0, Club Oriental de Fútbol)
+ARG: 66/66 clubes, 1921 jugadores, 1676 con nacimiento
+BRA: 40/40 clubes, 1217 jugadores, 1065 con nacimiento
+PAR: 20/28 clubes, 676 jugadores, 473 con nacimiento. Faltan: 12 de Junio (sin artículo), Paraguarí AC (0, Paraguarí Atlético Club), Independiente CG (0, Independiente FBC), Benjamín Aceval (0, Club Dr. Benjamín Aceval), Fernando de la Mora (14, Club Fernando de la Mora), 3 de Noviembre (0, Club 3 de Noviembre), Guaireña (sin artículo), Encarnación FC (14, Encarnación F.C.)
+CHI: 32/32 clubes, 999 jugadores, 948 con nacimiento
+COL: 35/36 clubes, 1028 jugadores, 828 con nacimiento. Faltan: Jaguares (14, Jaguares de Córdoba)
+ECU: 26/28 clubes, 685 jugadores, 605 con nacimiento. Faltan: Atlético Rojiblanco (sin artículo), San Antonio (sin artículo)
+PER: 33/35 clubes, 876 jugadores, 709 con nacimiento. Faltan: Santos de Nasca (sin artículo), CNI (0, Institución Deportiva Colegio Nacional de Iquitos)
+BOL: 19/29 clubes, 611 jugadores, 569 con nacimiento. Faltan: San Juan FC (0, Integración del Norte San Juan Fútbol Club), San Martín de Yacuiba (sin artículo), Virginia (sin artículo), Atlético Independiente (sin artículo), 26 de Febrero (sin artículo), EM Huanuni (0, Club Empresa Minera Huanuni), Deportivo Tigres (sin artículo), Primero de Mayo (sin artículo), Tiquipaya FC (sin artículo), Ciudad Nueva Santa Cruz (sin artículo)
+VEN: 26/28 clubes, 726 jugadores, 572 con nacimiento. Faltan: Bolívar (sin artículo), Academia Puerto Cabello B (sin artículo)
+ENG: 44/44 clubes, 1260 jugadores, 1252 con nacimiento
+ESP: 42/42 clubes, 1109 jugadores, 1107 con nacimiento
+ITA: 40/40 clubes, 1149 jugadores, 1143 con nacimiento
+GER: 33/36 clubes, 930 jugadores, 896 con nacimiento. Faltan: Colonia (sin artículo), Núremberg (sin artículo), Hannover 96 (sin artículo)
+FRA: 36/36 clubes, 979 jugadores, 867 con nacimiento
+POR: 36/36 clubes, 1067 jugadores, 834 con nacimiento
+NED: 38/38 clubes, 1072 jugadores, 888 con nacimiento
+BEL: 31/33 clubes, 893 jugadores, 725 con nacimiento. Faltan: Westerlo (sin artículo), Cercle Brugge (sin artículo)
+TUR: 37/38 clubes, 1083 jugadores, 807 con nacimiento. Faltan: Rizespor (sin artículo)
+SCO: 22/22 clubes, 578 jugadores, 491 con nacimiento
+GRE: 29/30 clubes, 910 jugadores, 685 con nacimiento. Faltan: Panthrakikos (sin artículo)
+SUI: 22/22 clubes, 622 jugadores, 469 con nacimiento
+AUT: 27/28 clubes, 721 jugadores, 468 con nacimiento. Faltan: Wolfsberger (sin artículo)
+DEN: 23/24 clubes, 612 jugadores, 447 con nacimiento. Faltan: Hobro (0, Hobro IK)
+NOR: 16/16 clubes, 435 jugadores, 389 con nacimiento
+SWE: 14/16 clubes, 376 jugadores, 364 con nacimiento. Faltan: GAIS (sin artículo), Kalmar (sin artículo)
+POL: 18/18 clubes, 539 jugadores, 443 con nacimiento
+CZE: 16/16 clubes, 468 jugadores, 406 con nacimiento
+CRO: 10/10 clubes, 274 jugadores, 198 con nacimiento
+SRB: 14/14 clubes, 438 jugadores, 358 con nacimiento
+UKR: 13/16 clubes, 365 jugadores, 352 con nacimiento. Faltan: Veres Rivne (sin artículo), Epitsentr (sin artículo), Bukovyna (0, FSC Bukovyna Chernivtsi)
+ROU: 16/16 clubes, 449 jugadores, 414 con nacimiento
+SVK: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Slovan Bratislava (sin artículo)
+AZE: 1/1 clubes, 29 jugadores, 29 con nacimiento
+HUN: 1/1 clubes, 35 jugadores, 35 con nacimiento
+SVN: 1/1 clubes, 31 jugadores, 31 con nacimiento
+CYP: 1/2 clubes, 25 jugadores, 25 con nacimiento. Faltan: Omonia (sin artículo)
+ISR: 1/1 clubes, 27 jugadores, 27 con nacimiento
+BUL: 2/2 clubes, 54 jugadores, 54 con nacimiento
+ARM: 1/1 clubes, 30 jugadores, 22 con nacimiento
+FIN: 1/1 clubes, 31 jugadores, 31 con nacimiento
+GIB: 1/1 clubes, 26 jugadores, 18 con nacimiento
+BIH: 1/1 clubes, 34 jugadores, 34 con nacimiento
+KAZ: 1/1 clubes, 27 jugadores, 27 con nacimiento
+LVA: 1/1 clubes, 27 jugadores, 27 con nacimiento
+AND: 1/1 clubes, 27 jugadores, 24 con nacimiento
+LTU: 0/1 clubes, 14 jugadores, 5 con nacimiento. Faltan: Kauno Žalgiris (14, FK Kauno Žalgiris)
+GEO: 1/1 clubes, 31 jugadores, 20 con nacimiento
+ALB: 1/1 clubes, 28 jugadores, 20 con nacimiento
+MEX: 34/34 clubes, 891 jugadores, 857 con nacimiento
+USA: 52/52 clubes, 1393 jugadores, 1278 con nacimiento
+CAN: 11/11 clubes, 287 jugadores, 277 con nacimiento
+CRC: 9/10 clubes, 240 jugadores, 217 con nacimiento. Faltan: Inter San Carlos (sin artículo)
+GUA: 10/12 clubes, 276 jugadores, 242 con nacimiento. Faltan: Cobán Imperial (7, Club Deportivo Cobán Imperial), San Pedro (sin artículo)
+HON: 10/12 clubes, 274 jugadores, 242 con nacimiento. Faltan: Lobos UPNFM (sin artículo), Estrella Roja (sin artículo)
+SLV: 11/12 clubes, 254 jugadores, 178 con nacimiento. Faltan: Atlético Balboa (sin artículo)
+PAN: 11/12 clubes, 267 jugadores, 205 con nacimiento. Faltan: Unión Coclé (0, Unión Coclé Fútbol Club)
+NCA: 9/10 clubes, 220 jugadores, 41 con nacimiento. Faltan: Walter Ferretti (0, Club Deportivo Walter Ferretti)
+JAM: 10/14 clubes, 262 jugadores, 68 con nacimiento. Faltan: Racing United (sin artículo), Chapelton Maroons (sin artículo), Treasure Beach (sin artículo), Tru-Juice (sin artículo)
+BLZ: 1/1 clubes, 32 jugadores, 6 con nacimiento
+DOM: 2/3 clubes, 53 jugadores, 1 con nacimiento. Faltan: Delfines del Este (0, Delfines del Este Fútbol Club)
+HAI: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Violette (0, Violette Athletic Club)
+SUR: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Broki (sin artículo)
+TRI: 1/2 clubes, 28 jugadores, 1 con nacimiento. Faltan: Defence Force (0, Defence Force F.C.)
+KSA: 35/36 clubes, 1086 jugadores, 619 con nacimiento. Faltan: Al-Kholood (sin artículo)
+JPN: 40/40 clubes, 1392 jugadores, 1108 con nacimiento
+KOR: 29/29 clubes, 1023 jugadores, 621 con nacimiento
+AUS: 11/11 clubes, 308 jugadores, 238 con nacimiento
+NZL: 9/14 clubes, 229 jugadores, 113 con nacimiento. Faltan: Birkenhead United (0, Birkenhead United AFC), Cashmere Technical (0, Cashmere Technical FC), Miramar Rangers (0, Miramar Rangers AFC), Auckland FC Reserves (sin artículo), Ferrymead Bays (0, Ferrymead Bays FC)
+CHN: 16/16 clubes, 503 jugadores, 484 con nacimiento
+QAT: 12/12 clubes, 344 jugadores, 258 con nacimiento
+UAE: 9/14 clubes, 301 jugadores, 213 con nacimiento. Faltan: Al-Nasr (sin artículo), Ajman (sin artículo), Baniyas (0, Baniyas Club), Khor Fakkan (sin artículo), Al-Dhafra (sin artículo)
+IRN: 18/18 clubes, 528 jugadores, 246 con nacimiento
+UZB: 16/16 clubes, 401 jugadores, 343 con nacimiento
+THA: 16/16 clubes, 484 jugadores, 316 con nacimiento
+IND: 13/13 clubes, 363 jugadores, 283 con nacimiento
+IRQ: 1/2 clubes, 23 jugadores, 23 con nacimiento. Faltan: Al-Quwa Al-Jawiya (sin artículo)
+JOR: 1/2 clubes, 34 jugadores, 25 con nacimiento. Faltan: Al-Hussein (sin artículo)
+MAS: 1/2 clubes, 39 jugadores, 39 con nacimiento. Faltan: Kuching City (sin artículo)
+VIE: 2/2 clubes, 59 jugadores, 51 con nacimiento
+BHR: 0/2 clubes, 0 jugadores, 0 con nacimiento. Faltan: Al-Muharraq (sin artículo), Al-Khaldiya (0, Al-Khaldiya SC)
+OMA: 1/2 clubes, 20 jugadores, 2 con nacimiento. Faltan: Al-Nahda (0, Al-Nahda Club)
+KUW: 3/3 clubes, 81 jugadores, 32 con nacimiento
+TKM: 2/2 clubes, 69 jugadores, 12 con nacimiento
+IDN: 2/2 clubes, 65 jugadores, 46 con nacimiento
+SGP: 2/2 clubes, 53 jugadores, 46 con nacimiento
+HKG: 2/2 clubes, 56 jugadores, 31 con nacimiento
+CAM: 2/2 clubes, 66 jugadores, 48 con nacimiento
+LBN: 1/2 clubes, 28 jugadores, 3 con nacimiento. Faltan: Al-Ansar (sin artículo)
+TJK: 1/2 clubes, 21 jugadores, 21 con nacimiento. Faltan: Regar-TadAZ (sin artículo)
+SYR: 0/2 clubes, 0 jugadores, 0 con nacimiento. Faltan: Al-Ittihad Ahli (sin artículo), Homs Al-Fidaa (0, Homs Al Fidaa SC)
+BAN: 1/1 clubes, 31 jugadores, 10 con nacimiento
+BHU: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Paro (0, Paro FC)
+PHI: 1/1 clubes, 23 jugadores, 1 con nacimiento
+MYA: 2/2 clubes, 63 jugadores, 21 con nacimiento
+TPE: 1/2 clubes, 25 jugadores, 0 con nacimiento. Faltan: Hang Yuan (sin artículo)
+BRU: 1/1 clubes, 25 jugadores, 0 con nacimiento
+FIJ: 1/2 clubes, 22 jugadores, 21 con nacimiento. Faltan: Bula FC (sin artículo)
+PNG: 1/2 clubes, 17 jugadores, 2 con nacimiento. Faltan: PNG Hekari (sin artículo)
+SOL: 1/2 clubes, 24 jugadores, 0 con nacimiento. Faltan: Solomon Kings (sin artículo)
+TAH: 2/2 clubes, 42 jugadores, 21 con nacimiento
+VAN: 2/2 clubes, 47 jugadores, 17 con nacimiento
+NCL: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Tiga Sport (sin artículo)
+ASA: 1/1 clubes, 17 jugadores, 4 con nacimiento
+COK: 1/1 clubes, 18 jugadores, 2 con nacimiento
+SAM: 1/1 clubes, 18 jugadores, 0 con nacimiento
+TGA: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Nukuhetulu (0, Nukuhetulu FC)
+EGY: 19/20 clubes, 607 jugadores, 352 con nacimiento. Faltan: Abou Qir (13, Abou Qir Fertilizers SC)
+MAR: 10/16 clubes, 274 jugadores, 114 con nacimiento. Faltan: IR Tanger (0, Ittihad Tanger), COD Meknès (0, COD Meknès), Kawkab Marrakech (sin artículo), RCA Zemamra (0, RCA Zemamra), US Amal Tiznit (sin artículo), WS Témara (sin artículo)
+ALG: 16/16 clubes, 446 jugadores, 171 con nacimiento
+TUN: 14/16 clubes, 393 jugadores, 87 con nacimiento. Faltan: ES Hammam Sousse (0, ES Hammam Sousse), PS Sakiet Eddaïer (0, PS Sakiet Eddaïer)
+RSA: 13/16 clubes, 434 jugadores, 244 con nacimiento. Faltan: Siwelele (0, Siwelele F.C.), Marumo Gallants (0, Marumo Gallants FC), Kruger United (0, Kruger United)
+NGA: 16/20 clubes, 450 jugadores, 22 con nacimiento. Faltan: Ikorodu City (13, Ikorodu City F.C.), Niger Tornadoes (0, Niger Tornadoes F.C.), Warri Wolves (0, Warri Wolves F.C.), Barau (0, Barau F.C.)
+GHA: 8/18 clubes, 211 jugadores, 39 con nacimiento. Faltan: Bibiani Gold Stars (0, Bibiani Gold Stars F.C.), Samartex (0, FC Samartex 1996), Ashanti Gold (sin artículo), Heart of Lions (0, Heart of Lions F.C.), Vision (0, Vision F.C.), Holy Stars (sin artículo), Swedru All Blacks (sin artículo), Young Apostles (sin artículo), Debibi United (sin artículo), Port City (sin artículo)
+CIV: 5/16 clubes, 137 jugadores, 14 con nacimiento. Faltan: Stella Club (0, Stella Club d'Adjamé), CO Korhogo (0, CO Korhogo), Bouaké FC (0, Bouaké FC), FC Mouna (sin artículo), SOFC Abobo (sin artículo), ES Agboville (sin artículo), Zoman FC (sin artículo), US Tchologo (sin artículo), Inova (sin artículo), Yamoussoukro FC (sin artículo), OFC Adiaké (sin artículo)
+SEN: 3/16 clubes, 87 jugadores, 8 con nacimiento. Faltan: Teungueth (0, Teungueth FC), US Gorée (0, Union Sportive Gorée), AS Pikine (0, AS Pikine), Diambars (0, Diambars FC), US Ouakam (0, US Ouakam), La Linguère (0, ASCE La Linguère), Guédiawaye FC (2, Guédiawaye FC), Stade de Mbour (sin artículo), AJEL Rufisque (sin artículo), Wally Daan (sin artículo), Dakar Sacré-Cœur (11, AS Dakar Sacré-Cœur), ASC HLM (0, ASC HLM), Essamaye (sin artículo)
+COD: 2/26 clubes, 72 jugadores, 38 con nacimiento. Faltan: Aigles du Congo (0, Aigles du Congo), Maniema Union (0, AS Maniema Union), Saint-Éloi Lupopo (0, FC Saint-Éloi Lupopo), CS Don Bosco (0, CS Don Bosco), Sanga Balende (0, SM Sanga Balende), AS Simba (0, AS Simba), Lubumbashi Sport (sin artículo), Dauphins Noirs (sin artículo), AC Rangers (0, Académic Club Rangers), FC Renaissance (0, FC Renaissance du Congo), Céleste FC (sin artículo), MK Étanchéité (sin artículo), Blessing FC (0, Blessing FC), AS Saint-Luc (0, AS Saint-Luc), Anges Verts (sin artículo), CS Manika (sin artículo), AS Malole (sin artículo), FC Tanganyika (sin artículo), New Soger (sin artículo), AS Butras (sin artículo), Étoile du Kivu (sin artículo), New Jak (sin artículo), Étoile du Congo (3, Étoile du Congo), Novakin (sin artículo)
+SDN: 1/1 clubes, 45 jugadores, 0 con nacimiento
+TAN: 4/4 clubes, 100 jugadores, 25 con nacimiento
+ANG: 3/3 clubes, 81 jugadores, 48 con nacimiento
+MTN: 0/1 clubes, 14 jugadores, 14 con nacimiento. Faltan: FC Nouadhibou (14, FC Nouadhibou)
+GUI: 1/1 clubes, 27 jugadores, 14 con nacimiento
+CMR: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Colombe Sportive (0, Colombe Sportive)
+LBY: 1/1 clubes, 34 jugadores, 1 con nacimiento
+MLI: 0/1 clubes, 0 jugadores, 0 con nacimiento. Faltan: Real Bamako (0, AS Real Bamako)
+MOZ: 1/1 clubes, 24 jugadores, 0 con nacimiento
+TOG: 1/1 clubes, 28 jugadores, 0 con nacimiento
+ZAM: 1/1 clubes, 31 jugadores, 0 con nacimiento
 
-Años: {"2013":1,"2020":1,"2021":1,"2024":5,"2025":6,"2026":55,"2027":1,"?":24}
+Años: {"2012":2,"2013":2,"2014":3,"2015":4,"2016":2,"2017":1,"2018":1,"2019":3,"2020":6,"2021":5,"2022":14,"2023":19,"2024":36,"2025":106,"2026":1200,"2027":59,"?":171}
 
 Nombre distinto:
+ARG Estudiantes de Río Cuarto -> Asociación Atlética Estudiantes
+ARG San Martín de San Juan -> Atlético Club San Martín
+ARG Estudiantes de Caseros -> Club Atlético Estudiantes
+BRA América Mineiro -> América Futebol Clube (MG)
+BRA CRB -> Clube de Regatas Brasil
+BRA Botafogo-SP -> Botafogo Futebol Clube (Ribeirão Preto)
+PAR General Caballero JLM -> Club General Caballero (J. León Mallorquín)
+COL Fortaleza CEIF -> Fortaleza F.C.
+COL Alianza FC -> Alianza Valledupar F.C.
+ECU Barcelona SC -> Barcelona S.C.
+PER ADT -> Asociación Deportiva Tarma
+PER UTC -> Universidad Técnica de Cajamarca
+BOL Universitario de Vinto -> Fútbol Club Universitario
+BOL ABB -> Academia del Balompié Boliviano
+PAR Paraguarí AC -> Paraguarí Atlético Club
+PAR Independiente CG -> Independiente FBC
+PAR Encarnación FC -> Encarnación F.C.
+COL Bogotá F. C. -> Bogotá Fútbol Club
+COL Atlético F. C. -> Atlético Fútbol Club
+ECU Independiente Juniors -> Independiente del Valle
+PER ADA Jaén -> Asociación Deportiva Agropecuaria
+PER Sport Huancayo II -> Sport Huancayo
+PER Comerciantes FC -> Asociación Deportiva Comerciantes Fútbol Club
+PER CNI -> Institución Deportiva Colegio Nacional de Iquitos
+BOL San Juan FC -> Integración del Norte San Juan Fútbol Club
+GER Augsburgo -> FC Augsburg
+GER Hertha Berlín -> Hertha BSC
+GER Wolfsburgo -> VfL Wolfsburg
+GER Magdeburgo -> 1. FC Magdeburg
+FRA PSG -> Paris Saint-Germain FC
+FRA Marsella -> Olympique de Marseille
+FRA Rennes -> Stade Rennais FC
+FRA Estrasburgo -> RC Strasbourg Alsace
+POR Vitória de Guimarães -> Vitória S.C.
+POR AFS -> AVS Futebol SAD
+POR Lusitânia Lourosa -> Lusitânia F.C.
+BEL Union SG -> Royale Union Saint-Gilloise
+BEL Gent -> K. A. A. Gante
+BEL Mechelen -> KV Malinas
+SCO Hearts -> Heart of Midlothian F.C.
+SCO Inverness CT -> Inverness Caledonian Thistle F.C.
+GRE AEK Atenas -> AEK Athens F.C.
+GRE AEL -> Athlitiki Enosi Larissa F.C.
+SUI Lausanne-Sport -> Football Club Lausana-Sport
+AUT Red Bull Salzburgo -> FC Red Bull Salzburg
+AUT Rapid Viena -> SK Rapid Wien
+AUT LASK -> Linzer Athletik-Sport-Klub
+AUT Austria Viena -> FK Austria Wien
+AUT Austria Viena II -> FK Austria Viena
+AUT Rapid Viena II -> Sportklub Rapid Viena
+AUT Sturm Graz II -> SK Sturm Graz
+DEN Copenhague -> F.C. Copenhagen
+DEN AB -> Akademisk Boldklub
+NOR HamKam -> Hamarkameratene
+POL Legia Varsovia -> Legia Warsaw
+POL Wisła Cracovia -> Wisła Kraków
+POL Wieczysta Cracovia -> Wieczysta Kraków
+CZE Slavia Praga -> SK Slavia Prague
+CZE Sparta Praga -> AC Sparta Prague
+UKR Zorya Luhansk -> FC Zoryá Lugansk
+UKR Chornomorets Odesa -> FC Chornomorets Odessa
+UKR Obolon Kyiv -> FC Obolón-Brovar
+ROU Dinamo Bucarest -> FC Dinamo București
+ROU Rapid Bucarest -> FC Rapid București
+FIN KuPS -> Kuopion Palloseura
+LVA Riga FC -> Riga Football Club
+USA Nashville SC -> Nashville Soccer Club
+GUA Antigua GFC -> Antigua Guatemala Fútbol Club
+HON Génesis PN -> Club Deportivo Génesis Policía Nacional
+PAN Sporting San Miguelito -> Academia de Fútbol Sporting 1989 de Panamá
+KSA Al-Hilal -> Al Hilal SFC
+KSA Al-Qadsiah -> Al Qadsiah FC
+KSA Al-Shabab -> Al Shabab Club
+KSA Al-Taawoun -> Al Taawoun FC
+KSA Al-Fateh -> Al Fateh SC
+KSA Al-Faisaly -> Al Faisaly FC
+KSA Al-Raed -> Al Raed S.FC
+KSA Al-Wehda -> Al Wehda FC
+KSA Al-Adalah -> Al Adalah Club
+QAT Al-Duhail -> Al Duhail SC
+QAT Al-Ahli -> Al Ahli Sports Club
+QAT Al-Shahaniya -> Al Shahaniya SC
+UAE Al-Ain -> Al Ain FC
+UAE Al-Wasl -> Al Wasl F.C.
+UAE Al-Jazira -> Al Jazira Club
+NZL Wellington Phoenix Reserves -> Wellington Phoenix Football Club
+MAS Johor Darul Ta'zim -> Johor Darul Takzim FC
+VIE Thể Công-Viettel -> Thể Công–Viettel FC
+KUW Al-Kuwait -> Al-Shabab SC (Kuwait)
+KUW Al-Qadsia -> Qadsia SC
+SYR Homs Al-Fidaa -> Homs Al Fidaa SC
+MAR FUS Rabat -> Fath Union Sport
+MAR MA Tétouan -> Mogreb Atlético Tetuán
+CIV FC San-Pédro -> FC San Pédro
+SEN Jaraaf -> Association Sportive et Culturelle Diaraf
 
 Vacíos:
 --- Colón (Colón F.C.)
@@ -25,15 +300,306 @@ Vacíos:
 * '''Temporadas en [[Primera División de Uruguay|Primera División]]:''' 0
 * '''Temporadas en [[Segunda categoría de fútbol en Uruguay|Segunda División]]:''' 15° (1980-1987 / 2015-16 / 2017-2018 / 2023-presente)
 * '''Temporadas en [[Primera División Amateur de Uruguay|Primera C]]:''' 30 (1979 / 1988-1997 / 1999-2008/09 / 2010/
---- Başakşehir (İstanbul Başakşehir Futbol Kulübü)
+--- Paraguarí AC (Paraguarí Atlético Club)
+(sin sección de plantel)
+--- Independiente CG (Independiente FBC)
+== Jugadores destacados ==
+* [[Cristóbal Cubilla]]
+* [[Julián Coronel]]
+*[[Luis Bordon C.]]
+* [[Pedro Antonio López Alfonzo]]
+* [[Marcelo López ]]
+* [[Lorenzo Melgarejo]]
+
 == Jugadores ==
-{{AP|Categoría:Futbolistas del İstanbul Başakşehir Futbol Kulübü}}
+{{AP|Categoría:Futbolistas del Independiente de Campo Grande}}
 
-=== Plantel 2026/27 ===
+== Datos del club ==
+<small>'''Nota:''' actualizado a la temporada 2027.</small>
 
-{{Equipo de fútbol inicio con esquema|equipo=İstanbul Başakşehir F.K.|temporada=2026/2027|edad=sí|procedencia=sí|internacional=sí|nota=sí|texto=navy|fondo=orange}}
-| colspan=9 bgcolor=orange style="color:navy;" align=center| '''Porteros'''
-{{Jugador de fútbol con esquema|no=1|nac=TUR|pos=POR|nombre=[[Volkan Babacan]]|edad={{edad|11|08|1988}}|nota=|procedencia=[[Manisaspor]]|internacional=
+=== Competencias oficiales de la APF ===
+
+* '''Temporadas en [[Primera División de Paraguay|Primera División]] (4):''' ([[Torneo Apertura 2011 (Paraguay)|2011]]-[[Tor
+--- Benjamín Aceval (Club Dr. Benjamín Aceval)
+(sin sección de plantel)
+--- 3 de Noviembre (Club 3 de Noviembre)
+(sin sección de plantel)
+--- CNI (Institución Deportiva Colegio Nacional de Iquitos)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Colegio Nacional de Iquitos}}
+
+Notables jugadores de fútbol jugado por la CNI como el equipo nacional de titulares [[Ottorino Sartor]], [[Juan Cáceres|Juan "Papelito" Cáceres]] y [[Ramón Quiroga]], defensores como [[César Adriazola]], Juan Manuel Toyco, [[Roberto Arrelucea]], [[Ernesto Guillén]], Florentino Bernaola, Rufino Bernales e [[Israel Quijandría]], además de los delanteros [[Juan José Oré]], Bernabé Navarro, [[Ernesto Neyra]], [[Juan del Ág
+--- San Juan FC (Integración del Norte San Juan Fútbol Club)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Integración del Norte San Juan Fútbol Club}}
+
+== Entrenadores ==
+* {{bandera|ESP}} [[David Perdiguero Márquez|David Perdiguero]] (2026–)
+
+== Palmarés ==
+=== Torneos nacionales ===
+{| border="1" cellspacing="0" style="background: #f9f9f9; border: 2px #aaa solid; border-collapse: collapse; border-color: white; color:black; font-size: 95%;" width="100%"
+|- bgcolor="#c2d2e5"
+! width=20%|{{bandera|tamaño=15px|Bolivia}} Competición nacional
+! width=30%|Tí
+--- EM Huanuni (Club Empresa Minera Huanuni)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Club Empresa Minera Huanuni}}
+
+== Entrenadores ==
+{{AP|Categoría:Entrenadores del Club Empresa Minera Huanuni}}
+
+=== Cronología ===
+Los [[entrenador interino|entrenadores interinos]] aparecen en ''cursiva''.
+
+* {{bandera|Bolivia}} [[Ramiro Vargas]] <small>(2010)</small>
+* {{bandera|Bolivia}} Donato Morochi <small>(2010)</small>
+* {{bandera|Bolivia}} Williams Martínez <small>(2011)</small>
+* {{bandera|Argentina}} [[Domingo Alberto Sánchez|Domingo Sán
+--- Hobro (Hobro IK)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Hobro IK}}
+
+=== Jugadores destacados ===
+* {{bandera|CHI}} [[Danilo Arrieta]]
+
+== Entrenadores ==
+* [[Jakob Michelsen]] (2011-2012)
+* [[Klavs Rasmussen]] (2012-2013)
+* [[Jonas Dal Andersen]] (2013-)
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* {{official|http://www.hikfodbold.dk/}} {{da}}
+
+{{Control de autoridades}}
+[[Categoría:Equipos de fútbol de Dinamarca]]
+[[Categoría:Equipos de fútbol fundados en 1913]]
+[[Categoría:Dinamarca en 191
+--- Bukovyna (FSC Bukovyna Chernivtsi)
+(sin sección de plantel)
+--- Unión Coclé (Unión Coclé Fútbol Club)
+== Jugadores ==
+30 Juan Martínez {{bandera|Colombia}} 
+
+94 Frederick Gutiérrez {{bandera|Panamá}}
+
+16 Víctor Vásquez {{bandera|Panamá}}
+
+13 Luis Araúz {{bandera|Panamá}}
+
+7 Frederick Rodríguez {{bandera|Panamá}}
+
+8 Ricardo Martínez {{bandera|Panamá}}
+
+18 Henry López {{bandera|Panamá}}
+
+5 Stephen Smith {{bandera|Panamá}}
+
+2 José Herrera {{bandera|Panamá}}
+
+20 Andrés Villalobos {{bandera|Colombia}}
+
+6 Yaamell Menchaca {{bandera|Panamá}}
+
+9 Franklin Córdoba {{bandera|Panamá}}
+
+14 Keider Ortiz {{ban
+--- Walter Ferretti (Club Deportivo Walter Ferretti)
+== Plantel y cuerpo técnico ==
+''Última actualización: 12 de agosto, 2025''
+
+=== Jugadores ===
+
+{| class="wikitable sortable"
+! N.º
+! Posición
+! Nacionalidad
+! Nombre
+|-
+| align="center" |1
+| [[Guardameta_(fútbol)|ARQ]]
+| {{flagicon|NCA}} [[Nicaragua|NI]]
+| Cristhian Cerpa
+|-
+| align="center" |
+| [[Guardameta_(fútbol)|ARQ]]
+| {{flagicon|NCA}} [[Nicaragua|NI]]
+| 
+|-
+| align="center" |24
+|[[Guardameta_(fútbol)|ARQ]]
+|{{flagicon|NCA}} [[Nicaragua|NI]]
+|Huberts Ibarra
+|-
+| align="center" | 2
+| [[Def
+--- Delfines del Este (Delfines del Este Fútbol Club)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Delfines del Este Fútbol Club}}
+
+== Entrenadores ==
+
+{| align=center border=1 width=40% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|- bgcolor=blue style="color:white;"
+!width=72%|Entrenador 
+!width=28%|Período
+|-
+|align=left|{{bandera|CUB}} [[Clemente Domingo Hernández|Clemente Hernández]]||2015 - 
+|-
+|align=left|{{bandera|URU}} [[Miguel Bado]]||
+--- Violette (Violette Athletic Club)
+(sin sección de plantel)
+--- Defence Force (Defence Force F.C.)
+== Jugadores ==
+
+{{AP|Categoría:Futbolistas del Defence Force FC}}
+
+== Palmarés ==
+
+=== Torneos nacionales (37) ===
+* '''[[TT Pro League|Primera División de Trinidad y Tobago]] (26):'''
+** '''Liga de Puerto España (2):''' 1972, 1973
+** '''Liga Nacional (17)''' 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1984, 1985, 1987, 1989, 1990, 1992, 1993, 1995, 1996, 1997
+** '''TT Pro League (7):''' 1999, 2010-11, 2012-13, [[TT Pro League 2019-20|2019-20]], 2023, 2024–2025, 2025–2026 
+** '''TT Premier Footba
+--- Baniyas (Baniyas Club)
+== Jugadores ==
+{{AP|Categoría:Futbolistas del Baniyas SC}}
+
+== Entrenadores ==
+{{AP|Categoría:Entrenadores del Baniyas SC}}
+
+== Palmarés ==
+
+* '''[[División 1 de EAU|División 2 Group A]]: 2'''
+:: 1994–95, 2008–09
+
+* '''[[División 1 de EAU|División 2 Group B]]: 2'''
+:: 1997–98, 2004–05
+
+* '''[[Copa Presidente de Emiratos Árabes Unidos]]: 1'''
+:: 1991–92
+
+* '''[[Copa de Clubes Campeones del Golfo]]: 1'''
+:: 2013
+
+== Participación en competiciones de la AFC ==
+{| class="wikitable"
+|-
+! Temporada
+!
+--- Birkenhead United (Birkenhead United AFC)
+(sin sección de plantel)
+--- Cashmere Technical (Cashmere Technical FC)
+(sin sección de plantel)
+--- Miramar Rangers (Miramar Rangers AFC)
+(sin sección de plantel)
+--- Ferrymead Bays (Ferrymead Bays FC)
+(sin sección de plantel)
+--- Al-Khaldiya (Al-Khaldiya SC)
+(sin sección de plantel)
+--- Al-Nahda (Al-Nahda Club)
+== Jugadores destacados ==
+*{{bandera|Brasil}} [[Vítor Hugo Manique de Jesus|Vitor Hugo]]
+*{{bandera|Camerún}} [[Makadji Boukar]]
+*{{bandera|CIV}} [[Dadi Yakum]]
+*{{bandera|Kuwait}} [[Fahad Al Fahad Alhamad]]
+*{{bandera|Nigeria}} [[Sunday Charles Mankpam]]
+*{{bandera|Omán}} [[Mohamed Shibh]]
+*{{bandera|Togo}} [[Libambami Yedibahoma]]
+
+== Enlaces externos ==
+* [http://www.nahdhah.com/ Página oficial]
+* [http://www.rsssf.com/tableso/omancuphist.html Lista de Copas]
+* [https://web.archive.org/web/2
+--- Homs Al-Fidaa (Homs Al Fidaa SC)
+(sin sección de plantel)
+--- Paro (Paro FC)
+(sin sección de plantel)
+--- Nukuhetulu (Nukuhetulu FC)
+(sin sección de plantel)
+--- IR Tanger (Ittihad Tanger)
+(sin sección de plantel)
+--- COD Meknès (COD Meknès)
+(sin sección de plantel)
+--- RCA Zemamra (RCA Zemamra)
+(sin sección de plantel)
+--- ES Hammam Sousse (ES Hammam Sousse)
+(sin sección de plantel)
+--- PS Sakiet Eddaïer (PS Sakiet Eddaïer)
+(sin sección de plantel)
+--- Siwelele (Siwelele F.C.)
+(sin sección de plantel)
+--- Marumo Gallants (Marumo Gallants FC)
+(sin sección de plantel)
+--- Kruger United (Kruger United)
+(sin sección de plantel)
+--- Niger Tornadoes (Niger Tornadoes F.C.)
+(sin sección de plantel)
+--- Warri Wolves (Warri Wolves F.C.)
+(sin sección de plantel)
+--- Barau (Barau F.C.)
+(sin sección de plantel)
+--- Bibiani Gold Stars (Bibiani Gold Stars F.C.)
+(sin sección de plantel)
+--- Samartex (FC Samartex 1996)
+(sin sección de plantel)
+--- Heart of Lions (Heart of Lions F.C.)
+(sin sección de plantel)
+--- Vision (Vision F.C.)
+(sin sección de plantel)
+--- Stella Club (Stella Club d'Adjamé)
+(sin sección de plantel)
+--- CO Korhogo (CO Korhogo)
+==Jugadores==
+{{ap|categoría:futbolistas del CO Korhogo}}
+
+==Referencias==
+{{listaref}}
+
+==Enlaces externos==
+{{official|http://clubomnisportkorhogo.com/}}
+
+{{ORDENAR:Korhogo, CO}}
+
+[[Categoría:equipos de fútbol de Costa de Marfil]]
+[[Categoría:equipos de fútbol fundados en 1988]]
+--- Bouaké FC (Bouaké FC)
+(sin sección de plantel)
+--- Teungueth (Teungueth FC)
+(sin sección de plantel)
+--- US Gorée (Union Sportive Gorée)
+== Jugadores ==
+{{AP|categoría:futbolistas del Union Sportive Gorée}}
+
+=== Jugadores destacados ===
+* {{bandera|Senegal}} [[Alain Mendy]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tabless/senechamp.html Lista de Campeones]
+* [http://rsssf.com/tabless/senecuphist.html Lista de Copas]
+* [http://es.soccerway.com/teams/senegal/union-sportive-goreenne/ soccerway.com]
+* [http://scoreshelf.com/wmbb/en/US_Goree Torneos Continentales]
+
+{{ORDENAR:Goree, Union Sportive}}
+
+
+--- AS Pikine (AS Pikine)
+(sin sección de plantel)
+--- Diambars (Diambars FC)
+(sin sección de plantel)
+--- US Ouakam (US Ouakam)
+(sin sección de plantel)
+--- La Linguère (ASCE La Linguère)
+(sin sección de plantel)
+--- ASC HLM (ASC HLM)
+(sin sección de plantel)
 --- Aigles du Congo (Aigles du Congo)
 (sin sección de plantel)
 --- Maniema Union (AS Maniema Union)
@@ -46,13 +612,5 @@ Vacíos:
 (sin sección de plantel)
 --- AS Simba (AS Simba)
 (sin sección de plantel)
---- Lubumbashi Sport (Lubumbashi Sport)
-(sin sección de plantel)
 --- AC Rangers (Académic Club Rangers)
-(sin sección de plantel)
---- FC Renaissance (FC Renaissance du Congo)
-(sin sección de plantel)
---- Blessing FC (Blessing FC)
-(sin sección de plantel)
---- AS Saint-Luc (AS Saint-Luc)
 (sin sección de plantel)
