@@ -84,8 +84,13 @@ function fichaJug(x){
   const b=/\{\{\s*birth[ -]?(?:date|based)[^|}]*((?:\|[^|}]*)+)/i.exec(p.birth_date||p.dateofbirth||'');if(b){const v=b[1].split('|').map(s=>s.trim()).filter(s=>/^\d+$/.test(s));if(v[0]&&v[0].length===4)o.f=[+v[0],+v[1]||1,+v[2]||1].join('-');}
   o.q=limpio((p.position||'').replace(/\[\[([^\]|]+\|)?([^\]]+)\]\]/g,'$2')).slice(0,60);
   const h=/(\d)\.(\d\d)\s*m?/.exec(p.height||'')||/\|m=(\d)\.(\d+)/.exec(p.height||'');if(h)o.h=+(h[1]+h[2].padEnd(2,'0'));
-  let c=0,g=0,uc=0,ug=0,un='';for(let i=1;i<30;i++){if(p['clubs'+i]==null&&p['caps'+i]==null)continue;const a=num(p['caps'+i]),z=num(p['goals'+i]);c+=a;g+=z;if(a||p['clubs'+i]){uc=a;ug=z;un=limpio((p['clubs'+i]||'').replace(/\[\[([^\]|]+\|)?([^\]]+)\]\]/g,'$2'));}}
-  o.k=[c,g];o.u=[uc,ug,un.slice(0,40)];let s=0,sg=0;for(let i=1;i<12;i++){const nt=limpio(p['nationalteam'+i]||'');if(nt&&!/U-?\d|under|olymp| B\b|sub-/i.test(nt)){s+=num(p['nationalcaps'+i]);sg+=num(p['nationalgoals'+i]);}}
+  // el club de hoy es el que tiene los años abiertos (2025–); si está cedido, ese es el de la cesión
+  let c=0,g=0,uc=0,ug=0,un='',ua=null,ab=-1;for(let i=1;i<30;i++){if(p['clubs'+i]==null&&p['caps'+i]==null)continue;const a=num(p['caps'+i]),z=num(p['goals'+i]);c+=a;g+=z;
+    if(!(a||p['clubs'+i]))continue;const nm=limpio((p['clubs'+i]||'').replace(/\[\[([^\]|]+\|)?([^\]]+)\]\]/g,'$2')),ys=limpio(p['years'+i]||''),d=+(/\d{4}/.exec(ys)||[0])[0],abierto=/\d{4}\s*(?:[–—-]|&ndash;)\s*(?:present|presente|act)?\s*$/i.test(ys)||/\{\{\s*(?:0|spaces)/.test(ys)&&!/\d{4}.*\d{4}/.test(ys);
+    const v=abierto?(/→|loan/i.test(p['clubs'+i])?2:1)*10000+d:d;if(v>=ab){ab=v;uc=a;ug=z;un=nm;ua=d||null;}}
+  o.k=[c,g];o.u=[uc,ug,un.slice(0,40),ua];let s=0,sg=0,jv=0;for(const k in p){const m=/^national_?team(\d*)$/.exec(k);if(!m)continue;const nt=limpio(p[k]);if(!nt)continue;const cp=num(p['nationalcaps'+m[1]]||p['national_caps'+m[1]]),gl=num(p['nationalgoals'+m[1]]||p['national_goals'+m[1]]);
+    if(/\bU-?\s?\d\d|under-?\s?\d\d|olymp|ol[ií]mp| B\b(?!\])|sub-?\s?\d\d|youth/i.test(nt))jv+=cp;else{s+=cp;sg+=gl;}}
+  if(jv)o.sj=jv;
   if(s)o.s=[s,sg];return o;
 }
 
@@ -107,6 +112,7 @@ async function busca(w){const l=clubes.filter(chico);let k=0;
     for(const p of(j.query&&j.query.pages||[]).sort((a,b)=>a.index-b.index)){const x=p.revisions&&p.revisions[0].slots.main.content;if(!x||!esClub(x)||!sirve(c,p.title,x))continue;anota(c,w,{t:p.title,x,q:p.pageprops&&p.pageprops.wikibase_item});if(!chico(c))break;}
     if(k%50===0)dice(`busco los que faltan ${w}: ${k} de ${l.length}`);}}
 // Wikidata: los futbolistas que pasaron por cada club, con nacimiento
+const MUESTRA=[];
 async function wikidata(){
   const con=clubes.filter(c=>P[c.id].wd),W={};let k=0;
   for(const g of trozos(con,8)){
@@ -116,6 +122,15 @@ async function wikidata(){
     }catch(e){dice('wikidata: '+e.message);}
     k+=g.length;if(k%160===0)dice(`wikidata: ${k} de ${con.length} clubes`);await espera(600);}
   return W;
+}
+// cuánta gente buscó a cada jugador en los últimos dos meses: es la mejor señal pública de quién está de moda
+async function vistas(F){
+  const V=new Map();for(const w of['en','es']){const ts=[...F.keys()].filter(k=>k.startsWith(w+':')).map(k=>k.slice(3));let k=0;
+    for(const g of trozos(ts,50)){let c={};const m={};try{do{const j=await api(w,{action:'query',prop:'pageviews',pvipdays:'60',redirects:'1',titles:g.join('|'),...c});for(const r of[...(j.query&&j.query.normalized||[]),...(j.query&&j.query.redirects||[])])m[r.from]=r.to;
+        for(const p of j.query&&j.query.pages||[])if(p.pageviews)V.set(w+':'+p.title,Object.values(p.pageviews).reduce((a,b)=>a+(b||0),0));c=j.continue||null;}while(c);}catch(e){dice('vistas: '+e.message);}
+      for(const t of g){let f=t;for(let i=0;i<4&&m[f];i++)f=m[f];if(f!==t&&V.has(w+':'+f))V.set(w+':'+t,V.get(w+':'+f));}
+      k+=g.length;if(k%2500===0)dice(`vistas ${w}: ${k} de ${ts.length}`);}}
+  return V;
 }
 async function main(){
   dice(`${clubes.length} clubes`);
@@ -127,14 +142,15 @@ async function main(){
   const E={};{const l=clubes.filter(c=>P[c.id].w==='en'),es={};for(const g of trozos(l,50)){const j=await api('en',{action:'query',prop:'langlinks',lllang:'es',lllimit:'500',titles:g.map(c=>P[c.id].t).join('|')});for(const p of j.query&&j.query.pages||[])if(p.langlinks&&p.langlinks[0])es[p.title]=p.langlinks[0].title;}
     const T=l.filter(c=>es[P[c.id].t]);let k=0;for(const g of trozos(T,12)){const r=await textos('es',g.map(c=>es[P[c.id].t]));for(const c of g){const x=r[es[P[c.id].t]];if(!x)continue;const js=plantelDe(x.x),m=E[c.id]={};for(const j of js)if(j.f)m[base(j.n).trim()]=j.f;}k+=g.length;if(k%240===0)dice(`artículos en español: ${k} de ${T.length}`);}}
   const F=new Map();for(const w of['en','es']){const ts=[...new Set(clubes.flatMap(c=>P[c.id].w===w?P[c.id].j.filter(j=>j.a).map(j=>j.a):[]))];let k=0;
-    for(const g of trozos(ts,50)){const r=await textos(w,g,true);for(const t of g){let v=null;try{v=r[t]?fichaJug(r[t].x):null;}catch(e){}F.set(w+':'+t,v);}k+=g.length;if(k%2500===0)dice(`jugadores ${w}: ${k} de ${ts.length}`);}}
-  const W=await wikidata();
+    for(const g of trozos(ts,50)){const r=await textos(w,g,true);for(const t of g){let v=null;try{v=r[t]?fichaJug(r[t].x):null;}catch(e){}if(MUESTRA.length<3&&r[t]&&/national/i.test(r[t].x)&&v&&v.k[0]>60)MUESTRA.push(t+'\n'+(r[t].x.match(/^.*(?:national|years|clubs|caps).*$/gmi)||[]).join('\n').slice(0,1500));F.set(w+':'+t,v);}k+=g.length;if(k%2500===0)dice(`jugadores ${w}: ${k} de ${ts.length}`);}}
+  const W=process.env.CON_WIKIDATA?await wikidata():{};
   const pais={};for(const c of clubes){const o=W[P[c.id].wd];if(!o)continue;const m=pais[c.p]=pais[c.p]||{};for(const n in o)m[n]={...(m[n]||{}),...o[n]};}
   const uno=o=>{const v=Object.values(o||{});return v.length===1?v[0]:null;};
-  let nj=0,nf=0,nw=0,ne=0;const out={formato:'planteles',fecha:new Date().toISOString().slice(0,10),fuente:'Wikipedia (CC BY-SA 4.0) y Wikidata (CC0)',clubes:{}},porP={};
-  for(const c of clubes){const p=P[c.id],js=p.j.map(j=>{const f=p.w&&j.a?F.get(p.w+':'+j.a):null,o={n:j.n,d:j.d,p:j.p,c:j.c,...(j.f?{f:j.f}:{}),...(f||{})};nj++;
+  const VI=await vistas(F);let nj=0,nf=0,nw=0,ne=0;const out={formato:'planteles',fecha:new Date().toISOString().slice(0,10),fuente:'Wikipedia (CC BY-SA 4.0) y Wikidata (CC0)',clubes:{}},porP={};
+  for(const c of clubes){const p=P[c.id],js=p.j.map(j=>{const f=p.w&&j.a?F.get(p.w+':'+j.a):null,o={n:j.n,d:j.d,p:j.p,c:j.c,...(j.f?{f:j.f}:{}),...(f||{})};nj++;if(p.w&&j.a){const v=VI.get(p.w+':'+j.a);if(v)o.v=v;}
       if(!o.f){const e=(E[c.id]||{})[base(j.n).trim()];if(e){o.f=e;ne++;}}
       if(!o.f){const n=base(j.n).trim(),x=uno((W[p.wd]||{})[n])||(n.includes(' ')?uno((pais[c.p]||{})[n]):null);if(x){o.f=x.f;if(!o.h&&x.h)o.h=Math.round(x.h>3?x.h:x.h*100);o.wd=1;nw++;}}
+      if(!o.f){const a=((ANTES[c.id]||{}).j||[]).find(x=>x.n===j.n&&x.f);if(a){o.f=a.f;if(!o.h&&a.h)o.h=a.h;}}
       if(o.f)nf++;return o;});
     out.clubes[c.id]={n:c.n,w:p.w,t:p.t,y:p.y||undefined,j:js};const r=porP[c.p]=porP[c.p]||[0,0,0,0,[]];r[0]++;if(js.length>=16)r[1]++;else r[4].push(c.n+(p.t?` (${js.length}, ${p.t})`:' (sin artículo)'));r[2]+=js.length;r[3]+=js.filter(j=>j.f).length;}
   dice(`Listo: ${clubes.filter(c=>P[c.id].j.length>=16).length} de ${clubes.length} clubes, ${nj} jugadores, ${nf} con nacimiento (${nw} por Wikidata, ${ne} por el artículo en español), ${pedidos} pedidos`);
@@ -144,6 +160,6 @@ async function main(){
   // lo que no se pidió queda como estaba; un plantel nuevo vacío no pisa uno que ya había
   for(const k in ANTES)if(!out.clubes[k]||out.clubes[k].j.length<ANTES[k].j.length*.6)out.clubes[k]=ANTES[k];
   fs.writeFileSync('planteles/planteles.json',JSON.stringify(out));
-  fs.writeFileSync('planteles/informe.txt',[...LOG,'',...Object.entries(porP).map(([p,r])=>`${p}: ${r[1]}/${r[0]} clubes, ${r[2]} jugadores, ${r[3]} con nacimiento${r[4].length?'. Faltan: '+r[4].join(', '):''}`),'','Años: '+JSON.stringify(an),'','Nombre distinto:',...raro,'','Vacíos:',...vacios].join('\n'));
+  fs.writeFileSync('planteles/informe.txt',[...LOG,'',...Object.entries(porP).map(([p,r])=>`${p}: ${r[1]}/${r[0]} clubes, ${r[2]} jugadores, ${r[3]} con nacimiento${r[4].length?'. Faltan: '+r[4].join(', '):''}`),'','Años: '+JSON.stringify(an),'','Nombre distinto:',...raro,'','Muestra:',...MUESTRA,'','Vacíos:',...vacios].join('\n'));
 }
 main().catch(e=>{dice('CORTADO '+e.stack);fs.writeFileSync('planteles/informe.txt',LOG.join('\n'));});
