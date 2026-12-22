@@ -39,7 +39,7 @@ function param(t){const o={},ps=[];let n=0,a='';for(let i=0;i<t.length;i++){cons
   ps.slice(1).forEach((p,i)=>{const e=p.indexOf('=');if(e>0)o[p.slice(0,e).trim().toLowerCase()]=p.slice(e+1).trim();else o[i+1]=p.trim();});return o;}
 function plantillas(x,re){const o=[];let m;re.lastIndex=0;while((m=re.exec(x))){let n=0,i=m.index;for(;i<x.length;i++){const d=x.substr(i,2);if(d==='{{'){n++;i++;}else if(d==='}}'){n--;i++;if(!n)break;}}o.push(x.slice(m.index+2,i-1));re.lastIndex=i;}return o;}
 const FUERA=/loan|cedid|pr[ée]stamo|reserve|academy|youth|under|u-?\s?\d\d|sub-?\s?\d\d|former|notable|women|femenin|retired|staff|b team|juvenil|dorsales|hist[oó]ric|captain|capitan|award|record|other players|dual|player of|transfer|altas|bajas|out\b/i;
-const PRE=/\{\{\s*(?:fs player|fs2 player|football squad player2?|jugador de f[uú]tbol|jugador)\s*\|/gi;
+const PRE=/\{\{\s*(?:fs player|fs2 player|football squad player2?|jugador de f[uú]tbol con esquema|jugador de f[uú]tbol|jugador)\s*\|/gi;
 const POS={gk:'P',por:'P',arq:'P',df:'D',def:'D',cb:'D',lb:'D',rb:'D',mf:'M',med:'M',cen:'M',vol:'M',fw:'A',del:'A',st:'A',dl:'A'};
 function plantelDe(x){
   x=x.replace(/<!--[\s\S]*?-->/g,'');const sec=[];let u=0,ti='';const re=/^(={2,5})\s*(.+?)\s*\1\s*$/gm;let m,niv=[];
@@ -53,7 +53,7 @@ function plantelDe(x){
       const l=/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/.exec(nm),il=/\{\{ill\|([^|}]+)/i.exec(nm),first=p.first||'',last=p.last||'';
       const n=limpio(l?(l[2]||l[1]).replace(/ \(.*\)$/,''):il?il[1]:nm).replace(/\{\{[\s\S]*?\}\}/g,'').trim();if(!n||n.length>50||vis.has(n))continue;
       const o=limpio(p.other||p.otro||'');if(/\bloan(ed)? (to|out)|cedido a\b/i.test(o))continue;vis.add(n);
-      js.push({n,a:l?l[1].trim():null,d:parseInt(p.no||p.num||'')||null,p:POS[(p.pos||'').toLowerCase().slice(0,3).trim()]||POS[(p.pos||'').toLowerCase().slice(0,2)]||null,c:limpio(p.nat||p.nac||'').slice(0,30)||null});}
+      const ed=/\{\{\s*edad\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d{4})/i.exec(p.edad||p.age||'');js.push({n,...(ed?{f:[+ed[3],+ed[2],+ed[1]].join('-')}:{}),a:l?l[1].trim():null,d:parseInt(p.no||p.num||'')||null,p:POS[(p.pos||'').toLowerCase().slice(0,3).trim()]||POS[(p.pos||'').toLowerCase().slice(0,2)]||null,c:limpio(p.nat||p.nac||'').slice(0,30)||null});}
     if(js.length>=16)break;}
   return js.slice(0,45);
 }
@@ -120,17 +120,21 @@ async function main(){
   await pasada('en',c=>c.w||c.completo||c.n);await pasada('en',c=>/\bF\.?C\.?\b|club/i.test(c.n)?c.n:c.n+' FC');await pasada('es',c=>c.completo||c.n);
   await busca('en');await busca('es');
   for(const c of clubes)P[c.id]=P[c.id]||{w:null,t:null,j:[]};
+  // el artículo en español suele traer la fecha de nacimiento al lado de cada jugador
+  const E={};{const l=clubes.filter(c=>P[c.id].w==='en'),es={};for(const g of trozos(l,50)){const j=await api('en',{action:'query',prop:'langlinks',lllang:'es',lllimit:'500',titles:g.map(c=>P[c.id].t).join('|')});for(const p of j.query&&j.query.pages||[])if(p.langlinks&&p.langlinks[0])es[p.title]=p.langlinks[0].title;}
+    const T=l.filter(c=>es[P[c.id].t]);let k=0;for(const g of trozos(T,12)){const r=await textos('es',g.map(c=>es[P[c.id].t]));for(const c of g){const x=r[es[P[c.id].t]];if(!x)continue;const js=plantelDe(x.x),m=E[c.id]={};for(const j of js)if(j.f)m[base(j.n).trim()]=j.f;}k+=g.length;if(k%240===0)dice(`artículos en español: ${k} de ${T.length}`);}}
   const F=new Map();for(const w of['en','es']){const ts=[...new Set(clubes.flatMap(c=>P[c.id].w===w?P[c.id].j.filter(j=>j.a).map(j=>j.a):[]))];let k=0;
     for(const g of trozos(ts,50)){const r=await textos(w,g,true);for(const t of g){let v=null;try{v=r[t]?fichaJug(r[t].x):null;}catch(e){}F.set(w+':'+t,v);}k+=g.length;if(k%2500===0)dice(`jugadores ${w}: ${k} de ${ts.length}`);}}
   const W=await wikidata();
   const pais={};for(const c of clubes){const o=W[P[c.id].wd];if(!o)continue;const m=pais[c.p]=pais[c.p]||{};for(const n in o)m[n]={...(m[n]||{}),...o[n]};}
   const uno=o=>{const v=Object.values(o||{});return v.length===1?v[0]:null;};
-  let nj=0,nf=0,nw=0;const out={formato:'planteles',fecha:new Date().toISOString().slice(0,10),fuente:'Wikipedia (CC BY-SA 4.0) y Wikidata (CC0)',clubes:{}},porP={};
-  for(const c of clubes){const p=P[c.id],js=p.j.map(j=>{const f=p.w&&j.a?F.get(p.w+':'+j.a):null,o={n:j.n,d:j.d,p:j.p,c:j.c,...(f||{})};nj++;
+  let nj=0,nf=0,nw=0,ne=0;const out={formato:'planteles',fecha:new Date().toISOString().slice(0,10),fuente:'Wikipedia (CC BY-SA 4.0) y Wikidata (CC0)',clubes:{}},porP={};
+  for(const c of clubes){const p=P[c.id],js=p.j.map(j=>{const f=p.w&&j.a?F.get(p.w+':'+j.a):null,o={n:j.n,d:j.d,p:j.p,c:j.c,...(j.f?{f:j.f}:{}),...(f||{})};nj++;
+      if(!o.f){const e=(E[c.id]||{})[base(j.n).trim()];if(e){o.f=e;ne++;}}
       if(!o.f){const n=base(j.n).trim(),x=uno((W[p.wd]||{})[n])||(n.includes(' ')?uno((pais[c.p]||{})[n]):null);if(x){o.f=x.f;if(!o.h&&x.h)o.h=Math.round(x.h>3?x.h:x.h*100);o.wd=1;nw++;}}
       if(o.f)nf++;return o;});
     out.clubes[c.id]={n:c.n,w:p.w,t:p.t,y:p.y||undefined,j:js};const r=porP[c.p]=porP[c.p]||[0,0,0,0,[]];r[0]++;if(js.length>=16)r[1]++;else r[4].push(c.n+(p.t?` (${js.length}, ${p.t})`:' (sin artículo)'));r[2]+=js.length;r[3]+=js.filter(j=>j.f).length;}
-  dice(`Listo: ${clubes.filter(c=>P[c.id].j.length>=16).length} de ${clubes.length} clubes, ${nj} jugadores, ${nf} con nacimiento (${nw} por Wikidata), ${pedidos} pedidos`);
+  dice(`Listo: ${clubes.filter(c=>P[c.id].j.length>=16).length} de ${clubes.length} clubes, ${nj} jugadores, ${nf} con nacimiento (${nw} por Wikidata, ${ne} por el artículo en español), ${pedidos} pedidos`);
   const raro=clubes.filter(c=>P[c.id].t&&!base(P[c.id].t).includes(base(c.n).split(' ').pop())).map(c=>`${c.p} ${c.n} -> ${P[c.id].t}`),an={};for(const c of clubes)an[P[c.id].y||'?']=(an[P[c.id].y||'?']||0)+1;
   // de los que tienen artículo pero no se les leyó el plantel, un pedazo para ver cómo está escrito
   const vacios=clubes.filter(c=>P[c.id].x0).slice(0,60).map(c=>{const x=P[c.id].x0,i=x.search(/^=+\s*(?:current squad|first[- ]team|squad|players|plantilla|plantel|jugadores)/im);return`--- ${c.n} (${P[c.id].t})\n${i<0?'(sin sección de plantel)':x.slice(i,i+500)}`;});
