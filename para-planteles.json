@@ -1,0 +1,11441 @@
+{
+"formato": "lista-de-clubes",
+"clubes": [
+{
+"id": "t1",
+"n": "Peñarol",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Peñarol"
+},
+{
+"id": "t2",
+"n": "Nacional",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Nacional de Football"
+},
+{
+"id": "t3",
+"n": "Liverpool",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Liverpool Fútbol Club"
+},
+{
+"id": "t4",
+"n": "Defensor Sporting",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Defensor Sporting Club"
+},
+{
+"id": "t5",
+"n": "Racing",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Racing Club de Montevideo"
+},
+{
+"id": "t6",
+"n": "Montevideo City Torque",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Montevideo City Torque"
+},
+{
+"id": "t7",
+"n": "Boston River",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Boston River"
+},
+{
+"id": "t8",
+"n": "Danubio",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Danubio Fútbol Club"
+},
+{
+"id": "t9",
+"n": "Montevideo Wanderers",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Montevideo Wanderers Fútbol Club"
+},
+{
+"id": "t10",
+"n": "Cerro Largo",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Cerro Largo Fútbol Club"
+},
+{
+"id": "t11",
+"n": "Juventud",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Juventud"
+},
+{
+"id": "t12",
+"n": "Cerro",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Cerro"
+},
+{
+"id": "t13",
+"n": "Deportivo Maldonado",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Deportivo Maldonado"
+},
+{
+"id": "t14",
+"n": "Progreso",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Progreso"
+},
+{
+"id": "t15",
+"n": "Albion",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Albion Football Club"
+},
+{
+"id": "t16",
+"n": "Central Español",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Central Español Fútbol Club"
+},
+{
+"id": "t17",
+"n": "River Plate",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético River Plate"
+},
+{
+"id": "t18",
+"n": "Plaza Colonia",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Plaza Colonia de Deportes"
+},
+{
+"id": "t19",
+"n": "Fénix",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Centro Atlético Fénix"
+},
+{
+"id": "t20",
+"n": "Miramar Misiones",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Sportivo Miramar Misiones"
+},
+{
+"id": "t21",
+"n": "Rentistas",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Rentistas"
+},
+{
+"id": "t22",
+"n": "Colón",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Colón Fútbol Club"
+},
+{
+"id": "t23",
+"n": "Atenas",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Atlético Atenas"
+},
+{
+"id": "t24",
+"n": "Uruguay Montevideo",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Uruguay Montevideo Football Club"
+},
+{
+"id": "t25",
+"n": "Cerrito",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Sportivo Cerrito"
+},
+{
+"id": "t26",
+"n": "Huracán",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Huracán Fútbol Club"
+},
+{
+"id": "t27",
+"n": "Tacuarembó",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Tacuarembó Fútbol Club"
+},
+{
+"id": "t28",
+"n": "La Luz",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "La Luz Fútbol Club"
+},
+{
+"id": "t29",
+"n": "Oriental",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Club Oriental de Fútbol"
+},
+{
+"id": "t30",
+"n": "Paysandú",
+"p": "URU",
+"pais": "Uruguay",
+"completo": "Paysandú Fútbol Club"
+},
+{
+"id": "t31",
+"n": "River Plate",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético River Plate"
+},
+{
+"id": "t32",
+"n": "Boca Juniors",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Boca Juniors"
+},
+{
+"id": "t33",
+"n": "Racing Club",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Racing Club"
+},
+{
+"id": "t34",
+"n": "Estudiantes",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Estudiantes de La Plata"
+},
+{
+"id": "t35",
+"n": "Vélez Sarsfield",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Vélez Sarsfield"
+},
+{
+"id": "t36",
+"n": "Talleres",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Talleres"
+},
+{
+"id": "t37",
+"n": "Rosario Central",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Rosario Central"
+},
+{
+"id": "t38",
+"n": "Independiente",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Independiente"
+},
+{
+"id": "t39",
+"n": "Argentinos Juniors",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Asociación Atlética Argentinos Juniors"
+},
+{
+"id": "t40",
+"n": "Lanús",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Lanús"
+},
+{
+"id": "t41",
+"n": "San Lorenzo",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético San Lorenzo de Almagro"
+},
+{
+"id": "t42",
+"n": "Huracán",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Huracán"
+},
+{
+"id": "t43",
+"n": "Belgrano",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Belgrano"
+},
+{
+"id": "t44",
+"n": "Tigre",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Tigre"
+},
+{
+"id": "t45",
+"n": "Defensa y Justicia",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Social y Deportivo Defensa y Justicia"
+},
+{
+"id": "t46",
+"n": "Newell's Old Boys",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Newell's Old Boys"
+},
+{
+"id": "t47",
+"n": "Gimnasia La Plata",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club de Gimnasia y Esgrima La Plata"
+},
+{
+"id": "t48",
+"n": "Platense",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Platense"
+},
+{
+"id": "t49",
+"n": "Barracas Central",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Barracas Central"
+},
+{
+"id": "t50",
+"n": "Unión",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Unión"
+},
+{
+"id": "t51",
+"n": "Instituto",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Instituto Atlético Central Córdoba"
+},
+{
+"id": "t52",
+"n": "Banfield",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Banfield"
+},
+{
+"id": "t53",
+"n": "Atlético Tucumán",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Tucumán"
+},
+{
+"id": "t54",
+"n": "Independiente Rivadavia",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Sportivo Independiente Rivadavia"
+},
+{
+"id": "t55",
+"n": "Central Córdoba",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Central Córdoba"
+},
+{
+"id": "t56",
+"n": "Sarmiento",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Sarmiento"
+},
+{
+"id": "t57",
+"n": "Deportivo Riestra",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Deportivo Riestra Asociación de Fomento Barrio Colón"
+},
+{
+"id": "t58",
+"n": "Aldosivi",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Aldosivi"
+},
+{
+"id": "t59",
+"n": "Gimnasia de Mendoza",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Gimnasia y Esgrima"
+},
+{
+"id": "t60",
+"n": "Estudiantes de Río Cuarto",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Asociación Atlética Estudiantes"
+},
+{
+"id": "t61",
+"n": "Godoy Cruz",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Deportivo Godoy Cruz Antonio Tomba"
+},
+{
+"id": "t62",
+"n": "San Martín de San Juan",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético San Martín"
+},
+{
+"id": "t63",
+"n": "San Martín de Tucumán",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético San Martín"
+},
+{
+"id": "t64",
+"n": "Colón",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Colón"
+},
+{
+"id": "t65",
+"n": "Chacarita Juniors",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Chacarita Juniors"
+},
+{
+"id": "t66",
+"n": "Ferro Carril Oeste",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Ferro Carril Oeste"
+},
+{
+"id": "t67",
+"n": "Quilmes",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Quilmes Atlético Club"
+},
+{
+"id": "t68",
+"n": "Almirante Brown",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Almirante Brown"
+},
+{
+"id": "t69",
+"n": "Atlanta",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Atlanta"
+},
+{
+"id": "t70",
+"n": "All Boys",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético All Boys"
+},
+{
+"id": "t71",
+"n": "Deportivo Morón",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Deportivo Morón"
+},
+{
+"id": "t72",
+"n": "Gimnasia de Jujuy",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Gimnasia y Esgrima"
+},
+{
+"id": "t73",
+"n": "Agropecuario",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Agropecuario Argentino"
+},
+{
+"id": "t74",
+"n": "Patronato",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Patronato de la Juventud Católica"
+},
+{
+"id": "t75",
+"n": "Temperley",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Temperley"
+},
+{
+"id": "t76",
+"n": "Nueva Chicago",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Nueva Chicago"
+},
+{
+"id": "t77",
+"n": "Estudiantes de Caseros",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Estudiantes"
+},
+{
+"id": "t78",
+"n": "Mitre",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Mitre"
+},
+{
+"id": "t79",
+"n": "Chaco For Ever",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Chaco For Ever"
+},
+{
+"id": "t80",
+"n": "Atlético Rafaela",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Asociación Mutual Social y Deportiva Atlético de Rafaela"
+},
+{
+"id": "t81",
+"n": "Flamengo",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Clube de Regatas do Flamengo"
+},
+{
+"id": "t82",
+"n": "Palmeiras",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Sociedade Esportiva Palmeiras"
+},
+{
+"id": "t83",
+"n": "Botafogo",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Botafogo de Futebol e Regatas"
+},
+{
+"id": "t84",
+"n": "Cruzeiro",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Cruzeiro Esporte Clube"
+},
+{
+"id": "t85",
+"n": "Fluminense",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Fluminense Football Club"
+},
+{
+"id": "t86",
+"n": "São Paulo",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "São Paulo Futebol Clube"
+},
+{
+"id": "t87",
+"n": "Atlético Mineiro",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Clube Atlético Mineiro"
+},
+{
+"id": "t88",
+"n": "Internacional",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Sport Club Internacional"
+},
+{
+"id": "t89",
+"n": "Corinthians",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Sport Club Corinthians Paulista"
+},
+{
+"id": "t90",
+"n": "Bahia",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Esporte Clube Bahia"
+},
+{
+"id": "t91",
+"n": "Grêmio",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Grêmio Foot-Ball Porto Alegrense"
+},
+{
+"id": "t92",
+"n": "Mirassol",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Mirassol Futebol Clube"
+},
+{
+"id": "t93",
+"n": "Red Bull Bragantino",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Red Bull Bragantino"
+},
+{
+"id": "t94",
+"n": "Vasco da Gama",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Club de Regatas Vasco da Gama"
+},
+{
+"id": "t95",
+"n": "Santos",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Santos Futebol Clube"
+},
+{
+"id": "t96",
+"n": "Athletico Paranaense",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Club Athletico Paranaense"
+},
+{
+"id": "t97",
+"n": "Vitória",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Esporte Clube Vitória"
+},
+{
+"id": "t98",
+"n": "Coritiba",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Coritiba Foot Ball Club"
+},
+{
+"id": "t99",
+"n": "Chapecoense",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Associação Chapecoense de Futebol"
+},
+{
+"id": "t100",
+"n": "Remo",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Clube do Remo"
+},
+{
+"id": "t101",
+"n": "Fortaleza",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Fortaleza Esporte Clube"
+},
+{
+"id": "t102",
+"n": "Ceará",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Ceará Sporting Club"
+},
+{
+"id": "t103",
+"n": "Sport Recife",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Sport Club do Recife"
+},
+{
+"id": "t104",
+"n": "Juventude",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Esporte Clube Juventude"
+},
+{
+"id": "t105",
+"n": "Goiás",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Goiás Esporte Clube"
+},
+{
+"id": "t106",
+"n": "Novorizontino",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Grêmio Novorizontino"
+},
+{
+"id": "t107",
+"n": "Cuiabá",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Cuiabá Esporte Clube"
+},
+{
+"id": "t108",
+"n": "América Mineiro",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "América Futebol Clube"
+},
+{
+"id": "t109",
+"n": "Atlético Goianiense",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Atlético Clube Goianiense"
+},
+{
+"id": "t110",
+"n": "Criciúma",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Criciúma Esporte Clube"
+},
+{
+"id": "t111",
+"n": "CRB",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Clube de Regatas Brasil"
+},
+{
+"id": "t112",
+"n": "Avaí",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Avaí Futebol Clube"
+},
+{
+"id": "t113",
+"n": "Vila Nova",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Vila Nova Futebol Clube"
+},
+{
+"id": "t114",
+"n": "Operário Ferroviário",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Operário Ferroviário Esporte Clube"
+},
+{
+"id": "t115",
+"n": "Ponte Preta",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Associação Atlética Ponte Preta"
+},
+{
+"id": "t116",
+"n": "Náutico",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Clube Náutico Capibaribe"
+},
+{
+"id": "t117",
+"n": "Botafogo-SP",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Botafogo Futebol Clube"
+},
+{
+"id": "t118",
+"n": "Londrina",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Londrina Esporte Clube"
+},
+{
+"id": "t119",
+"n": "Athletic Club",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "Athletic Club"
+},
+{
+"id": "t120",
+"n": "São Bernardo",
+"p": "BRA",
+"pais": "Brasil",
+"completo": "São Bernardo Futebol Clube"
+},
+{
+"id": "t121",
+"n": "Olimpia",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Olimpia"
+},
+{
+"id": "t122",
+"n": "Cerro Porteño",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Cerro Porteño"
+},
+{
+"id": "t123",
+"n": "Libertad",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Libertad"
+},
+{
+"id": "t124",
+"n": "Guaraní",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Guaraní"
+},
+{
+"id": "t125",
+"n": "Nacional",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Nacional"
+},
+{
+"id": "t126",
+"n": "Sportivo Luqueño",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo Luqueño"
+},
+{
+"id": "t127",
+"n": "Sportivo Trinidense",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo Trinidense"
+},
+{
+"id": "t128",
+"n": "2 de Mayo",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo 2 de Mayo"
+},
+{
+"id": "t129",
+"n": "Sportivo Ameliano",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo Ameliano"
+},
+{
+"id": "t130",
+"n": "General Caballero JLM",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club General Caballero (Juan León Mallorquín)"
+},
+{
+"id": "t131",
+"n": "Recoleta",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Recoleta Football Club"
+},
+{
+"id": "t132",
+"n": "Rubio Ñu",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Rubio Ñu"
+},
+{
+"id": "t133",
+"n": "Colo-Colo",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Social y Deportivo Colo-Colo"
+},
+{
+"id": "t134",
+"n": "Universidad de Chile",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Universidad de Chile"
+},
+{
+"id": "t135",
+"n": "Universidad Católica",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Universidad Católica"
+},
+{
+"id": "t136",
+"n": "Coquimbo Unido",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Coquimbo Unido"
+},
+{
+"id": "t137",
+"n": "O'Higgins",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo O'Higgins"
+},
+{
+"id": "t138",
+"n": "Audax Italiano",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Audax Italiano"
+},
+{
+"id": "t139",
+"n": "Palestino",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Palestino"
+},
+{
+"id": "t140",
+"n": "Huachipato",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Huachipato"
+},
+{
+"id": "t141",
+"n": "Everton",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Everton de Viña del Mar"
+},
+{
+"id": "t142",
+"n": "Cobresal",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Cobresal"
+},
+{
+"id": "t143",
+"n": "Unión La Calera",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Unión La Calera"
+},
+{
+"id": "t144",
+"n": "Ñublense",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Ñublense"
+},
+{
+"id": "t145",
+"n": "Deportes La Serena",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes La Serena"
+},
+{
+"id": "t146",
+"n": "Deportes Limache",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Limache"
+},
+{
+"id": "t147",
+"n": "Universidad de Concepción",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Universidad de Concepción"
+},
+{
+"id": "t148",
+"n": "Deportes Iquique",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Iquique"
+},
+{
+"id": "t149",
+"n": "Atlético Nacional",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Atlético Nacional S. A."
+},
+{
+"id": "t150",
+"n": "Millonarios",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Azul y Blanco Millonarios Fútbol Club S. A."
+},
+{
+"id": "t151",
+"n": "Junior",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Junior F. C. S. A."
+},
+{
+"id": "t152",
+"n": "América de Cali",
+"p": "COL",
+"pais": "Colombia",
+"completo": "América de Cali S. A."
+},
+{
+"id": "t153",
+"n": "Independiente Santa Fe",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Independiente Santa Fe"
+},
+{
+"id": "t154",
+"n": "Deportes Tolima",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Deportes Tolima S. A."
+},
+{
+"id": "t155",
+"n": "Independiente Medellín",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Deportivo Independiente Medellín"
+},
+{
+"id": "t156",
+"n": "Atlético Bucaramanga",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Atlético Bucaramanga"
+},
+{
+"id": "t157",
+"n": "Once Caldas",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Once Caldas S. A."
+},
+{
+"id": "t158",
+"n": "Deportivo Cali",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Profesional Deportivo Cali S. A."
+},
+{
+"id": "t159",
+"n": "Deportivo Pereira",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Deportivo Pereira F. C. S. A."
+},
+{
+"id": "t160",
+"n": "Águilas Doradas",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Águilas Doradas S. A."
+},
+{
+"id": "t161",
+"n": "Fortaleza CEIF",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Fortaleza Fútbol Club (CEIF)"
+},
+{
+"id": "t162",
+"n": "Internacional de Bogotá",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Internacional de Bogotá"
+},
+{
+"id": "t163",
+"n": "Envigado",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Envigado Fútbol Club S. A."
+},
+{
+"id": "t164",
+"n": "Alianza FC",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Alianza Fútbol Club"
+},
+{
+"id": "t165",
+"n": "Deportivo Pasto",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Profesional Deportivo Pasto S. A."
+},
+{
+"id": "t166",
+"n": "Boyacá Chicó",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Boyacá Chicó Fútbol Club S. A."
+},
+{
+"id": "t167",
+"n": "Llaneros",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Llaneros Fútbol Club S. A."
+},
+{
+"id": "t168",
+"n": "Unión Magdalena",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Unión Magdalena"
+},
+{
+"id": "t169",
+"n": "Independiente del Valle",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club de Alto Rendimiento Especializado Independiente del Valle"
+},
+{
+"id": "t170",
+"n": "LDU Quito",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Liga Deportiva Universitaria de Quito"
+},
+{
+"id": "t171",
+"n": "Barcelona SC",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Barcelona Sporting Club"
+},
+{
+"id": "t172",
+"n": "Emelec",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Sport Emelec"
+},
+{
+"id": "t173",
+"n": "Universidad Católica",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo Universidad Católica"
+},
+{
+"id": "t174",
+"n": "Aucas",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Sociedad Deportiva Aucas"
+},
+{
+"id": "t175",
+"n": "Deportivo Cuenca",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo Cuenca"
+},
+{
+"id": "t176",
+"n": "Orense",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Orense Sporting Club"
+},
+{
+"id": "t177",
+"n": "El Nacional",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo El Nacional"
+},
+{
+"id": "t178",
+"n": "Macará",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Social y Deportivo Macará"
+},
+{
+"id": "t179",
+"n": "Delfín",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Delfín Sporting Club"
+},
+{
+"id": "t180",
+"n": "Técnico Universitario",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo Técnico Universitario"
+},
+{
+"id": "t181",
+"n": "Mushuc Runa",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Mushuc Runa Sporting Club"
+},
+{
+"id": "t182",
+"n": "Libertad",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Libertad Fútbol Club"
+},
+{
+"id": "t183",
+"n": "Manta",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Manta Fútbol Club"
+},
+{
+"id": "t184",
+"n": "Vinotinto",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Vinotinto Fútbol Club Ecuador"
+},
+{
+"id": "t185",
+"n": "Universitario",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Universitario de Deportes"
+},
+{
+"id": "t186",
+"n": "Alianza Lima",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Alianza Lima"
+},
+{
+"id": "t187",
+"n": "Sporting Cristal",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Sporting Cristal"
+},
+{
+"id": "t188",
+"n": "Melgar",
+"p": "PER",
+"pais": "Perú",
+"completo": "Foot Ball Club Melgar"
+},
+{
+"id": "t189",
+"n": "Cienciano",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Cienciano"
+},
+{
+"id": "t190",
+"n": "Cusco FC",
+"p": "PER",
+"pais": "Perú",
+"completo": "Cusco Fútbol Club"
+},
+{
+"id": "t191",
+"n": "Sport Huancayo",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Sport Huancayo"
+},
+{
+"id": "t192",
+"n": "ADT",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Deportiva Tarma"
+},
+{
+"id": "t193",
+"n": "Deportivo Garcilaso",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Garcilaso"
+},
+{
+"id": "t194",
+"n": "Alianza Atlético",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Deportiva Club Alianza Atlético de Sullana"
+},
+{
+"id": "t195",
+"n": "Atlético Grau",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Atlético Grau"
+},
+{
+"id": "t196",
+"n": "Sport Boys",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Sport Boys Association"
+},
+{
+"id": "t197",
+"n": "Juan Pablo II",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Club Deportivo Juan Pablo II College"
+},
+{
+"id": "t198",
+"n": "Comerciantes Unidos",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Social, Deportiva y Cultural Comerciantes Unidos"
+},
+{
+"id": "t199",
+"n": "Los Chankas",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Los Chankas CYC"
+},
+{
+"id": "t200",
+"n": "UTC",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Cultural y Deportivo Universidad Técnica de Cajamarca"
+},
+{
+"id": "t201",
+"n": "Ayacucho FC",
+"p": "PER",
+"pais": "Perú",
+"completo": "Ayacucho Fútbol Club"
+},
+{
+"id": "t202",
+"n": "Deportivo Moquegua",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Moquegua"
+},
+{
+"id": "t203",
+"n": "Bolívar",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Bolívar"
+},
+{
+"id": "t204",
+"n": "The Strongest",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club The Strongest"
+},
+{
+"id": "t205",
+"n": "Always Ready",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Always Ready"
+},
+{
+"id": "t206",
+"n": "Blooming",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Social, Cultural y Deportivo Blooming"
+},
+{
+"id": "t207",
+"n": "Oriente Petrolero",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo y Cultural Oriente Petrolero"
+},
+{
+"id": "t208",
+"n": "Wilstermann",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Jorge Wilstermann"
+},
+{
+"id": "t209",
+"n": "Nacional Potosí",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Atlético Nacional Potosí"
+},
+{
+"id": "t210",
+"n": "Aurora",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Aurora"
+},
+{
+"id": "t211",
+"n": "Independiente Petrolero",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Independiente Petrolero"
+},
+{
+"id": "t212",
+"n": "Real Tomayapo",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo y Cultural Real Tomayapo"
+},
+{
+"id": "t213",
+"n": "GV San José",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Gualberto Villarroel Club Deportivo San José"
+},
+{
+"id": "t214",
+"n": "Guabirá",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Socio Cultural Guabirá"
+},
+{
+"id": "t215",
+"n": "San Antonio Bulo Bulo",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo San Antonio del Trópico"
+},
+{
+"id": "t216",
+"n": "Universitario de Vinto",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Fútbol Club Universitario"
+},
+{
+"id": "t217",
+"n": "Real Oruro",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Totora Real Oruro"
+},
+{
+"id": "t218",
+"n": "ABB",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Academia del Balompié Boliviano"
+},
+{
+"id": "t219",
+"n": "Deportivo Táchira",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Deportivo Táchira Fútbol Club"
+},
+{
+"id": "t220",
+"n": "Caracas",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Caracas Fútbol Club"
+},
+{
+"id": "t221",
+"n": "Carabobo",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Carabobo Fútbol Club"
+},
+{
+"id": "t222",
+"n": "Universidad Central",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Universidad Central de Venezuela Fútbol Club"
+},
+{
+"id": "t223",
+"n": "Academia Puerto Cabello",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Academia Puerto Cabello Club de Fútbol"
+},
+{
+"id": "t224",
+"n": "Monagas",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Monagas Sport Club"
+},
+{
+"id": "t225",
+"n": "Deportivo La Guaira",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Deportivo La Guaira Fútbol Club"
+},
+{
+"id": "t226",
+"n": "Metropolitanos",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Metropolitanos Fútbol Club"
+},
+{
+"id": "t227",
+"n": "Zamora",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Zamora Fútbol Club"
+},
+{
+"id": "t228",
+"n": "Estudiantes de Mérida",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Estudiantes de Mérida Fútbol Club"
+},
+{
+"id": "t229",
+"n": "Portuguesa",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Portuguesa Fútbol Club"
+},
+{
+"id": "t230",
+"n": "Anzoátegui",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Anzoátegui Fútbol Club"
+},
+{
+"id": "t231",
+"n": "Mineros de Guayana",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Asociación Civil Club Deportivo Mineros de Guayana"
+},
+{
+"id": "t232",
+"n": "Rayo Zuliano",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Deportivo Rayo Zuliano"
+},
+{
+"id": "t233",
+"n": "Deportivo Madryn",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Social y Deportivo Madryn"
+},
+{
+"id": "t234",
+"n": "Tristán Suárez",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Tristán Suárez"
+},
+{
+"id": "t235",
+"n": "Ferrocarril Midland",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Ferrocarril Midland"
+},
+{
+"id": "t236",
+"n": "Deportivo Maipú",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Deportivo Maipú"
+},
+{
+"id": "t237",
+"n": "Ciudad de Bolívar",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Ciudad de Bolívar"
+},
+{
+"id": "t238",
+"n": "Colegiales",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Colegiales"
+},
+{
+"id": "t239",
+"n": "Gimnasia y Tiro",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club de Gimnasia y Tiro"
+},
+{
+"id": "t240",
+"n": "Los Andes",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Los Andes"
+},
+{
+"id": "t241",
+"n": "San Telmo",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético San Telmo"
+},
+{
+"id": "t242",
+"n": "Racing de Córdoba",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Racing"
+},
+{
+"id": "t243",
+"n": "Almagro",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Almagro"
+},
+{
+"id": "t244",
+"n": "Defensores de Belgrano",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Defensores de Belgrano"
+},
+{
+"id": "t245",
+"n": "Central Norte",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Central Norte"
+},
+{
+"id": "t246",
+"n": "Acassuso",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Acassuso"
+},
+{
+"id": "t247",
+"n": "San Miguel",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético San Miguel"
+},
+{
+"id": "t248",
+"n": "Güemes",
+"p": "ARG",
+"pais": "Argentina",
+"completo": "Club Atlético Güemes"
+},
+{
+"id": "t249",
+"n": "San Lorenzo",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo San Lorenzo"
+},
+{
+"id": "t250",
+"n": "Deportivo Santaní",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Deportivo Santaní"
+},
+{
+"id": "t251",
+"n": "12 de Junio",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club 12 de Junio de Villa Hayes"
+},
+{
+"id": "t252",
+"n": "Paraguarí AC",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Paraguarí Atlético Club"
+},
+{
+"id": "t253",
+"n": "Sol de América",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sol de América"
+},
+{
+"id": "t254",
+"n": "Independiente CG",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Independiente Foot-Ball Club"
+},
+{
+"id": "t255",
+"n": "Sportivo Carapeguá",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Sportivo Carapeguá"
+},
+{
+"id": "t256",
+"n": "Resistencia",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Resistencia Sport Club"
+},
+{
+"id": "t257",
+"n": "Benjamín Aceval",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Dr. Benjamín Aceval"
+},
+{
+"id": "t258",
+"n": "Deportivo Capiatá",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Deportivo Capiatá"
+},
+{
+"id": "t259",
+"n": "Atlético Tembetary",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Atlético Tembetary"
+},
+{
+"id": "t260",
+"n": "Fernando de la Mora",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club Fernando de la Mora"
+},
+{
+"id": "t261",
+"n": "3 de Noviembre",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Club 3 de Noviembre"
+},
+{
+"id": "t262",
+"n": "Guaireña",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Guaireña Fútbol Club"
+},
+{
+"id": "t263",
+"n": "Tacuary",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Tacuary Football Club"
+},
+{
+"id": "t264",
+"n": "Encarnación FC",
+"p": "PAR",
+"pais": "Paraguay",
+"completo": "Encarnación Fútbol Club"
+},
+{
+"id": "t265",
+"n": "Deportes Concepción",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Social y de Deportes Concepción"
+},
+{
+"id": "t266",
+"n": "Cobreloa",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Cobreloa"
+},
+{
+"id": "t267",
+"n": "San Luis",
+"p": "CHI",
+"pais": "Chile",
+"completo": "San Luis de Quillota"
+},
+{
+"id": "t268",
+"n": "Deportes Antofagasta",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Antofagasta"
+},
+{
+"id": "t269",
+"n": "Santiago Wanderers",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Santiago Wanderers"
+},
+{
+"id": "t270",
+"n": "Magallanes",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Magallanes"
+},
+{
+"id": "t271",
+"n": "San Marcos de Arica",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo San Marcos de Arica"
+},
+{
+"id": "t272",
+"n": "Deportes Recoleta",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Recoleta"
+},
+{
+"id": "t273",
+"n": "Deportes Copiapó",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Copiapó"
+},
+{
+"id": "t274",
+"n": "Unión Española",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Unión Española"
+},
+{
+"id": "t275",
+"n": "Deportes Puerto Montt",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Puerto Montt"
+},
+{
+"id": "t276",
+"n": "Deportes Temuco",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Temuco"
+},
+{
+"id": "t277",
+"n": "Curicó Unido",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Provincial Curicó Unido"
+},
+{
+"id": "t278",
+"n": "Deportes Santa Cruz",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club de Deportes Santa Cruz"
+},
+{
+"id": "t279",
+"n": "Unión San Felipe",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Deportivo Unión San Felipe"
+},
+{
+"id": "t280",
+"n": "Rangers",
+"p": "CHI",
+"pais": "Chile",
+"completo": "Club Social de Deportes Rangers"
+},
+{
+"id": "t281",
+"n": "Cúcuta Deportivo",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Cúcuta Deportivo Fútbol Club S. A."
+},
+{
+"id": "t282",
+"n": "Jaguares",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Jaguares Fútbol Club S. A."
+},
+{
+"id": "t283",
+"n": "Deportes Quindío",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Deportes Quindío"
+},
+{
+"id": "t284",
+"n": "Real Cartagena",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Real Cartagena Fútbol Club S. A."
+},
+{
+"id": "t285",
+"n": "Inter de Palmira",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Internacional Fútbol Club de Palmira"
+},
+{
+"id": "t286",
+"n": "Independiente Valle del Cauca",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Independiente Valle del Cauca S. A."
+},
+{
+"id": "t287",
+"n": "Tigres",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Tigres Fútbol Club S. A."
+},
+{
+"id": "t288",
+"n": "Real Cundinamarca",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Real Cundinamarca"
+},
+{
+"id": "t289",
+"n": "Boca Juniors de Cali",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Boca Juniors de Cali"
+},
+{
+"id": "t290",
+"n": "Bogotá F. C.",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Bogotá Fútbol Club S. A."
+},
+{
+"id": "t291",
+"n": "Barranquilla F. C.",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Barranquilla Fútbol Club"
+},
+{
+"id": "t292",
+"n": "Patriotas",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Patriotas Boyacá S. A."
+},
+{
+"id": "t293",
+"n": "Orsomarso",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Orsomarso Sportivo Clube"
+},
+{
+"id": "t294",
+"n": "Atlético F. C.",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Atlético Fútbol Club"
+},
+{
+"id": "t295",
+"n": "Real Santander",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Club Real Santander S. A."
+},
+{
+"id": "t296",
+"n": "Itagüí Leones",
+"p": "COL",
+"pais": "Colombia",
+"completo": "Itagüí Leones Fútbol Club"
+},
+{
+"id": "t297",
+"n": "Guayaquil City",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Guayaquil City Fútbol Club"
+},
+{
+"id": "t298",
+"n": "Leones",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Profesional Leones del Norte"
+},
+{
+"id": "t299",
+"n": "Atlético Rojiblanco",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Profesional Atlético Fútbol Club"
+},
+{
+"id": "t300",
+"n": "9 de Octubre",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "9 de Octubre Fútbol Club"
+},
+{
+"id": "t301",
+"n": "Independiente Juniors",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo Independiente Juniors"
+},
+{
+"id": "t302",
+"n": "Cuenca Juniors",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo Cuenca Juniors"
+},
+{
+"id": "t303",
+"n": "San Antonio",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Club Deportivo San Antonio"
+},
+{
+"id": "t304",
+"n": "Santo Domingo",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Sociedad Deportivo Santo Domingo"
+},
+{
+"id": "t305",
+"n": "Gualaceo",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Gualaceo Sporting Club"
+},
+{
+"id": "t306",
+"n": "Liga de Portoviejo",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Liga Deportiva Universitaria de Portoviejo"
+},
+{
+"id": "t307",
+"n": "Cumbayá",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "Cumbayá Fútbol Club"
+},
+{
+"id": "t308",
+"n": "22 de Julio",
+"p": "ECU",
+"pais": "Ecuador",
+"completo": "22 de Julio Fútbol Club"
+},
+{
+"id": "t309",
+"n": "FC Cajamarca",
+"p": "PER",
+"pais": "Perú",
+"completo": "Fútbol Club Cajamarca"
+},
+{
+"id": "t310",
+"n": "Universidad San Martín",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Universidad de San Martín de Porres"
+},
+{
+"id": "t311",
+"n": "Carlos A. Mannucci",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Social y Deportivo Carlos A. Mannucci"
+},
+{
+"id": "t312",
+"n": "ADA Jaén",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Deportiva Agropecuaria"
+},
+{
+"id": "t313",
+"n": "Unión Comercio",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Unión Comercio"
+},
+{
+"id": "t314",
+"n": "Deportivo Llacuabamba",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Social Cultural Deportivo Llacuabamba"
+},
+{
+"id": "t315",
+"n": "Pirata FC",
+"p": "PER",
+"pais": "Perú",
+"completo": "Pirata Fútbol Club"
+},
+{
+"id": "t316",
+"n": "Unión Minas",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Unión Minas Centromin Pasco"
+},
+{
+"id": "t317",
+"n": "Universidad César Vallejo",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Universidad César Vallejo"
+},
+{
+"id": "t318",
+"n": "Sport Huancayo II",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Sport Huancayo (reserva)"
+},
+{
+"id": "t319",
+"n": "Bentín Tacna Heroica",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Deportivo Esther Grande de Bentín Tacna Heroica"
+},
+{
+"id": "t320",
+"n": "Santos de Nasca",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Social Santos Fútbol Club"
+},
+{
+"id": "t321",
+"n": "Comerciantes FC",
+"p": "PER",
+"pais": "Perú",
+"completo": "Asociación Deportiva Comerciantes Fútbol Club"
+},
+{
+"id": "t322",
+"n": "Alianza Universidad",
+"p": "PER",
+"pais": "Perú",
+"completo": "Club Social Deportivo y Cultural Alianza Universidad"
+},
+{
+"id": "t323",
+"n": "CNI",
+"p": "PER",
+"pais": "Perú",
+"completo": "Colegio Nacional Iquitos Fútbol Club"
+},
+{
+"id": "t324",
+"n": "Academia Cantolao",
+"p": "PER",
+"pais": "Perú",
+"completo": "Academia Deportiva Cantolao"
+},
+{
+"id": "t325",
+"n": "Binacional",
+"p": "PER",
+"pais": "Perú",
+"completo": "Escuela Municipal Deportivo Binacional Fútbol Club"
+},
+{
+"id": "t326",
+"n": "Real Potosí",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club BAMIN Real Potosí"
+},
+{
+"id": "t327",
+"n": "San Juan FC",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Integración del Norte San Juan Fútbol Club"
+},
+{
+"id": "t328",
+"n": "Mineros Potosí",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo Mineros Potosí"
+},
+{
+"id": "t329",
+"n": "San Martín de Yacuiba",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Deportivo San Martín"
+},
+{
+"id": "t330",
+"n": "Virginia",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Virginia U.S.C."
+},
+{
+"id": "t331",
+"n": "Atlético Independiente",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Atlético Independiente"
+},
+{
+"id": "t332",
+"n": "26 de Febrero",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "26 de Febrero"
+},
+{
+"id": "t333",
+"n": "EM Huanuni",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Empresa Minera Huanuni"
+},
+{
+"id": "t334",
+"n": "Deportivo Tigres",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Deportivo Tigres F.C."
+},
+{
+"id": "t335",
+"n": "Primero de Mayo",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Primero de Mayo F.C."
+},
+{
+"id": "t336",
+"n": "Tiquipaya FC",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Tiquipaya F.C."
+},
+{
+"id": "t337",
+"n": "Ciudad Nueva Santa Cruz",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Ciudad Nueva Santa Cruz Academia F.C."
+},
+{
+"id": "t338",
+"n": "FATIC",
+"p": "BOL",
+"pais": "Bolivia",
+"completo": "Club Deportivo FATIC"
+},
+{
+"id": "t339",
+"n": "Trujillanos",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Trujillanos Fútbol Club"
+},
+{
+"id": "t340",
+"n": "Barquisimeto",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Barquisimeto Sport Club"
+},
+{
+"id": "t341",
+"n": "Deportivo Lara",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Asociación Civil Deportivo Lara"
+},
+{
+"id": "t342",
+"n": "Yaracuyanos",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Yaracuyanos Fútbol Club"
+},
+{
+"id": "t343",
+"n": "Ureña",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Ureña Sport Club"
+},
+{
+"id": "t344",
+"n": "Deportivo Miranda",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Deportivo Miranda Fútbol Club"
+},
+{
+"id": "t345",
+"n": "Aragua",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Aragua Fútbol Club"
+},
+{
+"id": "t346",
+"n": "Monagas B",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Monagas Sport Club \"B\""
+},
+{
+"id": "t347",
+"n": "Bolívar",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Bolívar Sports Club"
+},
+{
+"id": "t348",
+"n": "Atlético El Vigía",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Fundación Atlético El Vigía Fútbol Club"
+},
+{
+"id": "t349",
+"n": "Zamora B",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Zamora Fútbol Club \"B\""
+},
+{
+"id": "t350",
+"n": "Dynamo Puerto",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Dynamo Puerto Fútbol Club"
+},
+{
+"id": "t351",
+"n": "Academia Puerto Cabello B",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Academia Puerto Cabello \"B\""
+},
+{
+"id": "t352",
+"n": "Atlético Barinas",
+"p": "VEN",
+"pais": "Venezuela",
+"completo": "Atlético Barinas"
+},
+{
+"id": "t1001",
+"n": "Arsenal",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "The Arsenal Football Club"
+},
+{
+"id": "t1002",
+"n": "Manchester City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Manchester City Football Club"
+},
+{
+"id": "t1003",
+"n": "Liverpool",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Liverpool Football Club"
+},
+{
+"id": "t1004",
+"n": "Aston Villa",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Aston Villa Football Club"
+},
+{
+"id": "t1005",
+"n": "Manchester United",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Manchester United Football Club"
+},
+{
+"id": "t1006",
+"n": "Chelsea",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Chelsea Football Club"
+},
+{
+"id": "t1007",
+"n": "Newcastle United",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Newcastle United Football Club"
+},
+{
+"id": "t1008",
+"n": "Bournemouth",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "AFC Bournemouth"
+},
+{
+"id": "t1009",
+"n": "Brighton",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Brighton & Hove Albion Football Club"
+},
+{
+"id": "t1010",
+"n": "Tottenham",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Tottenham Hotspur Football Club"
+},
+{
+"id": "t1011",
+"n": "Brentford",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Brentford Football Club"
+},
+{
+"id": "t1012",
+"n": "Crystal Palace",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Crystal Palace Football Club"
+},
+{
+"id": "t1013",
+"n": "Everton",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Everton Football Club"
+},
+{
+"id": "t1014",
+"n": "Fulham",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Fulham Football Club"
+},
+{
+"id": "t1015",
+"n": "Nottingham Forest",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Nottingham Forest Football Club"
+},
+{
+"id": "t1016",
+"n": "Sunderland",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Sunderland Association Football Club"
+},
+{
+"id": "t1017",
+"n": "Leeds United",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Leeds United Football Club"
+},
+{
+"id": "t1018",
+"n": "Coventry City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Coventry City Football Club"
+},
+{
+"id": "t1019",
+"n": "Ipswich Town",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Ipswich Town Football Club"
+},
+{
+"id": "t1020",
+"n": "Hull City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Hull City Association Football Club"
+},
+{
+"id": "t1021",
+"n": "Southampton",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Southampton Football Club"
+},
+{
+"id": "t1022",
+"n": "West Ham",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "West Ham United Football Club"
+},
+{
+"id": "t1023",
+"n": "Burnley",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Burnley Football Club"
+},
+{
+"id": "t1024",
+"n": "Middlesbrough",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Middlesbrough Football Club"
+},
+{
+"id": "t1025",
+"n": "Wolverhampton",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Wolverhampton Wanderers Football Club"
+},
+{
+"id": "t1026",
+"n": "Sheffield United",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Sheffield United Football Club"
+},
+{
+"id": "t1027",
+"n": "Birmingham City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Birmingham City Football Club"
+},
+{
+"id": "t1028",
+"n": "Millwall",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Millwall Football Club"
+},
+{
+"id": "t1029",
+"n": "Norwich City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Norwich City Football Club"
+},
+{
+"id": "t1030",
+"n": "Wrexham",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Wrexham Association Football Club"
+},
+{
+"id": "t1031",
+"n": "Bristol City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Bristol City Football Club"
+},
+{
+"id": "t1032",
+"n": "Derby County",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Derby County Football Club"
+},
+{
+"id": "t1033",
+"n": "West Bromwich Albion",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "West Bromwich Albion Football Club"
+},
+{
+"id": "t1034",
+"n": "Stoke City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Stoke City Football Club"
+},
+{
+"id": "t1035",
+"n": "Swansea City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Swansea City Association Football Club"
+},
+{
+"id": "t1036",
+"n": "Watford",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Watford Football Club"
+},
+{
+"id": "t1037",
+"n": "Blackburn Rovers",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Blackburn Rovers Football Club"
+},
+{
+"id": "t1038",
+"n": "Cardiff City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Cardiff City Football Club"
+},
+{
+"id": "t1039",
+"n": "Preston North End",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Preston North End Football Club"
+},
+{
+"id": "t1040",
+"n": "Queens Park Rangers",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Queens Park Rangers Football Club"
+},
+{
+"id": "t1041",
+"n": "Bolton Wanderers",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Bolton Wanderers Football Club"
+},
+{
+"id": "t1042",
+"n": "Charlton Athletic",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Charlton Athletic Football Club"
+},
+{
+"id": "t1043",
+"n": "Portsmouth",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Portsmouth Football Club"
+},
+{
+"id": "t1044",
+"n": "Lincoln City",
+"p": "ENG",
+"pais": "Inglaterra",
+"completo": "Lincoln City Football Club"
+},
+{
+"id": "t1045",
+"n": "Barcelona",
+"p": "ESP",
+"pais": "España",
+"completo": "Futbol Club Barcelona"
+},
+{
+"id": "t1046",
+"n": "Real Madrid",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Madrid Club de Fútbol"
+},
+{
+"id": "t1047",
+"n": "Atlético de Madrid",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Atlético de Madrid"
+},
+{
+"id": "t1048",
+"n": "Betis",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Betis Balompié"
+},
+{
+"id": "t1049",
+"n": "Villarreal",
+"p": "ESP",
+"pais": "España",
+"completo": "Villarreal Club de Fútbol"
+},
+{
+"id": "t1050",
+"n": "Athletic Club",
+"p": "ESP",
+"pais": "España",
+"completo": "Athletic Club"
+},
+{
+"id": "t1051",
+"n": "Real Sociedad",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Sociedad de Fútbol"
+},
+{
+"id": "t1052",
+"n": "Celta de Vigo",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Club Celta de Vigo"
+},
+{
+"id": "t1053",
+"n": "Sevilla",
+"p": "ESP",
+"pais": "España",
+"completo": "Sevilla Fútbol Club"
+},
+{
+"id": "t1054",
+"n": "Valencia",
+"p": "ESP",
+"pais": "España",
+"completo": "Valencia Club de Fútbol"
+},
+{
+"id": "t1055",
+"n": "Osasuna",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Atlético Osasuna"
+},
+{
+"id": "t1056",
+"n": "Getafe",
+"p": "ESP",
+"pais": "España",
+"completo": "Getafe Club de Fútbol"
+},
+{
+"id": "t1057",
+"n": "Rayo Vallecano",
+"p": "ESP",
+"pais": "España",
+"completo": "Rayo Vallecano de Madrid"
+},
+{
+"id": "t1058",
+"n": "Espanyol",
+"p": "ESP",
+"pais": "España",
+"completo": "Reial Club Deportiu Espanyol de Barcelona"
+},
+{
+"id": "t1059",
+"n": "Alavés",
+"p": "ESP",
+"pais": "España",
+"completo": "Deportivo Alavés"
+},
+{
+"id": "t1060",
+"n": "Deportivo La Coruña",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Club Deportivo de A Coruña"
+},
+{
+"id": "t1061",
+"n": "Racing de Santander",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Racing Club de Santander"
+},
+{
+"id": "t1062",
+"n": "Levante",
+"p": "ESP",
+"pais": "España",
+"completo": "Levante Unión Deportiva"
+},
+{
+"id": "t1063",
+"n": "Elche",
+"p": "ESP",
+"pais": "España",
+"completo": "Elche Club de Fútbol"
+},
+{
+"id": "t1064",
+"n": "Málaga",
+"p": "ESP",
+"pais": "España",
+"completo": "Málaga Club de Fútbol"
+},
+{
+"id": "t1065",
+"n": "Girona",
+"p": "ESP",
+"pais": "España",
+"completo": "Girona Futbol Club"
+},
+{
+"id": "t1066",
+"n": "Mallorca",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Club Deportivo Mallorca"
+},
+{
+"id": "t1067",
+"n": "Oviedo",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Oviedo"
+},
+{
+"id": "t1068",
+"n": "Las Palmas",
+"p": "ESP",
+"pais": "España",
+"completo": "Unión Deportiva Las Palmas"
+},
+{
+"id": "t1069",
+"n": "Almería",
+"p": "ESP",
+"pais": "España",
+"completo": "Unión Deportiva Almería"
+},
+{
+"id": "t1070",
+"n": "Sporting de Gijón",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Sporting de Gijón"
+},
+{
+"id": "t1071",
+"n": "Valladolid",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Valladolid Club de Fútbol"
+},
+{
+"id": "t1072",
+"n": "Granada",
+"p": "ESP",
+"pais": "España",
+"completo": "Granada Club de Fútbol"
+},
+{
+"id": "t1073",
+"n": "Leganés",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Deportivo Leganés"
+},
+{
+"id": "t1074",
+"n": "Eibar",
+"p": "ESP",
+"pais": "España",
+"completo": "Sociedad Deportiva Eibar"
+},
+{
+"id": "t1075",
+"n": "Castellón",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Deportivo Castellón"
+},
+{
+"id": "t1076",
+"n": "Cádiz",
+"p": "ESP",
+"pais": "España",
+"completo": "Cádiz Club de Fútbol"
+},
+{
+"id": "t1077",
+"n": "Córdoba",
+"p": "ESP",
+"pais": "España",
+"completo": "Córdoba Club de Fútbol"
+},
+{
+"id": "t1078",
+"n": "Burgos",
+"p": "ESP",
+"pais": "España",
+"completo": "Burgos Club de Fútbol"
+},
+{
+"id": "t1079",
+"n": "Tenerife",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Deportivo Tenerife"
+},
+{
+"id": "t1080",
+"n": "Albacete",
+"p": "ESP",
+"pais": "España",
+"completo": "Albacete Balompié"
+},
+{
+"id": "t1081",
+"n": "Andorra",
+"p": "ESP",
+"pais": "España",
+"completo": "Futbol Club Andorra"
+},
+{
+"id": "t1082",
+"n": "Ceuta",
+"p": "ESP",
+"pais": "España",
+"completo": "Agrupación Deportiva Ceuta Fútbol Club"
+},
+{
+"id": "t1083",
+"n": "Eldense",
+"p": "ESP",
+"pais": "España",
+"completo": "Club Deportivo Eldense"
+},
+{
+"id": "t1084",
+"n": "Sabadell",
+"p": "ESP",
+"pais": "España",
+"completo": "Centre d'Esports Sabadell Futbol Club"
+},
+{
+"id": "t1085",
+"n": "Real Sociedad B",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Sociedad de Fútbol \"B\""
+},
+{
+"id": "t1086",
+"n": "Celta Fortuna",
+"p": "ESP",
+"pais": "España",
+"completo": "Real Club Celta de Vigo Fortuna"
+},
+{
+"id": "t1087",
+"n": "Inter",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Football Club Internazionale Milano"
+},
+{
+"id": "t1088",
+"n": "Napoli",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Società Sportiva Calcio Napoli"
+},
+{
+"id": "t1089",
+"n": "Juventus",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Juventus Football Club"
+},
+{
+"id": "t1090",
+"n": "Milan",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Associazione Calcio Milan"
+},
+{
+"id": "t1091",
+"n": "Roma",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Associazione Sportiva Roma"
+},
+{
+"id": "t1092",
+"n": "Como",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Como 1907"
+},
+{
+"id": "t1093",
+"n": "Atalanta",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Atalanta Bergamasca Calcio"
+},
+{
+"id": "t1094",
+"n": "Lazio",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Società Sportiva Lazio"
+},
+{
+"id": "t1095",
+"n": "Bologna",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Bologna Football Club 1909"
+},
+{
+"id": "t1096",
+"n": "Fiorentina",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Associazione Calcio Firenze Fiorentina"
+},
+{
+"id": "t1097",
+"n": "Torino",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Torino Football Club"
+},
+{
+"id": "t1098",
+"n": "Udinese",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Udinese Calcio"
+},
+{
+"id": "t1099",
+"n": "Genoa",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Genoa Cricket and Football Club"
+},
+{
+"id": "t1100",
+"n": "Sassuolo",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Sportiva Sassuolo Calcio"
+},
+{
+"id": "t1101",
+"n": "Cagliari",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Cagliari Calcio"
+},
+{
+"id": "t1102",
+"n": "Parma",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Parma Calcio 1913"
+},
+{
+"id": "t1103",
+"n": "Frosinone",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Frosinone Calcio"
+},
+{
+"id": "t1104",
+"n": "Lecce",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Sportiva Lecce"
+},
+{
+"id": "t1105",
+"n": "Monza",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Associazione Calcio Monza"
+},
+{
+"id": "t1106",
+"n": "Venezia",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Venezia Football Club"
+},
+{
+"id": "t1107",
+"n": "Palermo",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Palermo Football Club"
+},
+{
+"id": "t1108",
+"n": "Cremonese",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Sportiva Cremonese"
+},
+{
+"id": "t1109",
+"n": "Hellas Verona",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Hellas Verona Football Club"
+},
+{
+"id": "t1110",
+"n": "Pisa",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Pisa Sporting Club"
+},
+{
+"id": "t1111",
+"n": "Modena",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Modena Football Club 2018"
+},
+{
+"id": "t1112",
+"n": "Catanzaro",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Sportiva Catanzaro 1929"
+},
+{
+"id": "t1113",
+"n": "Sampdoria",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Calcio Sampdoria"
+},
+{
+"id": "t1114",
+"n": "Cesena",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Cesena Football Club"
+},
+{
+"id": "t1115",
+"n": "Empoli",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Empoli Football Club"
+},
+{
+"id": "t1116",
+"n": "Ascoli",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Ascoli Calcio 1898 FC"
+},
+{
+"id": "t1117",
+"n": "Avellino",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Unione Sportiva Avellino 1912"
+},
+{
+"id": "t1118",
+"n": "Mantova",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Mantova 1911"
+},
+{
+"id": "t1119",
+"n": "Südtirol",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Fußball Club Südtirol"
+},
+{
+"id": "t1120",
+"n": "Benevento",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Benevento Calcio"
+},
+{
+"id": "t1121",
+"n": "Juve Stabia",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Società Sportiva Juve Stabia"
+},
+{
+"id": "t1122",
+"n": "Padova",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Calcio Padova"
+},
+{
+"id": "t1123",
+"n": "Vicenza",
+"p": "ITA",
+"pais": "Italia",
+"completo": "L.R. Vicenza"
+},
+{
+"id": "t1124",
+"n": "Carrarese",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Carrarese Calcio 1908"
+},
+{
+"id": "t1125",
+"n": "Virtus Entella",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Virtus Entella"
+},
+{
+"id": "t1126",
+"n": "Arezzo",
+"p": "ITA",
+"pais": "Italia",
+"completo": "Società Sportiva Arezzo"
+},
+{
+"id": "t1127",
+"n": "Bayern Múnich",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Fußball-Club Bayern München e.V."
+},
+{
+"id": "t1128",
+"n": "Borussia Dortmund",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Ballspielverein Borussia 09 e.V. Dortmund"
+},
+{
+"id": "t1129",
+"n": "Bayer Leverkusen",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Bayer 04 Leverkusen Fußball GmbH"
+},
+{
+"id": "t1130",
+"n": "RB Leipzig",
+"p": "GER",
+"pais": "Alemania",
+"completo": "RasenBallsport Leipzig e.V."
+},
+{
+"id": "t1131",
+"n": "Stuttgart",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Verein für Bewegungsspiele Stuttgart 1893 e.V."
+},
+{
+"id": "t1132",
+"n": "Friburgo",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Sport-Club Freiburg e.V."
+},
+{
+"id": "t1133",
+"n": "Eintracht Frankfurt",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Eintracht Frankfurt e.V."
+},
+{
+"id": "t1134",
+"n": "Hoffenheim",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Turn- und Sportgemeinschaft Hoffenheim 1899 e.V."
+},
+{
+"id": "t1135",
+"n": "Augsburgo",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Fußball-Club Augsburg 1907 e.V."
+},
+{
+"id": "t1136",
+"n": "Mainz 05",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußball- und Sportverein Mainz 05 e.V."
+},
+{
+"id": "t1137",
+"n": "Werder Bremen",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Sport-Verein Werder von 1899 e.V."
+},
+{
+"id": "t1138",
+"n": "Colonia",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußball-Club Köln 01/07 e.V."
+},
+{
+"id": "t1139",
+"n": "Hamburgo",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Hamburger Sport-Verein e.V."
+},
+{
+"id": "t1140",
+"n": "Borussia Mönchengladbach",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Borussia Verein für Leibesübungen 1900 e.V."
+},
+{
+"id": "t1141",
+"n": "Elversberg",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Sportvereinigung 07 Elversberg e.V."
+},
+{
+"id": "t1142",
+"n": "Unión Berlín",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußballclub Union Berlin e.V."
+},
+{
+"id": "t1143",
+"n": "Schalke 04",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Fußballclub Gelsenkirchen-Schalke 04 e.V."
+},
+{
+"id": "t1144",
+"n": "Paderborn",
+"p": "GER",
+"pais": "Alemania",
+"completo": "SC Paderborn 07 e.V."
+},
+{
+"id": "t1145",
+"n": "Hertha Berlín",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Hertha, Berliner Sport-Club e.V."
+},
+{
+"id": "t1146",
+"n": "Wolfsburgo",
+"p": "GER",
+"pais": "Alemania",
+"completo": "VfL Wolfsburg-Fußball GmbH"
+},
+{
+"id": "t1147",
+"n": "St. Pauli",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Fußball-Club St. Pauli von 1910 e.V."
+},
+{
+"id": "t1148",
+"n": "Magdeburgo",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußballclub Magdeburg e.V."
+},
+{
+"id": "t1149",
+"n": "Heidenheim",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußballclub Heidenheim 1846 e.V."
+},
+{
+"id": "t1150",
+"n": "Núremberg",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußball-Club Nürnberg e.V."
+},
+{
+"id": "t1151",
+"n": "Kaiserslautern",
+"p": "GER",
+"pais": "Alemania",
+"completo": "1. Fußball-Club Kaiserslautern e.V."
+},
+{
+"id": "t1152",
+"n": "Bochum",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Verein für Leibesübungen Bochum 1848 Fußballgemeinschaft e.V."
+},
+{
+"id": "t1153",
+"n": "Hannover 96",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Hannoverscher Sport-Verein von 1896 e.V."
+},
+{
+"id": "t1154",
+"n": "Darmstadt 98",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Sportverein Darmstadt 1898 e.V."
+},
+{
+"id": "t1155",
+"n": "Arminia Bielefeld",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Deutscher Sportclub Arminia Bielefeld e.V."
+},
+{
+"id": "t1156",
+"n": "Holstein Kiel",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Kieler Sportvereinigung Holstein von 1900 e.V."
+},
+{
+"id": "t1157",
+"n": "Dynamo Dresde",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Sportgemeinschaft Dynamo Dresden e.V."
+},
+{
+"id": "t1158",
+"n": "Eintracht Braunschweig",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Braunschweiger Turn- und Sportverein Eintracht von 1895 e.V."
+},
+{
+"id": "t1159",
+"n": "Karlsruher",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Karlsruher Sport-Club Mühlburg-Phönix e.V."
+},
+{
+"id": "t1160",
+"n": "Energie Cottbus",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Fußballclub Energie Cottbus e.V."
+},
+{
+"id": "t1161",
+"n": "Greuther Fürth",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Spielvereinigung Greuther Fürth e.V."
+},
+{
+"id": "t1162",
+"n": "Osnabrück",
+"p": "GER",
+"pais": "Alemania",
+"completo": "Verein für Leibesübungen von 1899 e.V. Osnabrück"
+},
+{
+"id": "t1163",
+"n": "PSG",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Paris Saint-Germain Football Club"
+},
+{
+"id": "t1164",
+"n": "Lens",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Racing Club de Lens"
+},
+{
+"id": "t1165",
+"n": "Lille",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Lille Olympique Sporting Club"
+},
+{
+"id": "t1166",
+"n": "Lyon",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Olympique Lyonnais"
+},
+{
+"id": "t1167",
+"n": "Marsella",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Olympique de Marseille"
+},
+{
+"id": "t1168",
+"n": "Mónaco",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Association Sportive de Monaco Football Club"
+},
+{
+"id": "t1169",
+"n": "Rennes",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Stade Rennais Football Club"
+},
+{
+"id": "t1170",
+"n": "Estrasburgo",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Racing Club de Strasbourg Alsace"
+},
+{
+"id": "t1171",
+"n": "Paris FC",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Paris Football Club"
+},
+{
+"id": "t1172",
+"n": "Toulouse",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Toulouse Football Club"
+},
+{
+"id": "t1173",
+"n": "Lorient",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Football Club Lorient"
+},
+{
+"id": "t1174",
+"n": "Brest",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Stade Brestois 29"
+},
+{
+"id": "t1175",
+"n": "Niza",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Olympique Gymnaste Club de Nice"
+},
+{
+"id": "t1176",
+"n": "Angers",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Angers Sporting Club de l'Ouest"
+},
+{
+"id": "t1177",
+"n": "Auxerre",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Association de la Jeunesse Auxerroise"
+},
+{
+"id": "t1178",
+"n": "Le Havre",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Le Havre Athletic Club"
+},
+{
+"id": "t1179",
+"n": "Troyes",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Espérance Sportive Troyes Aube Champagne"
+},
+{
+"id": "t1180",
+"n": "Le Mans",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Le Mans Football Club"
+},
+{
+"id": "t1181",
+"n": "Nantes",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Football Club de Nantes"
+},
+{
+"id": "t1182",
+"n": "Saint-Étienne",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Association Sportive de Saint-Étienne Loire"
+},
+{
+"id": "t1183",
+"n": "Reims",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Stade de Reims"
+},
+{
+"id": "t1184",
+"n": "Metz",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Football Club de Metz"
+},
+{
+"id": "t1185",
+"n": "Montpellier",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Montpellier Hérault Sport Club"
+},
+{
+"id": "t1186",
+"n": "Red Star",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Red Star Football Club"
+},
+{
+"id": "t1187",
+"n": "Rodez",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Rodez Aveyron Football"
+},
+{
+"id": "t1188",
+"n": "Dijon",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Dijon Football Côte-d'Or"
+},
+{
+"id": "t1189",
+"n": "Guingamp",
+"p": "FRA",
+"pais": "Francia",
+"completo": "En Avant Guingamp"
+},
+{
+"id": "t1190",
+"n": "Sochaux",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Football Club Sochaux-Montbéliard"
+},
+{
+"id": "t1191",
+"n": "Annecy",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Football Club d'Annecy"
+},
+{
+"id": "t1192",
+"n": "Dunkerque",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Union Sportive du Littoral de Dunkerque"
+},
+{
+"id": "t1193",
+"n": "Grenoble",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Grenoble Foot 38"
+},
+{
+"id": "t1194",
+"n": "Nancy",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Association Sportive Nancy Lorraine"
+},
+{
+"id": "t1195",
+"n": "Pau",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Pau Football Club"
+},
+{
+"id": "t1196",
+"n": "Clermont",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Clermont Foot 63"
+},
+{
+"id": "t1197",
+"n": "Boulogne",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Union Sportive Boulogne Côte d'Opale"
+},
+{
+"id": "t1198",
+"n": "Laval",
+"p": "FRA",
+"pais": "Francia",
+"completo": "Stade Lavallois Mayenne Football Club"
+},
+{
+"id": "t1199",
+"n": "Porto",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube do Porto"
+},
+{
+"id": "t1200",
+"n": "Benfica",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sport Lisboa e Benfica"
+},
+{
+"id": "t1201",
+"n": "Sporting",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sporting Clube de Portugal"
+},
+{
+"id": "t1202",
+"n": "Braga",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sporting Clube de Braga"
+},
+{
+"id": "t1203",
+"n": "Vitória de Guimarães",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Vitória Sport Clube"
+},
+{
+"id": "t1204",
+"n": "Famalicão",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Famalicão"
+},
+{
+"id": "t1205",
+"n": "Gil Vicente",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Gil Vicente Futebol Clube"
+},
+{
+"id": "t1206",
+"n": "Santa Clara",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Clube Desportivo Santa Clara"
+},
+{
+"id": "t1207",
+"n": "Arouca",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Arouca"
+},
+{
+"id": "t1208",
+"n": "Moreirense",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Moreirense Futebol Clube"
+},
+{
+"id": "t1209",
+"n": "Alverca",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Alverca"
+},
+{
+"id": "t1210",
+"n": "Marítimo",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Club Sport Marítimo"
+},
+{
+"id": "t1211",
+"n": "Rio Ave",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Rio Ave Futebol Clube"
+},
+{
+"id": "t1212",
+"n": "Estoril",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Grupo Desportivo Estoril Praia"
+},
+{
+"id": "t1213",
+"n": "Académico de Viseu",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Académico de Viseu Futebol Clube"
+},
+{
+"id": "t1214",
+"n": "Estrela da Amadora",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Club Football Estrela da Amadora SAD"
+},
+{
+"id": "t1215",
+"n": "Nacional",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Clube Desportivo Nacional"
+},
+{
+"id": "t1216",
+"n": "Casa Pia",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Casa Pia Atlético Clube"
+},
+{
+"id": "t1369",
+"n": "AFS",
+"p": "POR",
+"pais": "Portugal",
+"completo": "AVS Futebol SAD"
+},
+{
+"id": "t1370",
+"n": "Tondela",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Clube Desportivo de Tondela"
+},
+{
+"id": "t1371",
+"n": "Académica",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Associação Académica de Coimbra – Organismo Autónomo de Futebol"
+},
+{
+"id": "t1372",
+"n": "Farense",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sporting Clube Farense"
+},
+{
+"id": "t1368",
+"n": "Torreense",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sport Clube União Torreense"
+},
+{
+"id": "t1373",
+"n": "Benfica B",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sport Lisboa e Benfica B"
+},
+{
+"id": "t1374",
+"n": "Chaves",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Grupo Desportivo de Chaves"
+},
+{
+"id": "t1375",
+"n": "Portimonense",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Portimonense Sporting Clube"
+},
+{
+"id": "t1376",
+"n": "Porto B",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube do Porto B"
+},
+{
+"id": "t1377",
+"n": "Sporting B",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Sporting Clube de Portugal B"
+},
+{
+"id": "t1378",
+"n": "União de Leiria",
+"p": "POR",
+"pais": "Portugal",
+"completo": "União Desportiva de Leiria"
+},
+{
+"id": "t1379",
+"n": "Vizela",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Vizela"
+},
+{
+"id": "t1380",
+"n": "Feirense",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Clube Desportivo Feirense"
+},
+{
+"id": "t1381",
+"n": "Felgueiras",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Felgueiras"
+},
+{
+"id": "t1382",
+"n": "Leixões",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Leixões Sport Club"
+},
+{
+"id": "t1383",
+"n": "Penafiel",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Futebol Clube de Penafiel"
+},
+{
+"id": "t1384",
+"n": "Lusitânia Lourosa",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Lusitânia de Lourosa Futebol Clube"
+},
+{
+"id": "t1385",
+"n": "Amarante",
+"p": "POR",
+"pais": "Portugal",
+"completo": "Amarante Futebol Clube"
+},
+{
+"id": "t1217",
+"n": "PSV",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Philips Sport Vereniging"
+},
+{
+"id": "t1218",
+"n": "Ajax",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Amsterdamsche Football Club Ajax"
+},
+{
+"id": "t1219",
+"n": "Feyenoord",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Feyenoord Rotterdam"
+},
+{
+"id": "t1220",
+"n": "AZ",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "AZ (Alkmaar Zaanstreek)"
+},
+{
+"id": "t1221",
+"n": "Twente",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Football Club Twente"
+},
+{
+"id": "t1222",
+"n": "NEC",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Nijmegen Eendracht Combinatie"
+},
+{
+"id": "t1223",
+"n": "Heerenveen",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Sportclub Heerenveen"
+},
+{
+"id": "t1224",
+"n": "Utrecht",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Football Club Utrecht"
+},
+{
+"id": "t1225",
+"n": "Groningen",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Groningen"
+},
+{
+"id": "t1226",
+"n": "Go Ahead Eagles",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Go Ahead Eagles"
+},
+{
+"id": "t1227",
+"n": "Sparta",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Sparta Rotterdam"
+},
+{
+"id": "t1228",
+"n": "Fortuna Sittard",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Fortuna Sittard"
+},
+{
+"id": "t1229",
+"n": "PEC Zwolle",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "PEC Zwolle"
+},
+{
+"id": "t1230",
+"n": "Excelsior",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Excelsior Rotterdam"
+},
+{
+"id": "t1231",
+"n": "Cambuur",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Sportclub Cambuur"
+},
+{
+"id": "t1232",
+"n": "ADO Den Haag",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Alles Door Oefening Den Haag"
+},
+{
+"id": "t1233",
+"n": "Telstar",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Sportclub Telstar"
+},
+{
+"id": "t1234",
+"n": "Willem II",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Willem II Tilburg"
+},
+{
+"id": "t1386",
+"n": "Heracles",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Heracles Almelo"
+},
+{
+"id": "t1387",
+"n": "NAC",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "NAC Breda"
+},
+{
+"id": "t1388",
+"n": "Volendam",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Volendam"
+},
+{
+"id": "t1389",
+"n": "Almere City",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Almere City FC"
+},
+{
+"id": "t1390",
+"n": "De Graafschap",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Vereniging Betaald Voetbal De Graafschap"
+},
+{
+"id": "t1391",
+"n": "Roda JC",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Roda JC Kerkrade"
+},
+{
+"id": "t1392",
+"n": "RKC",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "RKC Waalwijk"
+},
+{
+"id": "t1393",
+"n": "Vitesse",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "SBV Vitesse"
+},
+{
+"id": "t1394",
+"n": "Dordrecht",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Dordrecht"
+},
+{
+"id": "t1395",
+"n": "Emmen",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Emmen"
+},
+{
+"id": "t1396",
+"n": "Jong Ajax",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Jong Ajax"
+},
+{
+"id": "t1397",
+"n": "Den Bosch",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Den Bosch"
+},
+{
+"id": "t1398",
+"n": "Jong PSV",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Jong PSV"
+},
+{
+"id": "t1399",
+"n": "VVV",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "VVV-Venlo"
+},
+{
+"id": "t1400",
+"n": "FC Eindhoven",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "FC Eindhoven"
+},
+{
+"id": "t1401",
+"n": "Jong AZ",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Jong AZ"
+},
+{
+"id": "t1402",
+"n": "MVV",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "MVV Maastricht"
+},
+{
+"id": "t1403",
+"n": "Helmond Sport",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Helmond Sport"
+},
+{
+"id": "t1404",
+"n": "Jong Utrecht",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "Jong FC Utrecht"
+},
+{
+"id": "t1405",
+"n": "TOP Oss",
+"p": "NED",
+"pais": "Países Bajos",
+"completo": "TOP Oss"
+},
+{
+"id": "t1235",
+"n": "Club Brugge",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Club Brugge Koninklijke Voetbalvereniging"
+},
+{
+"id": "t1236",
+"n": "Union SG",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royale Union Saint-Gilloise"
+},
+{
+"id": "t1237",
+"n": "Anderlecht",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Sporting Club Anderlecht"
+},
+{
+"id": "t1238",
+"n": "Genk",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Racing Club Genk"
+},
+{
+"id": "t1239",
+"n": "Gent",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Atletiek Associatie Gent"
+},
+{
+"id": "t1240",
+"n": "Antwerp",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Antwerp Football Club"
+},
+{
+"id": "t1241",
+"n": "Standard",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Standard de Liège"
+},
+{
+"id": "t1242",
+"n": "Sint-Truiden",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Sint-Truidense Voetbalvereniging"
+},
+{
+"id": "t1243",
+"n": "Charleroi",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Charleroi Sporting Club"
+},
+{
+"id": "t1244",
+"n": "Mechelen",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Yellow Red Koninklijke Voetbalclub Mechelen"
+},
+{
+"id": "t1245",
+"n": "Westerlo",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Voetbalclub Westerlo"
+},
+{
+"id": "t1246",
+"n": "Zulte Waregem",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Sportvereniging Zulte Waregem"
+},
+{
+"id": "t1247",
+"n": "Cercle Brugge",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Cercle Brugge Koninklijke Sportvereniging"
+},
+{
+"id": "t1248",
+"n": "OH Leuven",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Oud-Heverlee Leuven"
+},
+{
+"id": "t1249",
+"n": "Beveren",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Sportkring Beveren"
+},
+{
+"id": "t1250",
+"n": "Lommel",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Lommel Sportkring"
+},
+{
+"id": "t1251",
+"n": "La Louvière",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Association Athlétique Louviéroise La Louvière"
+},
+{
+"id": "t1252",
+"n": "Kortrijk",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Voetbalclub Kortrijk"
+},
+{
+"id": "t1406",
+"n": "Beerschot",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Koninklijke Beerschot Voetbalclub Antwerpen"
+},
+{
+"id": "t1407",
+"n": "Dender",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "FCV Dender EH"
+},
+{
+"id": "t1408",
+"n": "Eupen",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "KAS Eupen"
+},
+{
+"id": "t1409",
+"n": "Lokeren",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "KSC Lokeren"
+},
+{
+"id": "t1410",
+"n": "Patro Eisden",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Patro Eisden Maasmechelen"
+},
+{
+"id": "t1411",
+"n": "RFC Liège",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "RFC de Liège"
+},
+{
+"id": "t1412",
+"n": "Lierse",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Lierse SK"
+},
+{
+"id": "t1413",
+"n": "RSCA Futures",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "RSCA Futures"
+},
+{
+"id": "t1414",
+"n": "Club NXT",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Club NXT"
+},
+{
+"id": "t1415",
+"n": "Jong Genk",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Jong KRC Genk"
+},
+{
+"id": "t1416",
+"n": "Seraing",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "RFC Seraing"
+},
+{
+"id": "t1417",
+"n": "Francs Borains",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Francs Borains"
+},
+{
+"id": "t1418",
+"n": "Jong Gent",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Jong KAA Gent"
+},
+{
+"id": "t1419",
+"n": "Hasselt",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Sporting Hasselt"
+},
+{
+"id": "t1420",
+"n": "Virton",
+"p": "BEL",
+"pais": "Bélgica",
+"completo": "Royal Excelsior Virton"
+},
+{
+"id": "t1253",
+"n": "Galatasaray",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Galatasaray Spor Kulübü"
+},
+{
+"id": "t1254",
+"n": "Fenerbahçe",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Fenerbahçe Spor Kulübü"
+},
+{
+"id": "t1255",
+"n": "Beşiktaş",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Beşiktaş Jimnastik Kulübü"
+},
+{
+"id": "t1256",
+"n": "Trabzonspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Trabzonspor Kulübü"
+},
+{
+"id": "t1257",
+"n": "Başakşehir",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "İstanbul Başakşehir Futbol Kulübü"
+},
+{
+"id": "t1258",
+"n": "Amed",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Amed Sportif Faaliyetler Kulübü"
+},
+{
+"id": "t1259",
+"n": "Samsunspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Samsunspor Kulübü"
+},
+{
+"id": "t1260",
+"n": "Göztepe",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Göztepe Spor Kulübü"
+},
+{
+"id": "t1261",
+"n": "Konyaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Konyaspor Kulübü"
+},
+{
+"id": "t1262",
+"n": "Alanyaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Alanyaspor Kulübü"
+},
+{
+"id": "t1263",
+"n": "Kasımpaşa",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Kasımpaşa Spor Kulübü"
+},
+{
+"id": "t1264",
+"n": "Rizespor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Çaykur Rize Spor Kulübü"
+},
+{
+"id": "t1265",
+"n": "Kocaelispor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Kocaelispor Kulübü"
+},
+{
+"id": "t1266",
+"n": "Gaziantep",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Gaziantep Futbol Kulübü"
+},
+{
+"id": "t1267",
+"n": "Gençlerbirliği",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Gençlerbirliği Spor Kulübü"
+},
+{
+"id": "t1268",
+"n": "Eyüpspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Eyüpspor Kulübü"
+},
+{
+"id": "t1269",
+"n": "Erzurumspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Erzurumspor Futbol Kulübü"
+},
+{
+"id": "t1270",
+"n": "Çorum",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Çorum Futbol Kulübü"
+},
+{
+"id": "t1421",
+"n": "Kayserispor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Kayserispor"
+},
+{
+"id": "t1422",
+"n": "Antalyaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Antalyaspor"
+},
+{
+"id": "t1423",
+"n": "Bursaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Bursaspor"
+},
+{
+"id": "t1424",
+"n": "Karagümrük",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Fatih Karagümrük SK"
+},
+{
+"id": "t1425",
+"n": "Bodrum",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Bodrum FK"
+},
+{
+"id": "t1426",
+"n": "Sivasspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Sivasspor"
+},
+{
+"id": "t1427",
+"n": "Esenler Erokspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Esenler Erokspor"
+},
+{
+"id": "t1428",
+"n": "Bandırmaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Bandırmaspor"
+},
+{
+"id": "t1429",
+"n": "Pendikspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Pendikspor"
+},
+{
+"id": "t1430",
+"n": "Boluspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Boluspor"
+},
+{
+"id": "t1431",
+"n": "Iğdır",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Iğdır FK"
+},
+{
+"id": "t1432",
+"n": "Keçiörengücü",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Ankara Keçiörengücü"
+},
+{
+"id": "t1433",
+"n": "Manisa",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Manisa FK"
+},
+{
+"id": "t1434",
+"n": "İstanbulspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "İstanbulspor"
+},
+{
+"id": "t1435",
+"n": "Sarıyer",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Sarıyer SK"
+},
+{
+"id": "t1436",
+"n": "Ümraniyespor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Ümraniyespor"
+},
+{
+"id": "t1437",
+"n": "Vanspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Vanspor FK"
+},
+{
+"id": "t1438",
+"n": "Batman Petrolspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Batman Petrolspor"
+},
+{
+"id": "t1439",
+"n": "Mardin 1969",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Mardin 1969 Spor"
+},
+{
+"id": "t1440",
+"n": "Muğlaspor",
+"p": "TUR",
+"pais": "Turquía",
+"completo": "Muğlaspor"
+},
+{
+"id": "t1271",
+"n": "Celtic",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "The Celtic Football Club"
+},
+{
+"id": "t1272",
+"n": "Rangers",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Rangers Football Club"
+},
+{
+"id": "t1273",
+"n": "Hearts",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Heart of Midlothian Football Club"
+},
+{
+"id": "t1274",
+"n": "Motherwell",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Motherwell Football Club"
+},
+{
+"id": "t1275",
+"n": "Hibernian",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Hibernian Football Club"
+},
+{
+"id": "t1276",
+"n": "Aberdeen",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Aberdeen Football Club"
+},
+{
+"id": "t1277",
+"n": "Falkirk",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Falkirk Football Club"
+},
+{
+"id": "t1278",
+"n": "Dundee United",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Dundee United Football Club"
+},
+{
+"id": "t1279",
+"n": "Dundee",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Dundee Football Club"
+},
+{
+"id": "t1280",
+"n": "St Mirren",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "St Mirren Football Club"
+},
+{
+"id": "t1281",
+"n": "Kilmarnock",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Kilmarnock Football Club"
+},
+{
+"id": "t1282",
+"n": "St Johnstone",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "St Johnstone Football Club"
+},
+{
+"id": "t1441",
+"n": "Livingston",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Livingston Football Club"
+},
+{
+"id": "t1442",
+"n": "Dunfermline",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Dunfermline Athletic Football Club"
+},
+{
+"id": "t1443",
+"n": "Partick Thistle",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Partick Thistle Football Club"
+},
+{
+"id": "t1444",
+"n": "Raith Rovers",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Raith Rovers Football Club"
+},
+{
+"id": "t1445",
+"n": "Inverness CT",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Inverness Caledonian Thistle Football Club"
+},
+{
+"id": "t1446",
+"n": "Ayr United",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Ayr United Football Club"
+},
+{
+"id": "t1447",
+"n": "Greenock Morton",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Greenock Morton Football Club"
+},
+{
+"id": "t1448",
+"n": "Arbroath",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Arbroath Football Club"
+},
+{
+"id": "t1449",
+"n": "Queen's Park",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Queen's Park Football Club"
+},
+{
+"id": "t1450",
+"n": "Stenhousemuir",
+"p": "SCO",
+"pais": "Escocia",
+"completo": "Stenhousemuir Football Club"
+},
+{
+"id": "t1283",
+"n": "Olympiacos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Olympiacos F.C."
+},
+{
+"id": "t1284",
+"n": "AEK Atenas",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Athlitiki Enosis Konstantinoupoleos"
+},
+{
+"id": "t1285",
+"n": "PAOK",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "PAOK F.C."
+},
+{
+"id": "t1286",
+"n": "Panathinaikos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Panathinaikos F.C."
+},
+{
+"id": "t1287",
+"n": "Aris",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Aris Thessaloniki F.C."
+},
+{
+"id": "t1288",
+"n": "OFI",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Omilos Filathlon Irakleiou"
+},
+{
+"id": "t1289",
+"n": "Levadiakos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "APO Levadiakos F.C."
+},
+{
+"id": "t1290",
+"n": "Atromitos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "APS Atromitos Athinon"
+},
+{
+"id": "t1291",
+"n": "Asteras Tripolis",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Asteras Tripolis F.C."
+},
+{
+"id": "t1292",
+"n": "Kifisia",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Athlitiki Enosi Kifisia"
+},
+{
+"id": "t1293",
+"n": "Iraklis",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Gymnastikos Syllogos Thessalonikis Iraklis"
+},
+{
+"id": "t1294",
+"n": "Volos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Neos Podosfairikos Syllogos Volos"
+},
+{
+"id": "t1295",
+"n": "Panetolikos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Panetolikos F.C."
+},
+{
+"id": "t1296",
+"n": "Kalamata",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Podosfairikos Syllogos Kalamata"
+},
+{
+"id": "t1451",
+"n": "AEL",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Athlitiki Enosi Larissa F.C."
+},
+{
+"id": "t1452",
+"n": "Panserraikos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Panserraikos F.C."
+},
+{
+"id": "t1453",
+"n": "Marko",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "G.S. Marko Markopoulou"
+},
+{
+"id": "t1454",
+"n": "Panionios",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Panionios G.S.S."
+},
+{
+"id": "t1455",
+"n": "Athens Kallithea",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Athens Kallithea Football Club"
+},
+{
+"id": "t1456",
+"n": "Niki Volos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Niki Volos F.C."
+},
+{
+"id": "t1457",
+"n": "Olympiacos B",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Olympiacos F.C. B"
+},
+{
+"id": "t1458",
+"n": "Hellas Syros",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "A.P.O. Ellas Syrou"
+},
+{
+"id": "t1459",
+"n": "PAOK B",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "PAOK F.C. B"
+},
+{
+"id": "t1460",
+"n": "Panthrakikos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "A.P.S. Panthrakikos"
+},
+{
+"id": "t1461",
+"n": "Anagennisi Karditsa",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "A.S. Anagennisi Karditsa 1904"
+},
+{
+"id": "t1462",
+"n": "Asteras Tripolis B",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "Asteras Tripolis F.C. B"
+},
+{
+"id": "t1463",
+"n": "Nestos Chrysoupoli",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "A.S. Nestos Chrysoupoli"
+},
+{
+"id": "t1464",
+"n": "Apollon Kalamarias",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "M.G.S. Apollon Kalamarias"
+},
+{
+"id": "t1465",
+"n": "PAS Pyrgos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "PAS Pyrgos 1968"
+},
+{
+"id": "t1466",
+"n": "Zakynthos",
+"p": "GRE",
+"pais": "Grecia",
+"completo": "A.P.S. Zakynthos"
+},
+{
+"id": "t1297",
+"n": "Young Boys",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Berner Sport Club Young Boys"
+},
+{
+"id": "t1298",
+"n": "Basel",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball Club Basel 1893"
+},
+{
+"id": "t1299",
+"n": "Lugano",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Football Club Lugano"
+},
+{
+"id": "t1300",
+"n": "St. Gallen",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussballclub St. Gallen 1879"
+},
+{
+"id": "t1301",
+"n": "Sion",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Football Club de Sion"
+},
+{
+"id": "t1302",
+"n": "Thun",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussballclub Thun 1898"
+},
+{
+"id": "t1303",
+"n": "Servette",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Servette Football Club"
+},
+{
+"id": "t1304",
+"n": "Zürich",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussballclub Zürich"
+},
+{
+"id": "t1305",
+"n": "Luzern",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball-Club Luzern"
+},
+{
+"id": "t1306",
+"n": "Grasshopper",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Grasshopper Club Zürich"
+},
+{
+"id": "t1307",
+"n": "Lausanne-Sport",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Football Club Lausanne-Sport"
+},
+{
+"id": "t1308",
+"n": "Vaduz",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball Club Vaduz"
+},
+{
+"id": "t1467",
+"n": "Winterthur",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussballclub Winterthur"
+},
+{
+"id": "t1468",
+"n": "Stade Lausanne Ouchy",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Football Club Stade Lausanne Ouchy"
+},
+{
+"id": "t1469",
+"n": "Yverdon-Sport",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Yverdon-Sport Football Club"
+},
+{
+"id": "t1470",
+"n": "Aarau",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball-Club Aarau"
+},
+{
+"id": "t1471",
+"n": "Neuchâtel Xamax",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Neuchâtel Xamax Football Club Serrières"
+},
+{
+"id": "t1472",
+"n": "Wil",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball Club Wil 1900"
+},
+{
+"id": "t1473",
+"n": "Étoile Carouge",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Étoile Carouge Football Club"
+},
+{
+"id": "t1474",
+"n": "Kriens",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Sport Club Kriens"
+},
+{
+"id": "t1475",
+"n": "Rapperswil-Jona",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Fussball Club Rapperswil-Jona"
+},
+{
+"id": "t1476",
+"n": "Stade Nyonnais",
+"p": "SUI",
+"pais": "Suiza",
+"completo": "Football Club Stade Nyonnais"
+},
+{
+"id": "t1309",
+"n": "Red Bull Salzburgo",
+"p": "AUT",
+"pais": "Austria",
+"completo": "FC Red Bull Salzburg"
+},
+{
+"id": "t1310",
+"n": "Rapid Viena",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportklub Rapid"
+},
+{
+"id": "t1311",
+"n": "LASK",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Linzer Athletik-Sport-Klub"
+},
+{
+"id": "t1312",
+"n": "Sturm Graz",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportklub Sturm Graz"
+},
+{
+"id": "t1313",
+"n": "Austria Viena",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Fußballklub Austria Wien"
+},
+{
+"id": "t1314",
+"n": "Hartberg",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Turn- und Sportverein Hartberg"
+},
+{
+"id": "t1315",
+"n": "Ried",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportvereinigung Ried"
+},
+{
+"id": "t1316",
+"n": "Wolfsberger",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Wolfsberger Athletiksport Club"
+},
+{
+"id": "t1317",
+"n": "Altach",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportclub Rheindorf Altach"
+},
+{
+"id": "t1318",
+"n": "WSG Tirol",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Wattener Sportgemeinschaft Tirol"
+},
+{
+"id": "t1319",
+"n": "Grazer AK",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Grazer Athletiksport-Klub"
+},
+{
+"id": "t1320",
+"n": "Austria Lustenau",
+"p": "AUT",
+"pais": "Austria",
+"completo": "SC Austria Lustenau"
+},
+{
+"id": "t1477",
+"n": "Blau-Weiß Linz",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Fußball Club Blau-Weiß Linz"
+},
+{
+"id": "t1478",
+"n": "Admira",
+"p": "AUT",
+"pais": "Austria",
+"completo": "FC Admira Wacker"
+},
+{
+"id": "t1479",
+"n": "First Vienna",
+"p": "AUT",
+"pais": "Austria",
+"completo": "First Vienna Football Club 1894"
+},
+{
+"id": "t1480",
+"n": "SKN St. Pölten",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportklub Niederösterreich St. Pölten"
+},
+{
+"id": "t1481",
+"n": "Liefering",
+"p": "AUT",
+"pais": "Austria",
+"completo": "FC Liefering"
+},
+{
+"id": "t1482",
+"n": "Wacker Innsbruck",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Fußballclub Wacker Innsbruck"
+},
+{
+"id": "t1483",
+"n": "Floridsdorfer AC",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Floridsdorfer Athletiksport-Club"
+},
+{
+"id": "t1484",
+"n": "Austria Salzburg",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportverein Austria Salzburg"
+},
+{
+"id": "t1485",
+"n": "Austria Viena II",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Austria Viena II"
+},
+{
+"id": "t1486",
+"n": "Rapid Viena II",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Rapid Viena II"
+},
+{
+"id": "t1487",
+"n": "Sturm Graz II",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sturm Graz II"
+},
+{
+"id": "t1488",
+"n": "SKU Amstetten",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportklub Union Amstetten"
+},
+{
+"id": "t1489",
+"n": "Kapfenberger SV",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Kapfenberger Sportvereinigung 1919"
+},
+{
+"id": "t1490",
+"n": "SW Bregenz",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Sportclub Schwarz-Weiß Bregenz"
+},
+{
+"id": "t1491",
+"n": "ASK Voitsberg",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Arbeiter Sport-Klub Voitsberg"
+},
+{
+"id": "t1492",
+"n": "Hertha Wels",
+"p": "AUT",
+"pais": "Austria",
+"completo": "Fussball Club Hertha Wels"
+},
+{
+"id": "t1321",
+"n": "Copenhague",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Football Club København"
+},
+{
+"id": "t1322",
+"n": "Midtjylland",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Football Club Midtjylland"
+},
+{
+"id": "t1323",
+"n": "Brøndby",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Brøndbyernes Idrætsforening"
+},
+{
+"id": "t1324",
+"n": "AGF Aarhus",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Aarhus Gymnastikforening"
+},
+{
+"id": "t1325",
+"n": "Nordsjælland",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Football Club Nordsjælland"
+},
+{
+"id": "t1326",
+"n": "Viborg",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Viborg Fodsports Forening"
+},
+{
+"id": "t1327",
+"n": "OB Odense",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Odense Boldklub"
+},
+{
+"id": "t1328",
+"n": "Randers",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Randers Football Club"
+},
+{
+"id": "t1329",
+"n": "Silkeborg",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Silkeborg Idrætsforening"
+},
+{
+"id": "t1330",
+"n": "Horsens",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Alliance Club Horsens"
+},
+{
+"id": "t1331",
+"n": "Lyngby",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Lyngby Boldklub af 1921"
+},
+{
+"id": "t1332",
+"n": "Sønderjyske",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Sønderjyske Fodbold"
+},
+{
+"id": "t1493",
+"n": "Fredericia",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Fodbold Club Fredericia af 1991"
+},
+{
+"id": "t1494",
+"n": "Vejle",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Vejle Boldklub"
+},
+{
+"id": "t1495",
+"n": "AaB",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Aalborg Boldspilklub af 1885"
+},
+{
+"id": "t1496",
+"n": "Hvidovre",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Hvidovre Idrætsforening"
+},
+{
+"id": "t1497",
+"n": "Esbjerg",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Esbjerg forenede Boldklubber"
+},
+{
+"id": "t1498",
+"n": "AB",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Akademisk Boldklub Gladsaxe"
+},
+{
+"id": "t1499",
+"n": "Hillerød",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Hillerød Fodbold"
+},
+{
+"id": "t1500",
+"n": "Aarhus Fremad",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Aarhus Fremad Fodbold"
+},
+{
+"id": "t1501",
+"n": "Kolding IF",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Kolding Idræts Forening"
+},
+{
+"id": "t1502",
+"n": "HB Køge",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Herfølge Boldklub Køge"
+},
+{
+"id": "t1503",
+"n": "Hobro",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Hobro Idræts Klub"
+},
+{
+"id": "t1504",
+"n": "Vendsyssel",
+"p": "DEN",
+"pais": "Dinamarca",
+"completo": "Vendsyssel Forenede Fodboldklubber"
+},
+{
+"id": "t1333",
+"n": "Bodø/Glimt",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Fotballklubben Bodø/Glimt"
+},
+{
+"id": "t1337",
+"n": "Viking",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Viking Fotballklubb"
+},
+{
+"id": "t1356",
+"n": "Brann",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Sportsklubben Brann"
+},
+{
+"id": "t1505",
+"n": "Rosenborg",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Rosenborg Ballklub"
+},
+{
+"id": "t1348",
+"n": "Lillestrøm",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Lillestrøm Sportsklubb"
+},
+{
+"id": "t1506",
+"n": "Molde",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Molde Fotballklubb"
+},
+{
+"id": "t1507",
+"n": "Tromsø",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Tromsø Idrettslag"
+},
+{
+"id": "t1508",
+"n": "Fredrikstad",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Fredrikstad Fotballklubb"
+},
+{
+"id": "t1509",
+"n": "Vålerenga",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Vålerenga Fotball"
+},
+{
+"id": "t1510",
+"n": "Sandefjord",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Sandefjord Fotball"
+},
+{
+"id": "t1511",
+"n": "Sarpsborg 08",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Sarpsborg 08 Fotballforening"
+},
+{
+"id": "t1512",
+"n": "KFUM Oslo",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "KFUM-Kameratene Oslo"
+},
+{
+"id": "t1513",
+"n": "Kristiansund",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Kristiansund Ballklubb"
+},
+{
+"id": "t1514",
+"n": "HamKam",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Hamarkameratene"
+},
+{
+"id": "t1515",
+"n": "Aalesund",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Aalesunds Fotballklubb"
+},
+{
+"id": "t1516",
+"n": "Start",
+"p": "NOR",
+"pais": "Noruega",
+"completo": "Idrettsklubben Start"
+},
+{
+"id": "t1517",
+"n": "Malmö",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Malmö Fotbollförening"
+},
+{
+"id": "t1518",
+"n": "Hammarby",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Hammarby IF Fotboll"
+},
+{
+"id": "t1519",
+"n": "Djurgården",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Djurgårdens IF Fotboll"
+},
+{
+"id": "t1520",
+"n": "Sirius",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Idrottsklubben Sirius"
+},
+{
+"id": "t1521",
+"n": "AIK",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Allmänna Idrottsklubben"
+},
+{
+"id": "t1365",
+"n": "Mjällby",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Mjällby Allmänna Idrottsförening"
+},
+{
+"id": "t1522",
+"n": "Häcken",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Bollklubben Häcken"
+},
+{
+"id": "t1523",
+"n": "Elfsborg",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "IF Elfsborg"
+},
+{
+"id": "t1524",
+"n": "IFK Göteborg",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "IFK Göteborg"
+},
+{
+"id": "t1525",
+"n": "GAIS",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Göteborgs Atlet- och Idrottssällskap"
+},
+{
+"id": "t1526",
+"n": "Västerås SK",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Västerås Sportklubb"
+},
+{
+"id": "t1527",
+"n": "Brommapojkarna",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Idrottsföreningen Brommapojkarna"
+},
+{
+"id": "t1528",
+"n": "Kalmar",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Kalmar Fotbollförening"
+},
+{
+"id": "t1529",
+"n": "Halmstad",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Halmstads Bollklubb"
+},
+{
+"id": "t1530",
+"n": "Örgryte",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Örgryte Idrottssällskap"
+},
+{
+"id": "t1531",
+"n": "Degerfors",
+"p": "SWE",
+"pais": "Suecia",
+"completo": "Degerfors Idrottsförening"
+},
+{
+"id": "t1343",
+"n": "Lech Poznań",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Kolejowy Klub Sportowy Lech Poznań"
+},
+{
+"id": "t1532",
+"n": "Legia Varsovia",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Legia Warszawa"
+},
+{
+"id": "t1345",
+"n": "Jagiellonia",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Jagiellonia Białystok"
+},
+{
+"id": "t1533",
+"n": "Raków",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Raków Częstochowa"
+},
+{
+"id": "t1534",
+"n": "Górnik Zabrze",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Górnik Zabrze"
+},
+{
+"id": "t1535",
+"n": "Pogoń Szczecin",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Pogoń Szczecin"
+},
+{
+"id": "t1536",
+"n": "Widzew Łódź",
+"p": "POL",
+"pais": "Polonia",
+"completo": "RTS Widzew Łódź"
+},
+{
+"id": "t1537",
+"n": "Zagłębie Lubin",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Zagłębie Lubin"
+},
+{
+"id": "t1538",
+"n": "GKS Katowice",
+"p": "POL",
+"pais": "Polonia",
+"completo": "GKS GieKSa Katowice"
+},
+{
+"id": "t1539",
+"n": "Wisła Cracovia",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Wisła Kraków"
+},
+{
+"id": "t1540",
+"n": "Piast Gliwice",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Gliwicki Klub Sportowy Piast"
+},
+{
+"id": "t1541",
+"n": "Cracovia",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Klub Sportowy Cracovia"
+},
+{
+"id": "t1542",
+"n": "Korona Kielce",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Korona Kielce"
+},
+{
+"id": "t1543",
+"n": "Motor Lublin",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Motor Lublin"
+},
+{
+"id": "t1544",
+"n": "Śląsk Wrocław",
+"p": "POL",
+"pais": "Polonia",
+"completo": "WKS Śląsk Wrocław"
+},
+{
+"id": "t1545",
+"n": "Radomiak Radom",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Radomiak Radom"
+},
+{
+"id": "t1546",
+"n": "Wisła Płock",
+"p": "POL",
+"pais": "Polonia",
+"completo": "Wisła Płock"
+},
+{
+"id": "t1547",
+"n": "Wieczysta Cracovia",
+"p": "POL",
+"pais": "Polonia",
+"completo": "KS Wieczysta Kraków"
+},
+{
+"id": "t1335",
+"n": "Slavia Praga",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "Sportovní klub Slavia Praha"
+},
+{
+"id": "t1342",
+"n": "Sparta Praga",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "AC Sparta Praha"
+},
+{
+"id": "t1340",
+"n": "Viktoria Plzeň",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Viktoria Plzeň"
+},
+{
+"id": "t1548",
+"n": "Baník Ostrava",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Baník Ostrava"
+},
+{
+"id": "t1549",
+"n": "Slovan Liberec",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Slovan Liberec"
+},
+{
+"id": "t1361",
+"n": "Jablonec",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FK Jablonec"
+},
+{
+"id": "t1550",
+"n": "Sigma Olomouc",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "SK Sigma Olomouc"
+},
+{
+"id": "t1551",
+"n": "Hradec Králové",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Hradec Králové"
+},
+{
+"id": "t1552",
+"n": "Mladá Boleslav",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FK Mladá Boleslav"
+},
+{
+"id": "t1553",
+"n": "Teplice",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FK Teplice"
+},
+{
+"id": "t1554",
+"n": "Bohemians 1905",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "Bohemians Praha 1905"
+},
+{
+"id": "t1555",
+"n": "Slovácko",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "1. FC Slovácko"
+},
+{
+"id": "t1556",
+"n": "Zbrojovka Brno",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Zbrojovka Brno"
+},
+{
+"id": "t1557",
+"n": "Pardubice",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FK Pardubice"
+},
+{
+"id": "t1558",
+"n": "Zlín",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "FC Zlín"
+},
+{
+"id": "t1559",
+"n": "Artis Brno",
+"p": "CZE",
+"pais": "Chequia",
+"completo": "Sportovní klub Artis Brno"
+},
+{
+"id": "t1341",
+"n": "Dinamo Zagreb",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "GNK Dinamo Zagreb"
+},
+{
+"id": "t1360",
+"n": "Hajduk Split",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "HNK Hajduk Split"
+},
+{
+"id": "t1560",
+"n": "Rijeka",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "HNK Rijeka"
+},
+{
+"id": "t1561",
+"n": "Osijek",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Osijek"
+},
+{
+"id": "t1562",
+"n": "Varaždin",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Varaždin"
+},
+{
+"id": "t1563",
+"n": "Lokomotiva",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Lokomotiva Zagreb"
+},
+{
+"id": "t1564",
+"n": "Istra 1961",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Istra 1961"
+},
+{
+"id": "t1565",
+"n": "Slaven Belupo",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Slaven Belupo"
+},
+{
+"id": "t1566",
+"n": "Gorica",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "HNK Gorica"
+},
+{
+"id": "t1567",
+"n": "Rudeš",
+"p": "CRO",
+"pais": "Croacia",
+"completo": "NK Rudeš"
+},
+{
+"id": "t1351",
+"n": "Estrella Roja",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Crvena zvezda"
+},
+{
+"id": "t1568",
+"n": "Partizan",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Partizan"
+},
+{
+"id": "t1569",
+"n": "Vojvodina",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Vojvodina"
+},
+{
+"id": "t1570",
+"n": "Čukarički",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Čukarički"
+},
+{
+"id": "t1571",
+"n": "Novi Pazar",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Novi Pazar"
+},
+{
+"id": "t1572",
+"n": "Železničar Pančevo",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Železničar Pančevo"
+},
+{
+"id": "t1573",
+"n": "Radnički 1923",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Radnički 1923"
+},
+{
+"id": "t1574",
+"n": "OFK Beograd",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Omladinski fudbalski klub Beograd"
+},
+{
+"id": "t1575",
+"n": "Radnički Niš",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Radnički Niš"
+},
+{
+"id": "t1576",
+"n": "IMT",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "FK IMT"
+},
+{
+"id": "t1577",
+"n": "Mladost Lučani",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "FK Mladost Lučani"
+},
+{
+"id": "t1578",
+"n": "Radnik Surdulica",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "FK Radnik Surdulica"
+},
+{
+"id": "t1579",
+"n": "Mačva Šabac",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Mačva Šabac"
+},
+{
+"id": "t1580",
+"n": "Zemun",
+"p": "SRB",
+"pais": "Serbia",
+"completo": "Fudbalski klub Zemun"
+},
+{
+"id": "t1334",
+"n": "Shakhtar Donetsk",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Shakhtar Donetsk"
+},
+{
+"id": "t1581",
+"n": "Dynamo Kyiv",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Dynamo Kyiv"
+},
+{
+"id": "t1582",
+"n": "Polissya Zhytomyr",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Polissya Zhytomyr"
+},
+{
+"id": "t1583",
+"n": "LNZ Cherkasy",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club LNZ Cherkasy"
+},
+{
+"id": "t1584",
+"n": "Kryvbas",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Kryvbas Kryvyi Rih"
+},
+{
+"id": "t1585",
+"n": "Kharkiv",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Kharkiv"
+},
+{
+"id": "t1586",
+"n": "Zorya Luhansk",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Zorya Luhansk"
+},
+{
+"id": "t1587",
+"n": "Kolos Kovalivka",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "FC Kolos Kovalivka"
+},
+{
+"id": "t1588",
+"n": "Karpaty Lviv",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Karpaty Lviv"
+},
+{
+"id": "t1589",
+"n": "Chornomorets Odesa",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Chornomorets Odesa"
+},
+{
+"id": "t1590",
+"n": "Veres Rivne",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Narodnyy Klub Veres Rivne"
+},
+{
+"id": "t1591",
+"n": "Obolon Kyiv",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Obolon Kyiv"
+},
+{
+"id": "t1592",
+"n": "Epitsentr",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Epitsentr Kamianets-Podilskyi"
+},
+{
+"id": "t1593",
+"n": "Kudrivka",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Kudrivka"
+},
+{
+"id": "t1594",
+"n": "Bukovyna",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Sports Club Bukovyna Chernivtsi"
+},
+{
+"id": "t1595",
+"n": "Livyi Bereh",
+"p": "UKR",
+"pais": "Ucrania",
+"completo": "Football Club Livyi Bereh Kyiv"
+},
+{
+"id": "t1358",
+"n": "Universitatea Craiova",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "U Craiova 1948 Club Sportiv"
+},
+{
+"id": "t1596",
+"n": "FCSB",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Fotbal Club FCSB"
+},
+{
+"id": "t1597",
+"n": "CFR Cluj",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "CFR 1907 Cluj"
+},
+{
+"id": "t1598",
+"n": "Dinamo Bucarest",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "SC Dinamo 1948 SA"
+},
+{
+"id": "t1599",
+"n": "Rapid Bucarest",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Fotbal Club Rapid SA"
+},
+{
+"id": "t1600",
+"n": "Universitatea Cluj",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Asociația Sportivă Fotbal Club Universitatea Cluj"
+},
+{
+"id": "t1601",
+"n": "Argeș Pitești",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "FC Argeș Pitești"
+},
+{
+"id": "t1602",
+"n": "Oțelul Galați",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Asociația Clubul Sportiv Suporter Club Oțelul Galați"
+},
+{
+"id": "t1603",
+"n": "UTA Arad",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Asociația Fotbal Club UTA Arad"
+},
+{
+"id": "t1604",
+"n": "Farul Constanța",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "FCV Farul Constanța"
+},
+{
+"id": "t1605",
+"n": "Petrolul Ploiești",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Asociația Clubul Sportiv Petrolul 52"
+},
+{
+"id": "t1606",
+"n": "Botoșani",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "FC Botoșani"
+},
+{
+"id": "t1607",
+"n": "Sepsi OSK",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Asociația Club Sportiv Sepsi OSK Sfântu Gheorghe"
+},
+{
+"id": "t1608",
+"n": "Csíkszereda",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "FK Csíkszereda Miercurea Ciuc"
+},
+{
+"id": "t1609",
+"n": "Corvinul Hunedoara",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "FC Corvinul Hunedoara"
+},
+{
+"id": "t1610",
+"n": "Voluntari",
+"p": "ROU",
+"pais": "Rumania",
+"completo": "Fotbal Club Voluntari"
+},
+{
+"id": "t1336",
+"n": "Slovan Bratislava",
+"p": "SVK",
+"pais": "Eslovaquia",
+"completo": "Športový klub Slovan Bratislava futbal"
+},
+{
+"id": "t1338",
+"n": "Sabah",
+"p": "AZE",
+"pais": "Azerbaiyán",
+"completo": "Sabah Futbol Klubu"
+},
+{
+"id": "t1339",
+"n": "Ferencváros",
+"p": "HUN",
+"pais": "Hungría",
+"completo": "Ferencvárosi Torna Club"
+},
+{
+"id": "t1344",
+"n": "Celje",
+"p": "SVN",
+"pais": "Eslovenia",
+"completo": "Nogometni klub Celje"
+},
+{
+"id": "t1346",
+"n": "Omonia",
+"p": "CYP",
+"pais": "Chipre",
+"completo": "Athletic Club Omonoia Nicosia"
+},
+{
+"id": "t1347",
+"n": "Hapoel Be'er Sheva",
+"p": "ISR",
+"pais": "Israel",
+"completo": "Hapoel Be'er Sheva Football Club"
+},
+{
+"id": "t1349",
+"n": "Levski Sofia",
+"p": "BUL",
+"pais": "Bulgaria",
+"completo": "Professional Football Club Levski"
+},
+{
+"id": "t1350",
+"n": "Ararat-Armenia",
+"p": "ARM",
+"pais": "Armenia",
+"completo": "Football Club Ararat-Armenia"
+},
+{
+"id": "t1352",
+"n": "Pafos",
+"p": "CYP",
+"pais": "Chipre",
+"completo": "Pafos Football Club"
+},
+{
+"id": "t1353",
+"n": "KuPS",
+"p": "FIN",
+"pais": "Finlandia",
+"completo": "Kuopion Palloseura"
+},
+{
+"id": "t1354",
+"n": "Lincoln Red Imps",
+"p": "GIB",
+"pais": "Gibraltar",
+"completo": "Lincoln Red Imps Football Club"
+},
+{
+"id": "t1355",
+"n": "Borac Banja Luka",
+"p": "BIH",
+"pais": "Bosnia y Herzegovina",
+"completo": "Fudbalski klub Borac Banja Luka"
+},
+{
+"id": "t1357",
+"n": "Kairat",
+"p": "KAZ",
+"pais": "Kazajistán",
+"completo": "Football Club Kairat"
+},
+{
+"id": "t1359",
+"n": "Riga FC",
+"p": "LVA",
+"pais": "Letonia",
+"completo": "Riga Football Club"
+},
+{
+"id": "t1362",
+"n": "Inter Club d'Escaldes",
+"p": "AND",
+"pais": "Andorra",
+"completo": "Inter Club d'Escaldes"
+},
+{
+"id": "t1363",
+"n": "CSKA Sofia",
+"p": "BUL",
+"pais": "Bulgaria",
+"completo": "Professional Football Club CSKA Sofia"
+},
+{
+"id": "t1364",
+"n": "Kauno Žalgiris",
+"p": "LTU",
+"pais": "Lituania",
+"completo": "Futbolo Klubas Kauno Žalgiris"
+},
+{
+"id": "t1366",
+"n": "Iberia 1999",
+"p": "GEO",
+"pais": "Georgia",
+"completo": "Football Club Iberia 1999"
+},
+{
+"id": "t1367",
+"n": "Egnatia",
+"p": "ALB",
+"pais": "Albania",
+"completo": "Klubi i Futbollit Egnatia"
+},
+{
+"id": "t2001",
+"n": "América",
+"p": "MEX",
+"pais": "México",
+"completo": "Club de Fútbol América"
+},
+{
+"id": "t2002",
+"n": "Cruz Azul",
+"p": "MEX",
+"pais": "México",
+"completo": "Club de Fútbol Cruz Azul"
+},
+{
+"id": "t2003",
+"n": "Toluca",
+"p": "MEX",
+"pais": "México",
+"completo": "Deportivo Toluca Fútbol Club"
+},
+{
+"id": "t2004",
+"n": "Monterrey",
+"p": "MEX",
+"pais": "México",
+"completo": "Club de Fútbol Monterrey"
+},
+{
+"id": "t2005",
+"n": "Tigres",
+"p": "MEX",
+"pais": "México",
+"completo": "Tigres de la UANL"
+},
+{
+"id": "t2006",
+"n": "Guadalajara",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Deportivo Guadalajara"
+},
+{
+"id": "t2007",
+"n": "Pumas",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Universidad Nacional"
+},
+{
+"id": "t2008",
+"n": "Pachuca",
+"p": "MEX",
+"pais": "México",
+"completo": "Club de Fútbol Pachuca"
+},
+{
+"id": "t2009",
+"n": "León",
+"p": "MEX",
+"pais": "México",
+"completo": "Club León"
+},
+{
+"id": "t2010",
+"n": "Santos Laguna",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Santos Laguna"
+},
+{
+"id": "t2011",
+"n": "Atlas",
+"p": "MEX",
+"pais": "México",
+"completo": "Atlas Fútbol Club"
+},
+{
+"id": "t2012",
+"n": "Tijuana",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Tijuana Xoloitzcuintles de Caliente"
+},
+{
+"id": "t2013",
+"n": "Atlético San Luis",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Atlético de San Luis"
+},
+{
+"id": "t2014",
+"n": "Necaxa",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Necaxa"
+},
+{
+"id": "t2015",
+"n": "Atlante",
+"p": "MEX",
+"pais": "México",
+"completo": "Atlante Fútbol Club"
+},
+{
+"id": "t2016",
+"n": "Juárez",
+"p": "MEX",
+"pais": "México",
+"completo": "FC Juárez"
+},
+{
+"id": "t2017",
+"n": "Puebla",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Puebla"
+},
+{
+"id": "t2018",
+"n": "Querétaro",
+"p": "MEX",
+"pais": "México",
+"completo": "Querétaro Fútbol Club"
+},
+{
+"id": "t2019",
+"n": "Atlético Morelia",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Atlético Morelia"
+},
+{
+"id": "t2020",
+"n": "Leones Negros",
+"p": "MEX",
+"pais": "México",
+"completo": "Leones Negros de la UdeG"
+},
+{
+"id": "t2021",
+"n": "Tepatitlán",
+"p": "MEX",
+"pais": "México",
+"completo": "Tepatitlán Fútbol Club"
+},
+{
+"id": "t2022",
+"n": "Jaiba Brava",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Jaiba Brava"
+},
+{
+"id": "t2023",
+"n": "Piratas",
+"p": "MEX",
+"pais": "México",
+"completo": "Piratas Fútbol Club"
+},
+{
+"id": "t2024",
+"n": "Tapatío",
+"p": "MEX",
+"pais": "México",
+"completo": "Club Deportivo Tapatío"
+},
+{
+"id": "t2025",
+"n": "Atlético La Paz",
+"p": "MEX",
+"pais": "México",
+"completo": "Atlético La Paz"
+},
+{
+"id": "t2026",
+"n": "Cancún",
+"p": "MEX",
+"pais": "México",
+"completo": "Cancún Fútbol Club"
+},
+{
+"id": "t2027",
+"n": "Dorados",
+"p": "MEX",
+"pais": "México",
+"completo": "Dorados de Sinaloa"
+},
+{
+"id": "t2028",
+"n": "Mineros de Zacatecas",
+"p": "MEX",
+"pais": "México",
+"completo": "Mineros de Zacatecas Fútbol Club"
+},
+{
+"id": "t2029",
+"n": "Alebrijes de Oaxaca",
+"p": "MEX",
+"pais": "México",
+"completo": "Alebrijes de Oaxaca"
+},
+{
+"id": "t2030",
+"n": "Venados",
+"p": "MEX",
+"pais": "México",
+"completo": "Venados Fútbol Club"
+},
+{
+"id": "t2031",
+"n": "Correcaminos",
+"p": "MEX",
+"pais": "México",
+"completo": "Correcaminos de la UAT"
+},
+{
+"id": "t2032",
+"n": "Tlaxcala",
+"p": "MEX",
+"pais": "México",
+"completo": "Tlaxcala Fútbol Club"
+},
+{
+"id": "t2033",
+"n": "Alacranes de Durango",
+"p": "MEX",
+"pais": "México",
+"completo": "Alacranes de Durango"
+},
+{
+"id": "t2034",
+"n": "Cruz Azul Hidalgo",
+"p": "MEX",
+"pais": "México",
+"completo": "Cruz Azul Hidalgo"
+},
+{
+"id": "t2035",
+"n": "Inter Miami",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Club Internacional de Fútbol Miami"
+},
+{
+"id": "t2036",
+"n": "Vancouver Whitecaps",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Vancouver Whitecaps FC"
+},
+{
+"id": "t2037",
+"n": "Nashville SC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Nashville Soccer Club"
+},
+{
+"id": "t2038",
+"n": "Los Angeles FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Los Angeles Football Club"
+},
+{
+"id": "t2039",
+"n": "San Diego FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "San Diego Football Club"
+},
+{
+"id": "t2040",
+"n": "Seattle Sounders",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Seattle Sounders FC"
+},
+{
+"id": "t2041",
+"n": "Atlanta United",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Atlanta United FC"
+},
+{
+"id": "t2042",
+"n": "Chicago Fire",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Chicago Fire FC"
+},
+{
+"id": "t2043",
+"n": "Columbus Crew",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Columbus Crew"
+},
+{
+"id": "t2044",
+"n": "FC Cincinnati",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "FC Cincinnati"
+},
+{
+"id": "t2045",
+"n": "Minnesota United",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Minnesota United FC"
+},
+{
+"id": "t2046",
+"n": "Charlotte FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Charlotte FC"
+},
+{
+"id": "t2047",
+"n": "New England Revolution",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "New England Revolution"
+},
+{
+"id": "t2048",
+"n": "New York City FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "New York City Football Club"
+},
+{
+"id": "t2049",
+"n": "Philadelphia Union",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Philadelphia Union"
+},
+{
+"id": "t2050",
+"n": "FC Dallas",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Football Club Dallas"
+},
+{
+"id": "t2051",
+"n": "LA Galaxy",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "LA Galaxy"
+},
+{
+"id": "t2052",
+"n": "San Jose Earthquakes",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "San Jose Earthquakes"
+},
+{
+"id": "t2053",
+"n": "New York Red Bulls",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "New York Red Bulls"
+},
+{
+"id": "t2054",
+"n": "Orlando City",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Orlando City SC"
+},
+{
+"id": "t2055",
+"n": "Houston Dynamo",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Houston Dynamo FC"
+},
+{
+"id": "t2056",
+"n": "Portland Timbers",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Portland Timbers"
+},
+{
+"id": "t2057",
+"n": "Real Salt Lake",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Real Salt Lake"
+},
+{
+"id": "t2058",
+"n": "Austin FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Austin FC"
+},
+{
+"id": "t2059",
+"n": "Colorado Rapids",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Colorado Rapids"
+},
+{
+"id": "t2060",
+"n": "St. Louis City",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "St. Louis City SC"
+},
+{
+"id": "t2061",
+"n": "D.C. United",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "D.C. United"
+},
+{
+"id": "t2062",
+"n": "CF Montréal",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Club de Foot Montréal"
+},
+{
+"id": "t2063",
+"n": "Toronto FC",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Toronto Football Club"
+},
+{
+"id": "t2064",
+"n": "Sporting Kansas City",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Sporting Kansas City"
+},
+{
+"id": "t2065",
+"n": "Sacramento Republic",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Sacramento Republic FC"
+},
+{
+"id": "t2066",
+"n": "Louisville City",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Louisville City FC"
+},
+{
+"id": "t2067",
+"n": "Charleston Battery",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Charleston Battery"
+},
+{
+"id": "t2068",
+"n": "Pittsburgh Riverhounds",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Pittsburgh Riverhounds SC"
+},
+{
+"id": "t2069",
+"n": "Tampa Bay Rowdies",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Tampa Bay Rowdies"
+},
+{
+"id": "t2070",
+"n": "Colorado Springs Switchbacks",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Colorado Springs Switchbacks FC"
+},
+{
+"id": "t2071",
+"n": "Phoenix Rising",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Phoenix Rising FC"
+},
+{
+"id": "t2072",
+"n": "FC Tulsa",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "FC Tulsa"
+},
+{
+"id": "t2073",
+"n": "Detroit City",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Detroit City FC"
+},
+{
+"id": "t2074",
+"n": "Rhode Island FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Rhode Island FC"
+},
+{
+"id": "t2075",
+"n": "New Mexico United",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "New Mexico United"
+},
+{
+"id": "t2076",
+"n": "Orange County SC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Orange County SC"
+},
+{
+"id": "t2077",
+"n": "San Antonio FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "San Antonio FC"
+},
+{
+"id": "t2078",
+"n": "Hartford Athletic",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Hartford Athletic"
+},
+{
+"id": "t2079",
+"n": "Indy Eleven",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Indy Eleven"
+},
+{
+"id": "t2080",
+"n": "El Paso Locomotive",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "El Paso Locomotive FC"
+},
+{
+"id": "t2081",
+"n": "Loudoun United",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Loudoun United FC"
+},
+{
+"id": "t2082",
+"n": "Birmingham Legion",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Birmingham Legion FC"
+},
+{
+"id": "t2083",
+"n": "Lexington SC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Lexington SC"
+},
+{
+"id": "t2084",
+"n": "Oakland Roots",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Oakland Roots SC"
+},
+{
+"id": "t2085",
+"n": "Brooklyn FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Brooklyn FC"
+},
+{
+"id": "t2086",
+"n": "Sporting Jacksonville",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Sporting Club Jacksonville"
+},
+{
+"id": "t2087",
+"n": "Miami FC",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Miami FC"
+},
+{
+"id": "t2088",
+"n": "Monterey Bay",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Monterey Bay FC"
+},
+{
+"id": "t2089",
+"n": "Las Vegas Lights",
+"p": "USA",
+"pais": "Estados Unidos",
+"completo": "Las Vegas Lights FC"
+},
+{
+"id": "t2090",
+"n": "Cavalry FC",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Cavalry Football Club"
+},
+{
+"id": "t2091",
+"n": "Forge FC",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Forge Football Club"
+},
+{
+"id": "t2092",
+"n": "Atlético Ottawa",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Atlético Ottawa"
+},
+{
+"id": "t2093",
+"n": "HFX Wanderers",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "HFX Wanderers FC"
+},
+{
+"id": "t2094",
+"n": "Supra du Québec",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Football Club Supra du Québec"
+},
+{
+"id": "t2095",
+"n": "Vancouver FC",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Vancouver Football Club"
+},
+{
+"id": "t2096",
+"n": "Inter Toronto",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Inter Toronto FC"
+},
+{
+"id": "t2097",
+"n": "Pacific FC",
+"p": "CAN",
+"pais": "Canadá",
+"completo": "Pacific Football Club"
+},
+{
+"id": "t2098",
+"n": "Alajuelense",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Liga Deportiva Alajuelense"
+},
+{
+"id": "t2099",
+"n": "Saprissa",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Deportivo Saprissa"
+},
+{
+"id": "t2100",
+"n": "Herediano",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Club Sport Herediano"
+},
+{
+"id": "t2101",
+"n": "Cartaginés",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Club Sport Cartaginés"
+},
+{
+"id": "t2102",
+"n": "San Carlos",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Asociación Deportiva San Carlos"
+},
+{
+"id": "t2103",
+"n": "Sporting",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Sporting Football Club"
+},
+{
+"id": "t2104",
+"n": "Puntarenas",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Puntarenas Fútbol Club"
+},
+{
+"id": "t2105",
+"n": "Pérez Zeledón",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Asociación Deportiva Municipal Pérez Zeledón"
+},
+{
+"id": "t2106",
+"n": "Escorpiones",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Escorpiones de Belén Fútbol Club"
+},
+{
+"id": "t2107",
+"n": "Inter San Carlos",
+"p": "CRC",
+"pais": "Costa Rica",
+"completo": "Internacional de San Carlos"
+},
+{
+"id": "t2108",
+"n": "Comunicaciones",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Comunicaciones Fútbol Club"
+},
+{
+"id": "t2109",
+"n": "Municipal",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Social y Deportivo Municipal"
+},
+{
+"id": "t2110",
+"n": "Xelajú",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Social y Deportivo Xelajú Mario Camposeco"
+},
+{
+"id": "t2111",
+"n": "Antigua GFC",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Antigua Guatemala Fútbol Club"
+},
+{
+"id": "t2112",
+"n": "Cobán Imperial",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Deportivo Cobán Imperial"
+},
+{
+"id": "t2113",
+"n": "Aurora",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Aurora Fútbol Club"
+},
+{
+"id": "t2114",
+"n": "Malacateco",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Deportivo Malacateco"
+},
+{
+"id": "t2115",
+"n": "Mixco",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Social y Deportivo Mixco"
+},
+{
+"id": "t2116",
+"n": "Guastatoya",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Deportivo Guastatoya"
+},
+{
+"id": "t2117",
+"n": "Marquense",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Deportivo Marquense"
+},
+{
+"id": "t2118",
+"n": "San Pedro",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Deportivo San Pedro Fútbol Club"
+},
+{
+"id": "t2119",
+"n": "Suchitepéquez",
+"p": "GUA",
+"pais": "Guatemala",
+"completo": "Club Social y Deportivo Suchitepéquez"
+},
+{
+"id": "t2120",
+"n": "Olimpia",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Olimpia"
+},
+{
+"id": "t2121",
+"n": "Motagua",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Fútbol Club Motagua"
+},
+{
+"id": "t2122",
+"n": "Real España",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Real Club Deportivo España"
+},
+{
+"id": "t2123",
+"n": "Marathón",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Marathón"
+},
+{
+"id": "t2124",
+"n": "Olancho",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Olancho Fútbol Club"
+},
+{
+"id": "t2125",
+"n": "Platense",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Platense Fútbol Club"
+},
+{
+"id": "t2126",
+"n": "Génesis PN",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Génesis Policía Nacional"
+},
+{
+"id": "t2127",
+"n": "Lobos UPNFM",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Lobos de la UPNFM"
+},
+{
+"id": "t2128",
+"n": "Juticalpa",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Juticalpa Fútbol Club"
+},
+{
+"id": "t2129",
+"n": "Choloma",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Choloma"
+},
+{
+"id": "t2130",
+"n": "Independiente",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Atlético Independiente Siguatepeque"
+},
+{
+"id": "t2131",
+"n": "Estrella Roja",
+"p": "HON",
+"pais": "Honduras",
+"completo": "Club Deportivo Estrella Roja"
+},
+{
+"id": "t2132",
+"n": "Alianza",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Alianza Fútbol Club"
+},
+{
+"id": "t2133",
+"n": "Águila",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Águila"
+},
+{
+"id": "t2134",
+"n": "FAS",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Futbolistas Asociados Santanecos"
+},
+{
+"id": "t2135",
+"n": "Inter Santa Tecla",
+"p": "SLV",
+"pais": "El Salvador"
+},
+{
+"id": "t2136",
+"n": "Luis Ángel Firpo",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Luis Ángel Firpo"
+},
+{
+"id": "t2137",
+"n": "Isidro Metapán",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Asociación Deportiva Isidro Metapán"
+},
+{
+"id": "t2138",
+"n": "Municipal Limeño",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Municipal Limeño"
+},
+{
+"id": "t2139",
+"n": "Platense",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Platense Municipal Zacatecoluca"
+},
+{
+"id": "t2140",
+"n": "Fuerte San Francisco",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Fuerte San Francisco"
+},
+{
+"id": "t2141",
+"n": "Atlético Balboa",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Social Deportivo Atlético Balboa"
+},
+{
+"id": "t2142",
+"n": "Cacahuatique",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo Cacahuatique"
+},
+{
+"id": "t2143",
+"n": "INCA-Aruba",
+"p": "SLV",
+"pais": "El Salvador",
+"completo": "Club Deportivo INCA Aruba"
+},
+{
+"id": "t2144",
+"n": "Plaza Amador",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Club Deportivo Plaza Amador"
+},
+{
+"id": "t2145",
+"n": "Independiente",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Club Atlético Independiente de La Chorrera"
+},
+{
+"id": "t2146",
+"n": "Tauro",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Asociación Deportiva Tauro Fútbol Club"
+},
+{
+"id": "t2147",
+"n": "Árabe Unido",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Club Deportivo Árabe Unido"
+},
+{
+"id": "t2148",
+"n": "San Francisco",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "San Francisco Fútbol Club"
+},
+{
+"id": "t2149",
+"n": "Sporting San Miguelito",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Academia de Fútbol Sporting San Miguelito"
+},
+{
+"id": "t2150",
+"n": "Veraguas United",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Veraguas United Fútbol Club"
+},
+{
+"id": "t2151",
+"n": "Universitario",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Club Deportivo Universitario"
+},
+{
+"id": "t2152",
+"n": "UMECIT",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "UMECIT Fútbol Club"
+},
+{
+"id": "t2153",
+"n": "Alianza",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Alianza Fútbol Club"
+},
+{
+"id": "t2154",
+"n": "Herrera",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Herrera Fútbol Club"
+},
+{
+"id": "t2155",
+"n": "Unión Coclé",
+"p": "PAN",
+"pais": "Panamá",
+"completo": "Unión Coclé Fútbol Club"
+},
+{
+"id": "t2156",
+"n": "Real Estelí",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Real Estelí Fútbol Club"
+},
+{
+"id": "t2157",
+"n": "Diriangén",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Cacique Diriangén Fútbol Club"
+},
+{
+"id": "t2158",
+"n": "Managua FC",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Managua Fútbol Club"
+},
+{
+"id": "t2159",
+"n": "Walter Ferretti",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Club Deportivo Walter Ferretti"
+},
+{
+"id": "t2160",
+"n": "UNAN Managua",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "UNAN Managua"
+},
+{
+"id": "t2161",
+"n": "ART Jalapa",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "ART Municipal Jalapa"
+},
+{
+"id": "t2162",
+"n": "Matagalpa",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Matagalpa Fútbol Club"
+},
+{
+"id": "t2163",
+"n": "Rancho Santana",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Rancho Santana Fútbol Club"
+},
+{
+"id": "t2164",
+"n": "San Marcos",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Fútbol Club San Marcos"
+},
+{
+"id": "t2165",
+"n": "Sébaco",
+"p": "NCA",
+"pais": "Nicaragua",
+"completo": "Club Sport Sébaco"
+},
+{
+"id": "t2166",
+"n": "Mount Pleasant",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Mount Pleasant Football Academy"
+},
+{
+"id": "t2167",
+"n": "Cavalier",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Cavalier Football Club"
+},
+{
+"id": "t2168",
+"n": "Portmore United",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Portmore United Football Club"
+},
+{
+"id": "t2169",
+"n": "Arnett Gardens",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Arnett Gardens Football Club"
+},
+{
+"id": "t2170",
+"n": "Waterhouse",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Waterhouse Football Club"
+},
+{
+"id": "t2171",
+"n": "Montego Bay United",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Montego Bay United Football Club"
+},
+{
+"id": "t2172",
+"n": "Tivoli Gardens",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Tivoli Gardens Football Club"
+},
+{
+"id": "t2173",
+"n": "Dunbeholden",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Dunbeholden Football Club"
+},
+{
+"id": "t2174",
+"n": "Racing United",
+"p": "JAM",
+"pais": "Jamaica"
+},
+{
+"id": "t2175",
+"n": "Chapelton Maroons",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Phoenix Chapelton Maroons Football Club"
+},
+{
+"id": "t2176",
+"n": "Humble Lions",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Humble Lion Football Club"
+},
+{
+"id": "t2177",
+"n": "Molynes United",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Molynes United Football Club"
+},
+{
+"id": "t2178",
+"n": "Treasure Beach",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Treasure Beach Football Club"
+},
+{
+"id": "t2179",
+"n": "Tru-Juice",
+"p": "JAM",
+"pais": "Jamaica",
+"completo": "Tru-Juice Football Club"
+},
+{
+"id": "t2180",
+"n": "Verdes",
+"p": "BLZ",
+"pais": "Belice",
+"completo": "Verdes Football Club"
+},
+{
+"id": "t2181",
+"n": "Salcedo",
+"p": "DOM",
+"pais": "República Dominicana",
+"completo": "Salcedo Fútbol Club"
+},
+{
+"id": "t2182",
+"n": "Cibao",
+"p": "DOM",
+"pais": "República Dominicana",
+"completo": "Cibao Fútbol Club"
+},
+{
+"id": "t2183",
+"n": "Delfines del Este",
+"p": "DOM",
+"pais": "República Dominicana",
+"completo": "Delfines del Este Fútbol Club"
+},
+{
+"id": "t2184",
+"n": "Violette",
+"p": "HAI",
+"pais": "Haití",
+"completo": "Violette Athletic Club"
+},
+{
+"id": "t2185",
+"n": "Broki",
+"p": "SUR",
+"pais": "Surinam",
+"completo": "Sportvereniging Broki"
+},
+{
+"id": "t2186",
+"n": "Defence Force",
+"p": "TRI",
+"pais": "Trinidad y Tobago",
+"completo": "Defence Force Football Club"
+},
+{
+"id": "t2187",
+"n": "Club Sando",
+"p": "TRI",
+"pais": "Trinidad y Tobago",
+"completo": "Club Sando Football Club"
+},
+{
+"id": "t3001",
+"n": "Al-Hilal",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Hilal Saudi Football Club"
+},
+{
+"id": "t3002",
+"n": "Al-Nassr",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Nassr Football Club"
+},
+{
+"id": "t3003",
+"n": "Al-Ahli",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Ahli Saudi Football Club"
+},
+{
+"id": "t3004",
+"n": "Al-Ittihad",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Ittihad Saudi Football Club"
+},
+{
+"id": "t3005",
+"n": "Al-Qadsiah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Qadsiah Saudi Football Club"
+},
+{
+"id": "t3006",
+"n": "Al-Shabab",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Shabab Saudi Football Club"
+},
+{
+"id": "t3007",
+"n": "Al-Taawoun",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Taawoun Football Club"
+},
+{
+"id": "t3008",
+"n": "Al-Ettifaq",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Ettifaq Club"
+},
+{
+"id": "t3009",
+"n": "Neom",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Neom Sports Club"
+},
+{
+"id": "t3010",
+"n": "Diriyah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Diriyah Club"
+},
+{
+"id": "t3011",
+"n": "Al-Fateh",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Fateh Sports Club"
+},
+{
+"id": "t3012",
+"n": "Al-Khaleej",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Khaleej Club"
+},
+{
+"id": "t3013",
+"n": "Al-Fayha",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Fayha Club"
+},
+{
+"id": "t3014",
+"n": "Abha",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Abha Club"
+},
+{
+"id": "t3015",
+"n": "Al-Hazem",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Hazem Saudi Club"
+},
+{
+"id": "t3016",
+"n": "Al-Kholood",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Kholood Football Club"
+},
+{
+"id": "t3017",
+"n": "Al-Faisaly",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Faisaly Saudi Football Club"
+},
+{
+"id": "t3018",
+"n": "Al-Riyadh",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Riyadh Saudi Club"
+},
+{
+"id": "t3019",
+"n": "Damac",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Damac Club"
+},
+{
+"id": "t3020",
+"n": "Al-Ula",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Ula Football Club"
+},
+{
+"id": "t3021",
+"n": "Al-Okhdood",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Okhdood Club"
+},
+{
+"id": "t3022",
+"n": "Al-Raed",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Raed Saudi Football Club"
+},
+{
+"id": "t3023",
+"n": "Al-Najma",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Najma Sport Club"
+},
+{
+"id": "t3024",
+"n": "Al-Wehda",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Wehda Saudi Football Club"
+},
+{
+"id": "t3025",
+"n": "Al-Orobah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Orobah Football Club"
+},
+{
+"id": "t3026",
+"n": "Al-Jabalain",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Jabalain Football Club"
+},
+{
+"id": "t3027",
+"n": "Al-Tai",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Tai Football Club"
+},
+{
+"id": "t3028",
+"n": "Al-Adalah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Adalah Football Club"
+},
+{
+"id": "t3029",
+"n": "Al-Bukiryah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Bukiryah Football Club"
+},
+{
+"id": "t3030",
+"n": "Al-Zulfi",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Zulfi Football Club"
+},
+{
+"id": "t3031",
+"n": "Hajer",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Hajer Football Club"
+},
+{
+"id": "t3032",
+"n": "Jeddah",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Jeddah Sports Club"
+},
+{
+"id": "t3033",
+"n": "Al-Jeel",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Jeel Club"
+},
+{
+"id": "t3034",
+"n": "Al-Anwar",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Anwar Club"
+},
+{
+"id": "t3035",
+"n": "Al-Jandal",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Jandal Sport Club"
+},
+{
+"id": "t3036",
+"n": "Al-Saqer",
+"p": "KSA",
+"pais": "Arabia Saudita",
+"completo": "Al-Saqer Club"
+},
+{
+"id": "t3037",
+"n": "Kashima Antlers",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Kashima Antlers"
+},
+{
+"id": "t3038",
+"n": "Vissel Kobe",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Vissel Kobe"
+},
+{
+"id": "t3039",
+"n": "Urawa Red Diamonds",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Urawa Red Diamonds"
+},
+{
+"id": "t3040",
+"n": "Kashiwa Reysol",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Kashiwa Reysol"
+},
+{
+"id": "t3041",
+"n": "Sanfrecce Hiroshima",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Sanfrecce Hiroshima Football Club"
+},
+{
+"id": "t3042",
+"n": "Machida Zelvia",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Football Club Machida Zelvia"
+},
+{
+"id": "t3043",
+"n": "Kawasaki Frontale",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Kawasaki Frontale"
+},
+{
+"id": "t3044",
+"n": "Gamba Osaka",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Gamba Osaka"
+},
+{
+"id": "t3045",
+"n": "FC Tokyo",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Football Club Tokyo"
+},
+{
+"id": "t3046",
+"n": "Nagoya Grampus",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Nagoya Grampus"
+},
+{
+"id": "t3047",
+"n": "Kyoto Sanga",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Kyoto Sanga Football Club"
+},
+{
+"id": "t3048",
+"n": "Yokohama F. Marinos",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Yokohama F·Marinos"
+},
+{
+"id": "t3049",
+"n": "Cerezo Osaka",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Cerezo Osaka"
+},
+{
+"id": "t3050",
+"n": "Shimizu S-Pulse",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Shimizu S-Pulse"
+},
+{
+"id": "t3051",
+"n": "Tokyo Verdy",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Tokyo Verdy Football Club"
+},
+{
+"id": "t3052",
+"n": "Avispa Fukuoka",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Avispa Fukuoka"
+},
+{
+"id": "t3053",
+"n": "Mito HollyHock",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Football Club Mito HollyHock Ibaraki"
+},
+{
+"id": "t3054",
+"n": "JEF United Chiba",
+"p": "JPN",
+"pais": "Japón",
+"completo": "JEF United Ichihara Chiba"
+},
+{
+"id": "t3055",
+"n": "Fagiano Okayama",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Fagiano Okayama"
+},
+{
+"id": "t3056",
+"n": "V-Varen Nagasaki",
+"p": "JPN",
+"pais": "Japón",
+"completo": "V-Varen Nagasaki"
+},
+{
+"id": "t3057",
+"n": "Albirex Niigata",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Albirex Niigata"
+},
+{
+"id": "t3058",
+"n": "Júbilo Iwata",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Júbilo Iwata"
+},
+{
+"id": "t3059",
+"n": "Shonan Bellmare",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Shonan Bellmare"
+},
+{
+"id": "t3060",
+"n": "Vegalta Sendai",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Vegalta Sendai"
+},
+{
+"id": "t3061",
+"n": "Hokkaido Consadole Sapporo",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Hokkaido Consadole Sapporo"
+},
+{
+"id": "t3062",
+"n": "RB Omiya Ardija",
+"p": "JPN",
+"pais": "Japón",
+"completo": "RB Omiya Ardija"
+},
+{
+"id": "t3063",
+"n": "Sagan Tosu",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Sagan Tosu Football Club"
+},
+{
+"id": "t3064",
+"n": "Tokushima Vortis",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Tokushima Vortis"
+},
+{
+"id": "t3065",
+"n": "Yokohama FC",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Yokohama Football Club"
+},
+{
+"id": "t3066",
+"n": "Montedio Yamagata",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Montedio Yamagata"
+},
+{
+"id": "t3067",
+"n": "FC Imabari",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Football Club Imabari"
+},
+{
+"id": "t3068",
+"n": "Iwaki FC",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Iwaki Football Club"
+},
+{
+"id": "t3069",
+"n": "Oita Trinita",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Oita Trinita"
+},
+{
+"id": "t3070",
+"n": "Ventforet Kofu",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Ventforet Kofu Football Club"
+},
+{
+"id": "t3071",
+"n": "Blaublitz Akita",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Blaublitz Akita"
+},
+{
+"id": "t3072",
+"n": "Fujieda MYFC",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Fujieda MYFC"
+},
+{
+"id": "t3073",
+"n": "Tochigi City",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Tochigi City Football Club"
+},
+{
+"id": "t3074",
+"n": "Kataller Toyama",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Kataller Toyama"
+},
+{
+"id": "t3075",
+"n": "Tegevajaro Miyazaki",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Tegevajaro Miyazaki"
+},
+{
+"id": "t3076",
+"n": "Vanraure Hachinohe",
+"p": "JPN",
+"pais": "Japón",
+"completo": "Vanraure Hachinohe FC"
+},
+{
+"id": "t3077",
+"n": "FC Seoul",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Football Club Seoul"
+},
+{
+"id": "t3078",
+"n": "Jeonbuk Hyundai Motors",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Jeonbuk Hyundai Motors Football Club"
+},
+{
+"id": "t3079",
+"n": "Ulsan HD",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Ulsan HD Football Club"
+},
+{
+"id": "t3080",
+"n": "Daejeon Hana Citizen",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Daejeon Hana Citizen Football Club"
+},
+{
+"id": "t3081",
+"n": "Gangwon FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gangwon Football Club"
+},
+{
+"id": "t3082",
+"n": "Pohang Steelers",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Football Club Pohang Steelers"
+},
+{
+"id": "t3083",
+"n": "Incheon United",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Incheon United Football Club"
+},
+{
+"id": "t3084",
+"n": "Jeju SK",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Jeju SK Football Club"
+},
+{
+"id": "t3085",
+"n": "Gimcheon Sangmu",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gimcheon Sangmu Football Club"
+},
+{
+"id": "t3086",
+"n": "FC Anyang",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Football Club Anyang"
+},
+{
+"id": "t3087",
+"n": "Bucheon FC 1995",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Bucheon Football Club 1995"
+},
+{
+"id": "t3088",
+"n": "Gwangju FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gwangju Football Club"
+},
+{
+"id": "t3089",
+"n": "Suwon Samsung Bluewings",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Suwon Samsung Bluewings Football Club"
+},
+{
+"id": "t3090",
+"n": "Suwon FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Suwon Football Club"
+},
+{
+"id": "t3091",
+"n": "Daegu FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Daegu Football Club"
+},
+{
+"id": "t3092",
+"n": "Seoul E-Land",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Seoul E-Land Football Club"
+},
+{
+"id": "t3093",
+"n": "Busan IPark",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Busan IPark Football Club"
+},
+{
+"id": "t3094",
+"n": "Seongnam FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Seongnam Football Club"
+},
+{
+"id": "t3095",
+"n": "Hwaseong FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Hwaseong Football Club"
+},
+{
+"id": "t3096",
+"n": "Chungnam Asan",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Chungnam Asan Football Club"
+},
+{
+"id": "t3097",
+"n": "Gimpo FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gimpo Football Club"
+},
+{
+"id": "t3098",
+"n": "Jeonnam Dragons",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Jeonnam Dragons Football Club"
+},
+{
+"id": "t3099",
+"n": "Gyeongnam FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gyeongnam Football Club"
+},
+{
+"id": "t3100",
+"n": "Yongin FC",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Yongin Football Club"
+},
+{
+"id": "t3101",
+"n": "Cheonan City",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Cheonan City Football Club"
+},
+{
+"id": "t3102",
+"n": "Chungbuk Cheongju",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Chungbuk Cheongju Football Club"
+},
+{
+"id": "t3103",
+"n": "Ansan Greeners",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Ansan Greeners Football Club"
+},
+{
+"id": "t3104",
+"n": "Paju Frontier",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Paju Frontier Football Club"
+},
+{
+"id": "t3105",
+"n": "Gimhae FC 2008",
+"p": "KOR",
+"pais": "Corea del Sur",
+"completo": "Gimhae Football Club 2008"
+},
+{
+"id": "t3106",
+"n": "Sydney FC",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Sydney Football Club"
+},
+{
+"id": "t3107",
+"n": "Auckland FC",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Auckland FC"
+},
+{
+"id": "t3108",
+"n": "Melbourne City",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Melbourne City Football Club"
+},
+{
+"id": "t3109",
+"n": "Newcastle Jets",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Newcastle United Jets Football Club"
+},
+{
+"id": "t3110",
+"n": "Melbourne Victory",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Melbourne Victory Football Club"
+},
+{
+"id": "t3111",
+"n": "Adelaide United",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Adelaide United Football Club"
+},
+{
+"id": "t3112",
+"n": "Central Coast Mariners",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Central Coast Mariners Football Club"
+},
+{
+"id": "t3113",
+"n": "Macarthur FC",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Macarthur Football Club"
+},
+{
+"id": "t3114",
+"n": "Western Sydney Wanderers",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Western Sydney Wanderers Football Club"
+},
+{
+"id": "t3115",
+"n": "Brisbane Roar",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Brisbane Roar Football Club"
+},
+{
+"id": "t3116",
+"n": "Wellington Phoenix",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Wellington Phoenix Football Club"
+},
+{
+"id": "t3117",
+"n": "Perth Glory",
+"p": "AUS",
+"pais": "Australia",
+"completo": "Perth Glory Football Club"
+},
+{
+"id": "t3118",
+"n": "Shanghai Port",
+"p": "CHN",
+"pais": "China",
+"completo": "Shanghai Port Football Club"
+},
+{
+"id": "t3119",
+"n": "Chengdu Rongcheng",
+"p": "CHN",
+"pais": "China",
+"completo": "Chengdu Rongcheng Football Club"
+},
+{
+"id": "t3120",
+"n": "Shanghai Shenhua",
+"p": "CHN",
+"pais": "China",
+"completo": "Shanghai Shenhua Football Club"
+},
+{
+"id": "t3121",
+"n": "Dalian Yingbo",
+"p": "CHN",
+"pais": "China",
+"completo": "Dalian Yingbo Football Club"
+},
+{
+"id": "t3122",
+"n": "Beijing Guoan",
+"p": "CHN",
+"pais": "China",
+"completo": "Beijing Guoan Football Club"
+},
+{
+"id": "t3123",
+"n": "Shandong Taishan",
+"p": "CHN",
+"pais": "China",
+"completo": "Shandong Taishan Football Club"
+},
+{
+"id": "t3124",
+"n": "Zhejiang",
+"p": "CHN",
+"pais": "China",
+"completo": "Zhejiang Professional Football Club"
+},
+{
+"id": "t3125",
+"n": "Tianjin Jinmen Tiger",
+"p": "CHN",
+"pais": "China",
+"completo": "Tianjin Jinmen Tiger Football Club"
+},
+{
+"id": "t3126",
+"n": "Yunnan Yukun",
+"p": "CHN",
+"pais": "China",
+"completo": "Yunnan Yukun Football Club"
+},
+{
+"id": "t3127",
+"n": "Qingdao West Coast",
+"p": "CHN",
+"pais": "China",
+"completo": "Qingdao West Coast Football Club"
+},
+{
+"id": "t3128",
+"n": "Chongqing Tonglianglong",
+"p": "CHN",
+"pais": "China",
+"completo": "Chongqing Tonglianglong Football Club"
+},
+{
+"id": "t3129",
+"n": "Shenzhen Peng City",
+"p": "CHN",
+"pais": "China",
+"completo": "Shenzhen Peng City Football Club"
+},
+{
+"id": "t3130",
+"n": "Henan",
+"p": "CHN",
+"pais": "China",
+"completo": "Henan Football Club"
+},
+{
+"id": "t3131",
+"n": "Liaoning Tieren",
+"p": "CHN",
+"pais": "China",
+"completo": "Liaoning Tieren Football Club"
+},
+{
+"id": "t3132",
+"n": "Wuhan Three Towns",
+"p": "CHN",
+"pais": "China",
+"completo": "Wuhan Three Towns Football Club"
+},
+{
+"id": "t3133",
+"n": "Qingdao Hainiu",
+"p": "CHN",
+"pais": "China",
+"completo": "Qingdao Hainiu Football Club"
+},
+{
+"id": "t3134",
+"n": "Al Sadd",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al Sadd Sports Club"
+},
+{
+"id": "t3135",
+"n": "Al-Duhail",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al Duhail Sports Club"
+},
+{
+"id": "t3136",
+"n": "Al-Rayyan",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Rayyan Sports Club"
+},
+{
+"id": "t3137",
+"n": "Al-Gharafa",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Gharafa Sports Club"
+},
+{
+"id": "t3138",
+"n": "Al-Arabi",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Arabi Sports Club"
+},
+{
+"id": "t3139",
+"n": "Al-Wakrah",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Wakrah Sports Club"
+},
+{
+"id": "t3140",
+"n": "Al-Shamal",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Shamal Sports Club"
+},
+{
+"id": "t3141",
+"n": "Qatar SC",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Qatar Sports Club"
+},
+{
+"id": "t3142",
+"n": "Al-Ahli",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al Ahli Sports Club"
+},
+{
+"id": "t3143",
+"n": "Lusail",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Lusail Sports Club"
+},
+{
+"id": "t3144",
+"n": "Al-Shahaniya",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Shahaniya Sports Club"
+},
+{
+"id": "t3145",
+"n": "Al-Sailiya",
+"p": "QAT",
+"pais": "Qatar",
+"completo": "Al-Sailiya Sports Club"
+},
+{
+"id": "t3146",
+"n": "Al-Ain",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al-Ain Football Club"
+},
+{
+"id": "t3147",
+"n": "Shabab Al Ahli",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Shabab Al-Ahli Dubai"
+},
+{
+"id": "t3148",
+"n": "Al-Wasl",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al-Wasl Football Club"
+},
+{
+"id": "t3149",
+"n": "Sharjah",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Sharjah Football Club"
+},
+{
+"id": "t3150",
+"n": "Al-Jazira",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al-Jazira Club"
+},
+{
+"id": "t3151",
+"n": "Al-Wahda",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al-Wahda Football Club"
+},
+{
+"id": "t3152",
+"n": "Al-Nasr",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al-Nasr Sport Club"
+},
+{
+"id": "t3153",
+"n": "Ajman",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Ajman Sports Club"
+},
+{
+"id": "t3154",
+"n": "Baniyas",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Baniyas Sports & Cultural Club"
+},
+{
+"id": "t3155",
+"n": "Kalba",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Kalba Football Club"
+},
+{
+"id": "t3156",
+"n": "Khor Fakkan",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Khorfakkan Sports & Cultural Club"
+},
+{
+"id": "t3157",
+"n": "United FC",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "United Football Club Dubai"
+},
+{
+"id": "t3158",
+"n": "Al-Dhafra",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Al Dhafra Football Club"
+},
+{
+"id": "t3159",
+"n": "Hatta",
+"p": "UAE",
+"pais": "Emiratos Árabes",
+"completo": "Hatta Sports Club"
+},
+{
+"id": "t3160",
+"n": "Persepolis",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Persepolis Football Club"
+},
+{
+"id": "t3161",
+"n": "Esteghlal",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Esteghlal Football Club"
+},
+{
+"id": "t3162",
+"n": "Sepahan",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Foolad Mobarakeh Sepahan Sport Club"
+},
+{
+"id": "t3163",
+"n": "Tractor",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Tractor Azerbaijan Cultural Sports Club"
+},
+{
+"id": "t3164",
+"n": "Foolad",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Foolad Khuzestan Football Club"
+},
+{
+"id": "t3165",
+"n": "Gol Gohar",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Gol Gohar Sirjan Football Club"
+},
+{
+"id": "t3166",
+"n": "Zob Ahan",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Zob Ahan Esfahan Football Club"
+},
+{
+"id": "t3167",
+"n": "Malavan",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Malavan Bandar Anzali Football Club"
+},
+{
+"id": "t3168",
+"n": "Aluminium Arak",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Aluminium Arak Football Club"
+},
+{
+"id": "t3169",
+"n": "Chadormalou",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Chadormalou Ardakan Sports Club"
+},
+{
+"id": "t3170",
+"n": "Kheybar",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Football Club Kheybar Khorramabad"
+},
+{
+"id": "t3171",
+"n": "Nassaji",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Football Club Nassaji Mazandaran"
+},
+{
+"id": "t3172",
+"n": "Fajr Sepasi",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Fajr Shahid Sepasi Shiraz Football Club"
+},
+{
+"id": "t3173",
+"n": "Paykan",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Paykan Football Club"
+},
+{
+"id": "t3174",
+"n": "Esteghlal Khuzestan",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Esteghlal Khuzestan Football Club"
+},
+{
+"id": "t3175",
+"n": "Shams Azar",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Shams Azar Football Club"
+},
+{
+"id": "t3176",
+"n": "Sanat Naft",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Sanat Naft Abadan Football Club"
+},
+{
+"id": "t3177",
+"n": "Mes Shahr-e Babak",
+"p": "IRN",
+"pais": "Irán",
+"completo": "Sanat Mes Shahr-e Babak Football Club"
+},
+{
+"id": "t3261",
+"n": "Pakhtakor",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Pakhtakor Football Club"
+},
+{
+"id": "t3262",
+"n": "Neftchi Fergana",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Neftchi Farg'ona Futbol Klubi"
+},
+{
+"id": "t3263",
+"n": "Nasaf",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Football Club Nasaf"
+},
+{
+"id": "t3264",
+"n": "Navbahor",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "PFC Navbahor Namangan"
+},
+{
+"id": "t3265",
+"n": "Lokomotiv Tashkent",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Professional Football Club Lokomotiv Tashkent"
+},
+{
+"id": "t3266",
+"n": "OKMK",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "OKMK Futbol Klubi"
+},
+{
+"id": "t3267",
+"n": "Dinamo Samarqand",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Football Club Dinamo Samarqand"
+},
+{
+"id": "t3268",
+"n": "Sogdiana",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Sogdiyona Jizzax Professional Futbol Klubi"
+},
+{
+"id": "t3269",
+"n": "Andijon",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Football Club Andijan"
+},
+{
+"id": "t3270",
+"n": "Buxoro",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Futbol Klubi Buxoro"
+},
+{
+"id": "t3271",
+"n": "Qizilqum",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Qizilqum Zarafshon"
+},
+{
+"id": "t3272",
+"n": "Surkhon",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Surkhon Termiz Futbol Klubi"
+},
+{
+"id": "t3273",
+"n": "Bunyodkor",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Football Club Bunyodkor"
+},
+{
+"id": "t3274",
+"n": "Xorazm",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Xorazm FK Urganch"
+},
+{
+"id": "t3275",
+"n": "Kokand 1912",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Qo'qon 1912 Futbol Klubi"
+},
+{
+"id": "t3276",
+"n": "Mash'al",
+"p": "UZB",
+"pais": "Uzbekistán",
+"completo": "Mash'al Muborak Professional Futbol Klubi"
+},
+{
+"id": "t3243",
+"n": "Buriram United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Buriram United Football Club"
+},
+{
+"id": "t3244",
+"n": "Bangkok United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "True Bangkok United Football Club"
+},
+{
+"id": "t3245",
+"n": "Port",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Port Football Club"
+},
+{
+"id": "t3246",
+"n": "BG Pathum United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "BG Pathum United Football Club"
+},
+{
+"id": "t3247",
+"n": "Ratchaburi",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Ratchaburi Football Club"
+},
+{
+"id": "t3248",
+"n": "PT Prachuap",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "PT Prachuap Football Club"
+},
+{
+"id": "t3249",
+"n": "Chiangrai United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Chiangrai United Football Club"
+},
+{
+"id": "t3250",
+"n": "Chonburi",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Chonburi Football Club"
+},
+{
+"id": "t3251",
+"n": "Uthai Thani",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Uthai Thani Football Club"
+},
+{
+"id": "t3252",
+"n": "Ayutthaya United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Ayutthaya United Football Club"
+},
+{
+"id": "t3253",
+"n": "Lamphun Warriors",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Lamphun Warriors Football Club"
+},
+{
+"id": "t3254",
+"n": "Rayong",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Rayong Football Club"
+},
+{
+"id": "t3255",
+"n": "Sukhothai",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Sukhothai Football Club"
+},
+{
+"id": "t3256",
+"n": "Pattani",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Pattani Football Club"
+},
+{
+"id": "t3257",
+"n": "Rasisalai United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Rasisalai United Football Club"
+},
+{
+"id": "t3258",
+"n": "Sisaket United",
+"p": "THA",
+"pais": "Tailandia",
+"completo": "Sisaket United Football Club"
+},
+{
+"id": "t3277",
+"n": "Mohun Bagan",
+"p": "IND",
+"pais": "India",
+"completo": "Mohun Bagan Super Giant"
+},
+{
+"id": "t3278",
+"n": "East Bengal",
+"p": "IND",
+"pais": "India",
+"completo": "East Bengal Football Club"
+},
+{
+"id": "t3279",
+"n": "Bengaluru",
+"p": "IND",
+"pais": "India",
+"completo": "Bengaluru Football Club"
+},
+{
+"id": "t3280",
+"n": "FC Goa",
+"p": "IND",
+"pais": "India",
+"completo": "Football Club Goa"
+},
+{
+"id": "t3281",
+"n": "Chennaiyin",
+"p": "IND",
+"pais": "India",
+"completo": "Chennaiyin Football Club"
+},
+{
+"id": "t3282",
+"n": "Kerala Blasters",
+"p": "IND",
+"pais": "India",
+"completo": "Kerala Blasters Football Club"
+},
+{
+"id": "t3283",
+"n": "NorthEast United",
+"p": "IND",
+"pais": "India",
+"completo": "NorthEast United Football Club"
+},
+{
+"id": "t3284",
+"n": "Mumbai City",
+"p": "IND",
+"pais": "India",
+"completo": "Mumbai City Football Club"
+},
+{
+"id": "t3285",
+"n": "Punjab",
+"p": "IND",
+"pais": "India",
+"completo": "Punjab Football Club"
+},
+{
+"id": "t3286",
+"n": "SC Delhi",
+"p": "IND",
+"pais": "India",
+"completo": "Sporting Club Delhi"
+},
+{
+"id": "t3287",
+"n": "Churchill Brothers",
+"p": "IND",
+"pais": "India",
+"completo": "Churchill Brothers Sports Club Goa"
+},
+{
+"id": "t3288",
+"n": "Odisha",
+"p": "IND",
+"pais": "India",
+"completo": "Odisha Football Club"
+},
+{
+"id": "t3289",
+"n": "Inter Kashi",
+"p": "IND",
+"pais": "India",
+"completo": "Inter Kashi Football Club"
+},
+{
+"id": "t3178",
+"n": "Auckland City",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Auckland City Football Club"
+},
+{
+"id": "t3179",
+"n": "Wellington Olympic",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Wellington Olympic Association Football Club"
+},
+{
+"id": "t3180",
+"n": "Birkenhead United",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Birkenhead United Association Football Club"
+},
+{
+"id": "t3181",
+"n": "Cashmere Technical",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Cashmere Technical Football Club"
+},
+{
+"id": "t3182",
+"n": "Napier City Rovers",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Napier City Rovers Football Club"
+},
+{
+"id": "t3183",
+"n": "Miramar Rangers",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Miramar Rangers Association Football Club"
+},
+{
+"id": "t3184",
+"n": "Eastern Suburbs",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Eastern Suburbs Association Football Club"
+},
+{
+"id": "t3185",
+"n": "Auckland United",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Auckland United Football Club"
+},
+{
+"id": "t3186",
+"n": "Wellington Phoenix Reserves",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Wellington Phoenix Football Club Reserves"
+},
+{
+"id": "t3187",
+"n": "Auckland FC Reserves",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Auckland Football Club Reserves"
+},
+{
+"id": "t3188",
+"n": "Ferrymead Bays",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "Ferrymead Bays Football Club"
+},
+{
+"id": "t3189",
+"n": "Al-Quwa Al-Jawiya",
+"p": "IRQ",
+"pais": "Irak",
+"completo": "Al-Quwa Al-Jawiya Sports Club"
+},
+{
+"id": "t3190",
+"n": "Al-Shorta",
+"p": "IRQ",
+"pais": "Irak",
+"completo": "Al-Shorta Sports Club"
+},
+{
+"id": "t3191",
+"n": "Al-Hussein",
+"p": "JOR",
+"pais": "Jordania",
+"completo": "Al-Hussein Sport Club"
+},
+{
+"id": "t3192",
+"n": "Al-Faisaly",
+"p": "JOR",
+"pais": "Jordania",
+"completo": "Al-Faisaly Sports Club"
+},
+{
+"id": "t3193",
+"n": "Johor Darul Ta'zim",
+"p": "MAS",
+"pais": "Malasia",
+"completo": "Johor Darul Ta'zim Football Club"
+},
+{
+"id": "t3194",
+"n": "Kuching City",
+"p": "MAS",
+"pais": "Malasia",
+"completo": "Kuching City Football Club"
+},
+{
+"id": "t3195",
+"n": "Công An Hà Nội",
+"p": "VIE",
+"pais": "Vietnam",
+"completo": "Công An Hà Nội Football Club"
+},
+{
+"id": "t3196",
+"n": "Thể Công-Viettel",
+"p": "VIE",
+"pais": "Vietnam",
+"completo": "Thể Công–Viettel Football Club"
+},
+{
+"id": "t3197",
+"n": "Al-Muharraq",
+"p": "BHR",
+"pais": "Baréin",
+"completo": "Al-Muharraq Sports Club"
+},
+{
+"id": "t3198",
+"n": "Al-Khaldiya",
+"p": "BHR",
+"pais": "Baréin",
+"completo": "Al-Khaldiya Sports Club"
+},
+{
+"id": "t3199",
+"n": "Al-Seeb",
+"p": "OMA",
+"pais": "Omán",
+"completo": "Al-Seeb Club"
+},
+{
+"id": "t3200",
+"n": "Al-Nahda",
+"p": "OMA",
+"pais": "Omán",
+"completo": "Al-Nahda Club"
+},
+{
+"id": "t3201",
+"n": "Al-Kuwait",
+"p": "KUW",
+"pais": "Kuwait",
+"completo": "Kuwait Sports Club"
+},
+{
+"id": "t3202",
+"n": "Al-Arabi",
+"p": "KUW",
+"pais": "Kuwait",
+"completo": "Al-Arabi Sporting Club"
+},
+{
+"id": "t3203",
+"n": "Al-Qadsia",
+"p": "KUW",
+"pais": "Kuwait",
+"completo": "Al-Qadsia Sporting Club"
+},
+{
+"id": "t3204",
+"n": "Arkadag",
+"p": "TKM",
+"pais": "Turkmenistán",
+"completo": "Arkadag Futbol Kluby"
+},
+{
+"id": "t3205",
+"n": "Ahal",
+"p": "TKM",
+"pais": "Turkmenistán",
+"completo": "Ahal Änew Futbol Kluby"
+},
+{
+"id": "t3206",
+"n": "Persib Bandung",
+"p": "IDN",
+"pais": "Indonesia",
+"completo": "Persatuan Sepakbola Indonesia Bandung"
+},
+{
+"id": "t3207",
+"n": "Borneo",
+"p": "IDN",
+"pais": "Indonesia",
+"completo": "Borneo Football Club"
+},
+{
+"id": "t3208",
+"n": "Lion City Sailors",
+"p": "SGP",
+"pais": "Singapur",
+"completo": "Lion City Sailors Football Club"
+},
+{
+"id": "t3209",
+"n": "Tampines Rovers",
+"p": "SGP",
+"pais": "Singapur",
+"completo": "Tampines Rovers Football Club"
+},
+{
+"id": "t3210",
+"n": "Kitchee",
+"p": "HKG",
+"pais": "Hong Kong",
+"completo": "Kitchee Sports Club"
+},
+{
+"id": "t3211",
+"n": "Tai Po",
+"p": "HKG",
+"pais": "Hong Kong",
+"completo": "Tai Po Football Club"
+},
+{
+"id": "t3212",
+"n": "Svay Rieng",
+"p": "CAM",
+"pais": "Camboya",
+"completo": "Preah Khan Reach Svay Rieng Football Club"
+},
+{
+"id": "t3213",
+"n": "Phnom Penh Crown",
+"p": "CAM",
+"pais": "Camboya",
+"completo": "Phnom Penh Crown Football Club"
+},
+{
+"id": "t3214",
+"n": "Al-Ansar",
+"p": "LBN",
+"pais": "Líbano",
+"completo": "Al Ansar Football Club"
+},
+{
+"id": "t3215",
+"n": "Nejmeh",
+"p": "LBN",
+"pais": "Líbano",
+"completo": "Nejmeh Sporting Club"
+},
+{
+"id": "t3216",
+"n": "Istiklol",
+"p": "TJK",
+"pais": "Tayikistán",
+"completo": "Football Club Istiklol Dushanbe"
+},
+{
+"id": "t3217",
+"n": "Regar-TadAZ",
+"p": "TJK",
+"pais": "Tayikistán",
+"completo": "Football Club Regar-TadAZ TALCO Tursunzade"
+},
+{
+"id": "t3218",
+"n": "Al-Ittihad Ahli",
+"p": "SYR",
+"pais": "Siria",
+"completo": "Al-Ittihad Ahli of Aleppo Sports Club"
+},
+{
+"id": "t3219",
+"n": "Homs Al-Fidaa",
+"p": "SYR",
+"pais": "Siria",
+"completo": "Homs Al Fidaa Sports Club"
+},
+{
+"id": "t3220",
+"n": "Fortis",
+"p": "BAN",
+"pais": "Bangladés",
+"completo": "Fortis Football Club"
+},
+{
+"id": "t3221",
+"n": "Paro",
+"p": "BHU",
+"pais": "Bután",
+"completo": "Paro Football Club"
+},
+{
+"id": "t3222",
+"n": "Manila Digger",
+"p": "PHI",
+"pais": "Filipinas",
+"completo": "Manila Digger Football Club"
+},
+{
+"id": "t3223",
+"n": "Shan United",
+"p": "MYA",
+"pais": "Myanmar",
+"completo": "Shan United Football Club"
+},
+{
+"id": "t3224",
+"n": "Yangon United",
+"p": "MYA",
+"pais": "Myanmar",
+"completo": "Yangon United Football Club"
+},
+{
+"id": "t3225",
+"n": "Tainan City",
+"p": "TPE",
+"pais": "China Taipéi",
+"completo": "Tainan City Football Club"
+},
+{
+"id": "t3226",
+"n": "Hang Yuan",
+"p": "TPE",
+"pais": "China Taipéi",
+"completo": "New Taipei Hang Yuan Football Club"
+},
+{
+"id": "t3227",
+"n": "Kasuka",
+"p": "BRU",
+"pais": "Brunéi",
+"completo": "Kasuka Football Club"
+},
+{
+"id": "t3228",
+"n": "Bula FC",
+"p": "FIJ",
+"pais": "Fiyi",
+"completo": "Bula Football Club"
+},
+{
+"id": "t3229",
+"n": "PNG Hekari",
+"p": "PNG",
+"pais": "Papúa Nueva Guinea",
+"completo": "Papua New Guinea Hekari Football Club"
+},
+{
+"id": "t3230",
+"n": "Solomon Kings",
+"p": "SOL",
+"pais": "Islas Salomón",
+"completo": "Solomon Kings Football Club"
+},
+{
+"id": "t3231",
+"n": "Tahiti United",
+"p": "TAH",
+"pais": "Tahití",
+"completo": "AS Vénus Professional Football Club Tahiti United"
+},
+{
+"id": "t3232",
+"n": "Vanuatu United",
+"p": "VAN",
+"pais": "Vanuatu",
+"completo": "Vanuatu United Football Club"
+},
+{
+"id": "t3233",
+"n": "Rewa",
+"p": "FIJ",
+"pais": "Fiyi",
+"completo": "Rewa Football Club"
+},
+{
+"id": "t3234",
+"n": "Tiga Sport",
+"p": "NCL",
+"pais": "Nueva Caledonia",
+"completo": "Association Sportive Tiga Sport"
+},
+{
+"id": "t3235",
+"n": "Lae City",
+"p": "PNG",
+"pais": "Papúa Nueva Guinea",
+"completo": "Lae City Football Club"
+},
+{
+"id": "t3236",
+"n": "Central Coast",
+"p": "SOL",
+"pais": "Islas Salomón",
+"completo": "Central Coast Football Club"
+},
+{
+"id": "t3237",
+"n": "Vénus",
+"p": "TAH",
+"pais": "Tahití",
+"completo": "Association Sportive Vénus"
+},
+{
+"id": "t3238",
+"n": "Galaxy",
+"p": "VAN",
+"pais": "Vanuatu",
+"completo": "Au Bon Marche Galaxy Football Club"
+},
+{
+"id": "t3239",
+"n": "Pago Youth",
+"p": "ASA",
+"pais": "Samoa Americana",
+"completo": "Pago Youth Football Club"
+},
+{
+"id": "t3240",
+"n": "Tupapa Maraerenga",
+"p": "COK",
+"pais": "Islas Cook",
+"completo": "Tupapa Maraerenga Football Club"
+},
+{
+"id": "t3241",
+"n": "Vaivase-Tai",
+"p": "SAM",
+"pais": "Samoa",
+"completo": "Vaivase-Tai Football Club"
+},
+{
+"id": "t3242",
+"n": "Nukuhetulu",
+"p": "TGA",
+"pais": "Tonga",
+"completo": "Nukuhetulu FC"
+},
+{
+"id": "t3259",
+"n": "South Island United",
+"p": "NZL",
+"pais": "Nueva Zelanda",
+"completo": "South Island United Football Club"
+},
+{
+"id": "t3260",
+"n": "South Melbourne",
+"p": "AUS",
+"pais": "Australia",
+"completo": "South Melbourne Football Club"
+},
+{
+"id": "t4001",
+"n": "Al Ahly",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Al Ahly SC"
+},
+{
+"id": "t4002",
+"n": "Pyramids",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Pyramids FC"
+},
+{
+"id": "t4003",
+"n": "Zamalek",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Zamalek SC"
+},
+{
+"id": "t4004",
+"n": "Al Masry",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Al Masry SC"
+},
+{
+"id": "t4005",
+"n": "Ceramica Cleopatra",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Ceramica Cleopatra FC"
+},
+{
+"id": "t4006",
+"n": "El Sharkia Enppi",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "El Sharkia Enppi"
+},
+{
+"id": "t4007",
+"n": "Al Ittihad Alexandria",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Al Ittihad Alexandria Club"
+},
+{
+"id": "t4008",
+"n": "National Bank of Egypt",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "National Bank of Egypt SC"
+},
+{
+"id": "t4009",
+"n": "Smouha",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Smouha SC"
+},
+{
+"id": "t4010",
+"n": "ZED",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "ZED FC"
+},
+{
+"id": "t4011",
+"n": "Al Mokawloon Al Arab",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Al Mokawloon Al Arab SC"
+},
+{
+"id": "t4012",
+"n": "Ghazl El Mahalla",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Ghazl El Mahalla SC"
+},
+{
+"id": "t4013",
+"n": "Modern Sport",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Modern Sport FC"
+},
+{
+"id": "t4014",
+"n": "Petrojet",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Montakhab El Suez Petrojet"
+},
+{
+"id": "t4015",
+"n": "Tala'ea El Gaish",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Tala'ea El Gaish SC"
+},
+{
+"id": "t4016",
+"n": "El Gouna",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "El Gouna FC"
+},
+{
+"id": "t4017",
+"n": "Wadi Degla",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Wadi Degla SC"
+},
+{
+"id": "t4018",
+"n": "Abou Qir",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Abou Qir Fertilizers SC"
+},
+{
+"id": "t4019",
+"n": "El Qanah",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "El Qanah FC"
+},
+{
+"id": "t4020",
+"n": "Asyut Petroleum",
+"p": "EGY",
+"pais": "Egipto",
+"completo": "Asyut Petroleum SC"
+},
+{
+"id": "t4021",
+"n": "AS FAR",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "AS FAR"
+},
+{
+"id": "t4022",
+"n": "Raja CA",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Raja Club Athletic"
+},
+{
+"id": "t4023",
+"n": "RS Berkane",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Renaissance Sportive de Berkane"
+},
+{
+"id": "t4024",
+"n": "Wydad AC",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Wydad Athletic Club"
+},
+{
+"id": "t4025",
+"n": "Maghreb Fez",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Maghreb Association Sportive de Fès"
+},
+{
+"id": "t4026",
+"n": "FUS Rabat",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Fath Union Sport"
+},
+{
+"id": "t4027",
+"n": "IR Tanger",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Ittihad Riadi de Tanger"
+},
+{
+"id": "t4028",
+"n": "COD Meknès",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "COD Meknès"
+},
+{
+"id": "t4029",
+"n": "Difaâ El Jadidi",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Difaâ Hassani El Jadidi"
+},
+{
+"id": "t4030",
+"n": "Hassania Agadir",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Hassania Union Sport d'Agadir"
+},
+{
+"id": "t4031",
+"n": "UTS Rabat",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Union de Touarga"
+},
+{
+"id": "t4032",
+"n": "Kawkab Marrakech",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Kawkab Athletic Club Marrakech"
+},
+{
+"id": "t4033",
+"n": "MA Tétouan",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Moghreb Atlético Tetuán"
+},
+{
+"id": "t4034",
+"n": "RCA Zemamra",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Renaissance Club Athletic Zemamra"
+},
+{
+"id": "t4035",
+"n": "US Amal Tiznit",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Union Sportive Amal Tiznit"
+},
+{
+"id": "t4036",
+"n": "WS Témara",
+"p": "MAR",
+"pais": "Marruecos",
+"completo": "Wydad Sportif Témara"
+},
+{
+"id": "t4037",
+"n": "CR Belouizdad",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Chabab Riadhi Belouizdad"
+},
+{
+"id": "t4038",
+"n": "MC Alger",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Mouloudia Club d'Alger"
+},
+{
+"id": "t4039",
+"n": "USM Alger",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Union Sportive Médina d'Alger"
+},
+{
+"id": "t4040",
+"n": "JS Kabylie",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Jeunesse Sportive de Kabylie"
+},
+{
+"id": "t4041",
+"n": "ES Sétif",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Entente Sportive Sétifienne"
+},
+{
+"id": "t4042",
+"n": "CS Constantine",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "CS Constantine"
+},
+{
+"id": "t4043",
+"n": "JS Saoura",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Jeunesse Sportive de la Saoura"
+},
+{
+"id": "t4044",
+"n": "MC Oran",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Mouloudia Club Oranais"
+},
+{
+"id": "t4045",
+"n": "ASO Chlef",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "ASO Chlef"
+},
+{
+"id": "t4046",
+"n": "Olympique Akbou",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Olympique Akbou"
+},
+{
+"id": "t4047",
+"n": "MB Rouissat",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "MB Rouissat"
+},
+{
+"id": "t4048",
+"n": "ES Ben Aknoun",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "ES Ben Aknoun"
+},
+{
+"id": "t4049",
+"n": "US Biskra",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "Union Sportive de Biskra"
+},
+{
+"id": "t4050",
+"n": "USM Khenchela",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "USM Khenchela"
+},
+{
+"id": "t4051",
+"n": "CR Témouchent",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "CR Témouchent"
+},
+{
+"id": "t4052",
+"n": "JS El Biar",
+"p": "ALG",
+"pais": "Argelia",
+"completo": "JS El Biar"
+},
+{
+"id": "t4053",
+"n": "Espérance de Tunis",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Espérance Sportive de Tunis"
+},
+{
+"id": "t4054",
+"n": "Club Africain",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Club Africain"
+},
+{
+"id": "t4055",
+"n": "Étoile du Sahel",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Étoile Sportive du Sahel"
+},
+{
+"id": "t4056",
+"n": "CS Sfaxien",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Club Sportif Sfaxien"
+},
+{
+"id": "t4057",
+"n": "US Monastir",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Union Sportive Monastirienne"
+},
+{
+"id": "t4058",
+"n": "Stade Tunisien",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Stade Tunisien"
+},
+{
+"id": "t4059",
+"n": "CA Bizertin",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Club Athlétique Bizertin"
+},
+{
+"id": "t4060",
+"n": "ES Zarzis",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Espérance Sportive de Zarzis"
+},
+{
+"id": "t4061",
+"n": "Olympique Béja",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Olympique de Béja"
+},
+{
+"id": "t4062",
+"n": "US Ben Guerdane",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "US Ben Guerdane"
+},
+{
+"id": "t4063",
+"n": "AS Marsa",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Avenir Sportif de La Marsa"
+},
+{
+"id": "t4064",
+"n": "ES Métlaoui",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Étoile Sportive de Métlaoui"
+},
+{
+"id": "t4065",
+"n": "CS Hammam-Lif",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Club Sportif de Hammam-Lif"
+},
+{
+"id": "t4066",
+"n": "ES Hammam Sousse",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "ES Hammam Sousse"
+},
+{
+"id": "t4067",
+"n": "JS El Omrane",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "JS El Omrane"
+},
+{
+"id": "t4068",
+"n": "PS Sakiet Eddaïer",
+"p": "TUN",
+"pais": "Túnez",
+"completo": "Progrès Sportif de Sakiet Eddaïer"
+},
+{
+"id": "t4069",
+"n": "Mamelodi Sundowns",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Mamelodi Sundowns FC"
+},
+{
+"id": "t4070",
+"n": "Orlando Pirates",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Orlando Pirates FC"
+},
+{
+"id": "t4071",
+"n": "Kaizer Chiefs",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Kaizer Chiefs FC"
+},
+{
+"id": "t4072",
+"n": "Stellenbosch",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Stellenbosch FC"
+},
+{
+"id": "t4073",
+"n": "AmaZulu",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "AmaZulu FC"
+},
+{
+"id": "t4074",
+"n": "Sekhukhune United",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Sekhukhune United FC"
+},
+{
+"id": "t4075",
+"n": "Durban City",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Durban City FC"
+},
+{
+"id": "t4076",
+"n": "Golden Arrows",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Lamontville Golden Arrows FC"
+},
+{
+"id": "t4077",
+"n": "Siwelele",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Siwelele FC"
+},
+{
+"id": "t4078",
+"n": "Polokwane City",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Polokwane City FC"
+},
+{
+"id": "t4079",
+"n": "TS Galaxy",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "TS Galaxy FC"
+},
+{
+"id": "t4080",
+"n": "Chippa United",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Chippa United FC"
+},
+{
+"id": "t4081",
+"n": "Marumo Gallants",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Marumo Gallants FC"
+},
+{
+"id": "t4082",
+"n": "Richards Bay",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Richards Bay FC"
+},
+{
+"id": "t4083",
+"n": "Kruger United",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Kruger United FC"
+},
+{
+"id": "t4084",
+"n": "Milford",
+"p": "RSA",
+"pais": "Sudáfrica",
+"completo": "Milford FC"
+},
+{
+"id": "t4085",
+"n": "Enugu Rangers",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Rangers International Football Club"
+},
+{
+"id": "t4086",
+"n": "Enyimba",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Enyimba Football Club"
+},
+{
+"id": "t4087",
+"n": "Rivers United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Rivers United Football Club"
+},
+{
+"id": "t4088",
+"n": "Shooting Stars",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Shooting Stars Sports Club"
+},
+{
+"id": "t4089",
+"n": "Kano Pillars",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Kano Pillars Football Club"
+},
+{
+"id": "t4090",
+"n": "Bendel Insurance",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Bendel Insurance Football Club"
+},
+{
+"id": "t4091",
+"n": "Plateau United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Plateau United Football Club of Jos"
+},
+{
+"id": "t4092",
+"n": "Abia Warriors",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Abia Warriors Football Club"
+},
+{
+"id": "t4093",
+"n": "Ikorodu City",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Ikorodu City Football Club"
+},
+{
+"id": "t4094",
+"n": "Nasarawa United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Nasarawa United Football Club"
+},
+{
+"id": "t4095",
+"n": "Katsina United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Katsina United Football Club"
+},
+{
+"id": "t4096",
+"n": "Kwara United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Kwara United Football Club"
+},
+{
+"id": "t4097",
+"n": "Niger Tornadoes",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Niger Tornadoes Football Club"
+},
+{
+"id": "t4098",
+"n": "Warri Wolves",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Warri Wolves Football Club"
+},
+{
+"id": "t4099",
+"n": "Barau",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Barau Football Club"
+},
+{
+"id": "t4100",
+"n": "Sporting Lagos",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Sporting Lagos Football Club"
+},
+{
+"id": "t4101",
+"n": "Doma United",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Doma United Football Club"
+},
+{
+"id": "t4102",
+"n": "Kun Khalifat",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Kun Khalifat Football Club"
+},
+{
+"id": "t4103",
+"n": "Inter Lagos",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Inter Lagos Football Club"
+},
+{
+"id": "t4104",
+"n": "Ranchers Bees",
+"p": "NGA",
+"pais": "Nigeria",
+"completo": "Ranchers Bees Football Club"
+},
+{
+"id": "t4105",
+"n": "Asante Kotoko",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Asante Kotoko Sporting Club"
+},
+{
+"id": "t4106",
+"n": "Hearts of Oak",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Accra Hearts of Oak Sporting Club"
+},
+{
+"id": "t4107",
+"n": "Medeama",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Medeama Sporting Club"
+},
+{
+"id": "t4108",
+"n": "Bibiani Gold Stars",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Bibiani GoldStars SC"
+},
+{
+"id": "t4109",
+"n": "Aduana",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Aduana Football Club"
+},
+{
+"id": "t4110",
+"n": "Dreams",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Dreams Football Club"
+},
+{
+"id": "t4111",
+"n": "Samartex",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Football Club Samartex 1996"
+},
+{
+"id": "t4112",
+"n": "Bechem United",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Bechem United Football Club"
+},
+{
+"id": "t4113",
+"n": "Berekum Chelsea",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Berekum Chelsea Football Club"
+},
+{
+"id": "t4114",
+"n": "Ashanti Gold",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Ashanti Gold SC 04"
+},
+{
+"id": "t4115",
+"n": "Karela United",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Karela United FC"
+},
+{
+"id": "t4116",
+"n": "Heart of Lions",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Heart of Lions Football Club"
+},
+{
+"id": "t4117",
+"n": "Vision",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Vision Football Club"
+},
+{
+"id": "t4118",
+"n": "Holy Stars",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Basake Holy Stars FC"
+},
+{
+"id": "t4119",
+"n": "Swedru All Blacks",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Swedru All Blacks United Football Club"
+},
+{
+"id": "t4120",
+"n": "Young Apostles",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Young Apostles FC"
+},
+{
+"id": "t4121",
+"n": "Debibi United",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Debibi United FC"
+},
+{
+"id": "t4122",
+"n": "Port City",
+"p": "GHA",
+"pais": "Ghana",
+"completo": "Port City FC"
+},
+{
+"id": "t4123",
+"n": "ASEC Mimosas",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "ASEC Mimosas"
+},
+{
+"id": "t4124",
+"n": "FC San-Pédro",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Football Club de San-Pédro"
+},
+{
+"id": "t4125",
+"n": "Stade d'Abidjan",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Stade d'Abidjan"
+},
+{
+"id": "t4126",
+"n": "Stella Club",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Stella Club d'Adjamé"
+},
+{
+"id": "t4127",
+"n": "SOA",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Société Omnisports de l'Armée"
+},
+{
+"id": "t4128",
+"n": "AFAD",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Académie de Foot Amadou Diallo de Djékanou"
+},
+{
+"id": "t4129",
+"n": "CO Korhogo",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Club omnisports de Korhogo"
+},
+{
+"id": "t4130",
+"n": "Bouaké FC",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Bouaké Football Club"
+},
+{
+"id": "t4131",
+"n": "FC Mouna",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "FC Mouna"
+},
+{
+"id": "t4132",
+"n": "SOFC Abobo",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "SOFC Abobo (Stars Olympic)"
+},
+{
+"id": "t4133",
+"n": "ES Agboville",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "ES Agboville"
+},
+{
+"id": "t4134",
+"n": "Zoman FC",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Zoman Football Club"
+},
+{
+"id": "t4135",
+"n": "US Tchologo",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "US Tchologo"
+},
+{
+"id": "t4136",
+"n": "Inova",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Inova Sporting Club Association"
+},
+{
+"id": "t4137",
+"n": "Yamoussoukro FC",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "Yamoussoukro FC"
+},
+{
+"id": "t4138",
+"n": "OFC Adiaké",
+"p": "CIV",
+"pais": "Costa de Marfil",
+"completo": "OFC Adiaké"
+},
+{
+"id": "t4139",
+"n": "Teungueth",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Teungueth Football Club Rufisque"
+},
+{
+"id": "t4140",
+"n": "Jaraaf",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association sportive et culturelle Jaraaf de Dakar"
+},
+{
+"id": "t4141",
+"n": "Génération Foot",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association sportive Génération Foot"
+},
+{
+"id": "t4142",
+"n": "Casa Sports",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Casa Sports"
+},
+{
+"id": "t4143",
+"n": "US Gorée",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Union sportive de Gorée"
+},
+{
+"id": "t4144",
+"n": "AS Pikine",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association sportive de Pikine"
+},
+{
+"id": "t4145",
+"n": "Diambars",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Diambars Football Club"
+},
+{
+"id": "t4146",
+"n": "US Ouakam",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Union sportive de Ouakam"
+},
+{
+"id": "t4147",
+"n": "La Linguère",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association sportive et culturelle La Linguère"
+},
+{
+"id": "t4148",
+"n": "Guédiawaye FC",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Guédiawaye Football Club"
+},
+{
+"id": "t4149",
+"n": "Stade de Mbour",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Stade de M'bour"
+},
+{
+"id": "t4150",
+"n": "AJEL Rufisque",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association Jeunesse Éducation et Loisirs de Rufisque"
+},
+{
+"id": "t4151",
+"n": "Wally Daan",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Wally Daan"
+},
+{
+"id": "t4152",
+"n": "Dakar Sacré-Cœur",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "AS Dakar Sacré-Cœur"
+},
+{
+"id": "t4153",
+"n": "ASC HLM",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Association sportive et culturelle HLM Dakar"
+},
+{
+"id": "t4154",
+"n": "Essamaye",
+"p": "SEN",
+"pais": "Senegal",
+"completo": "Essamaye Football Club"
+},
+{
+"id": "t4155",
+"n": "TP Mazembe",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Tout Puissant Mazembe"
+},
+{
+"id": "t4156",
+"n": "AS Vita Club",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association Sportive Vita Club"
+},
+{
+"id": "t4157",
+"n": "Aigles du Congo",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Football Club Les Aigles du Congo"
+},
+{
+"id": "t4158",
+"n": "Maniema Union",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association Sportive Maniema Union"
+},
+{
+"id": "t4159",
+"n": "Saint-Éloi Lupopo",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Football Club Saint-Éloi Lupopo"
+},
+{
+"id": "t4160",
+"n": "CS Don Bosco",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Cercle sportif Don Bosco de Lubumbashi"
+},
+{
+"id": "t4161",
+"n": "Sanga Balende",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Sa Majesté Sanga Balende"
+},
+{
+"id": "t4162",
+"n": "AS Simba",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association Sportive Simba"
+},
+{
+"id": "t4163",
+"n": "Lubumbashi Sport",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Football Club Lubumbashi Sport"
+},
+{
+"id": "t4164",
+"n": "Dauphins Noirs",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association sportive des Dauphins Noirs"
+},
+{
+"id": "t4165",
+"n": "AC Rangers",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Académic Club Rangers"
+},
+{
+"id": "t4166",
+"n": "FC Renaissance",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Football Club Renaissance du Congo"
+},
+{
+"id": "t4167",
+"n": "Céleste FC",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "FC Céleste"
+},
+{
+"id": "t4168",
+"n": "MK Étanchéité",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "FC Max Mokey Étanchéité"
+},
+{
+"id": "t4169",
+"n": "Blessing FC",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Blessing Football Club"
+},
+{
+"id": "t4170",
+"n": "AS Saint-Luc",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association Sportive Saint-Luc"
+},
+{
+"id": "t4171",
+"n": "Anges Verts",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Academy football Anges Verts"
+},
+{
+"id": "t4172",
+"n": "CS Manika",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "CS Manika"
+},
+{
+"id": "t4173",
+"n": "AS Malole",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "AS Malole"
+},
+{
+"id": "t4174",
+"n": "FC Tanganyika",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "FC Tanganyika"
+},
+{
+"id": "t4175",
+"n": "New Soger",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Association Sportive New Soger"
+},
+{
+"id": "t4176",
+"n": "AS Butras",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "AS Butras"
+},
+{
+"id": "t4177",
+"n": "Étoile du Kivu",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "FC Étoile du Kivu"
+},
+{
+"id": "t4178",
+"n": "New Jak",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "New Jak FC"
+},
+{
+"id": "t4179",
+"n": "Étoile du Congo",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Étoile du Congo"
+},
+{
+"id": "t4180",
+"n": "Novakin",
+"p": "COD",
+"pais": "RD del Congo",
+"completo": "Novakin FC"
+},
+{
+"id": "t4181",
+"n": "Al Hilal Omdurman",
+"p": "SDN",
+"pais": "Sudán",
+"completo": "Al Hilal Club"
+},
+{
+"id": "t4182",
+"n": "Simba",
+"p": "TAN",
+"pais": "Tanzania",
+"completo": "Simba Sports Club"
+},
+{
+"id": "t4183",
+"n": "Young Africans",
+"p": "TAN",
+"pais": "Tanzania",
+"completo": "Young Africans Sports Club"
+},
+{
+"id": "t4184",
+"n": "Petro de Luanda",
+"p": "ANG",
+"pais": "Angola",
+"completo": "Atlético Petróleos de Luanda"
+},
+{
+"id": "t4185",
+"n": "Wiliete",
+"p": "ANG",
+"pais": "Angola",
+"completo": "Wiliete Sport Clube"
+},
+{
+"id": "t4186",
+"n": "FC Nouadhibou",
+"p": "MTN",
+"pais": "Mauritania",
+"completo": "FC Nouadhibou"
+},
+{
+"id": "t4187",
+"n": "Horoya",
+"p": "GUI",
+"pais": "Guinea",
+"completo": "Horoya Athletic Club"
+},
+{
+"id": "t4188",
+"n": "Colombe Sportive",
+"p": "CMR",
+"pais": "Camerún",
+"completo": "Colombe Sportive du Dja et Lobo"
+},
+{
+"id": "t4189",
+"n": "Azam",
+"p": "TAN",
+"pais": "Tanzania",
+"completo": "Azam Football Club"
+},
+{
+"id": "t4190",
+"n": "Singida Black Stars",
+"p": "TAN",
+"pais": "Tanzania",
+"completo": "Singida Black Stars"
+},
+{
+"id": "t4191",
+"n": "Al Ahli Trípoli",
+"p": "LBY",
+"pais": "Libia",
+"completo": "Al Ahli Sports Club"
+},
+{
+"id": "t4192",
+"n": "Real Bamako",
+"p": "MLI",
+"pais": "Malí",
+"completo": "Association Sportive du Real Bamako"
+},
+{
+"id": "t4193",
+"n": "Black Bulls",
+"p": "MOZ",
+"pais": "Mozambique",
+"completo": "Associação Black Bulls"
+},
+{
+"id": "t4194",
+"n": "ASKO Kara",
+"p": "TOG",
+"pais": "Togo",
+"completo": "ASKO Kara"
+},
+{
+"id": "t4195",
+"n": "Primeiro de Agosto",
+"p": "ANG",
+"pais": "Angola",
+"completo": "Clube Desportivo Primeiro de Agosto"
+},
+{
+"id": "t4196",
+"n": "Red Arrows",
+"p": "ZAM",
+"pais": "Zambia",
+"completo": "Red Arrows Football Club"
+}
+]
+}
