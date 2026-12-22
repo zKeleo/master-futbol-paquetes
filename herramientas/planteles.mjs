@@ -89,7 +89,9 @@ function fichaJug(x){
   if(s)o.s=[s,sg];return o;
 }
 
-const clubes=JSON.parse(fs.readFileSync('para-planteles.json','utf8')).clubes.filter(c=>!SOLO.length||SOLO.includes(c.p));
+// títulos puestos a mano, para los clubes que no se encuentran por el nombre
+const TIT=JSON.parse(fs.readFileSync('planteles/titulos.json','utf8')),ANTES=fs.existsSync('planteles/planteles.json')?JSON.parse(fs.readFileSync('planteles/planteles.json','utf8')).clubes:{};
+const clubes=JSON.parse(fs.readFileSync('para-planteles.json','utf8')).clubes.filter(c=>SOLO[0]==='TITULOS'?TIT[c.id]:!SOLO.length||SOLO.includes(c.p));
 const P={},D=new Map();
 // un artículo es de un solo club: si dos lo piden, se lo queda el que más se le parece
 function anota(c,w,r){const js=plantelDe(r.x),a=P[c.id],q=puntaje(c,r.t,r.x),k=w+':'+r.t,d=D.get(k);if(d&&d.id!==c.id){if(d.q>=q)return;delete P[d.id];}
@@ -117,8 +119,9 @@ async function wikidata(){
 }
 async function main(){
   dice(`${clubes.length} clubes`);
-  await pasada('en',c=>c.w||c.completo||c.n);await pasada('en',c=>/\bF\.?C\.?\b|club/i.test(c.n)?c.n:c.n+' FC');await pasada('es',c=>c.completo||c.n);
-  await busca('en');await busca('es');
+  {const l=clubes.filter(c=>TIT[c.id]);if(l.length){const r=await textos('en',l.map(c=>TIT[c.id]));for(const c of l){const x=r[TIT[c.id]];if(x)anota(c,'en',x);else dice('sin título: '+TIT[c.id]);}}}
+  if(SOLO[0]!=='TITULOS'){await pasada('en',c=>c.w||c.completo||c.n);await pasada('en',c=>/\bF\.?C\.?\b|club/i.test(c.n)?c.n:c.n+' FC');await pasada('es',c=>c.completo||c.n);
+  await busca('en');await busca('es');}
   for(const c of clubes)P[c.id]=P[c.id]||{w:null,t:null,j:[]};
   // el artículo en español suele traer la fecha de nacimiento al lado de cada jugador
   const E={};{const l=clubes.filter(c=>P[c.id].w==='en'),es={};for(const g of trozos(l,50)){const j=await api('en',{action:'query',prop:'langlinks',lllang:'es',lllimit:'500',titles:g.map(c=>P[c.id].t).join('|')});for(const p of j.query&&j.query.pages||[])if(p.langlinks&&p.langlinks[0])es[p.title]=p.langlinks[0].title;}
@@ -138,6 +141,8 @@ async function main(){
   const raro=clubes.filter(c=>P[c.id].t&&!base(P[c.id].t).includes(base(c.n).split(' ').pop())).map(c=>`${c.p} ${c.n} -> ${P[c.id].t}`),an={};for(const c of clubes)an[P[c.id].y||'?']=(an[P[c.id].y||'?']||0)+1;
   // de los que tienen artículo pero no se les leyó el plantel, un pedazo para ver cómo está escrito
   const vacios=clubes.filter(c=>P[c.id].x0).slice(0,60).map(c=>{const x=P[c.id].x0,i=x.search(/^=+\s*(?:current squad|first[- ]team|squad|players|plantilla|plantel|jugadores)/im);return`--- ${c.n} (${P[c.id].t})\n${i<0?'(sin sección de plantel)':x.slice(i,i+500)}`;});
+  // lo que no se pidió queda como estaba; un plantel nuevo vacío no pisa uno que ya había
+  for(const k in ANTES)if(!out.clubes[k]||out.clubes[k].j.length<ANTES[k].j.length*.6)out.clubes[k]=ANTES[k];
   fs.writeFileSync('planteles/planteles.json',JSON.stringify(out));
   fs.writeFileSync('planteles/informe.txt',[...LOG,'',...Object.entries(porP).map(([p,r])=>`${p}: ${r[1]}/${r[0]} clubes, ${r[2]} jugadores, ${r[3]} con nacimiento${r[4].length?'. Faltan: '+r[4].join(', '):''}`),'','Años: '+JSON.stringify(an),'','Nombre distinto:',...raro,'','Vacíos:',...vacios].join('\n'));
 }
