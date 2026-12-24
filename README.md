@@ -6,6 +6,6 @@ Paquetes de datos para el juego [Master Fútbol](https://zkeleo.github.io/master
 - `paquetes.json`: la lista que lee el juego (nombre, peso y cantidad de clubes).
 - `para-armar.json`: copia de trabajo para la página que baja los escudos que faltan. No se usa en el juego.
 
-Datos: Wikipedia (CC BY-SA 4.0), temporada 2026.
+Datos: Wikipedia (CC BY-SA 4.0), temporada 2026. Partidos, goles y puestos de los jugadores completados con datos de Transfermarkt, a través de [salimt/football-datasets](https://github.com/salimt/football-datasets) y [dcaribou/transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets), y con FBref para Uruguay.
 
 Los nombres y escudos pertenecen a sus clubes. Este repositorio es un proyecto de aficionados, sin relación con los clubes ni con las federaciones.
