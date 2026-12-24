@@ -3,18 +3,18 @@
   {
    "nombre": "Sudamérica",
    "archivo": "sudamerica.json",
-   "bytes": 2630862,
+   "bytes": 2632427,
    "clubes": 352,
    "paises": 10,
-   "actualizado": "2026-12-23 v54"
+   "actualizado": "2026-12-24 v55"
   },
   {
    "nombre": "Europa",
    "archivo": "europa.json",
-   "bytes": 4750926,
+   "bytes": 4751345,
    "clubes": 610,
    "paises": 22,
-   "actualizado": "2026-12-23 v54",
+   "actualizado": "2026-12-24 v55",
    "muro": [
     [
      "#f00000",
