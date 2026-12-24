@@ -173,10 +173,10 @@
   {
    "nombre": "Norteamérica",
    "archivo": "norteamerica.json",
-   "bytes": 1285077,
+   "bytes": 1286792,
    "clubes": 187,
    "paises": 10,
-   "actualizado": "2026-12-22 v35",
+   "actualizado": "2026-12-24 v58",
    "muro": [
     [
      "#ffe14d",
@@ -333,10 +333,10 @@
   {
    "nombre": "Asia y Oceanía",
    "archivo": "asia.json",
-   "bytes": 2308799,
+   "bytes": 2311528,
    "clubes": 289,
    "paises": 12,
-   "actualizado": "2026-12-22 v35",
+   "actualizado": "2026-12-24 v58",
    "muro": [
     [
      "#0000df",
@@ -493,10 +493,10 @@
   {
    "nombre": "África",
    "archivo": "africa.json",
-   "bytes": 1362169,
+   "bytes": 1363214,
    "clubes": 196,
    "paises": 10,
-   "actualizado": "2026-12-22 v35",
+   "actualizado": "2026-12-24 v58",
    "muro": [
     [
      "#cc0000",
