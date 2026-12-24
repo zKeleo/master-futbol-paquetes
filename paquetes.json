@@ -3,18 +3,18 @@
   {
    "nombre": "Sudamérica",
    "archivo": "sudamerica.json",
-   "bytes": 2641715,
+   "bytes": 2641719,
    "clubes": 352,
    "paises": 10,
-   "actualizado": "2026-12-24 v58"
+   "actualizado": "2026-12-24 v59"
   },
   {
    "nombre": "Europa",
    "archivo": "europa.json",
-   "bytes": 4756575,
+   "bytes": 4756574,
    "clubes": 610,
    "paises": 22,
-   "actualizado": "2026-12-24 v58",
+   "actualizado": "2026-12-24 v59",
    "muro": [
     [
      "#f00000",
@@ -173,10 +173,10 @@
   {
    "nombre": "Norteamérica",
    "archivo": "norteamerica.json",
-   "bytes": 1286792,
+   "bytes": 1286794,
    "clubes": 187,
    "paises": 10,
-   "actualizado": "2026-12-24 v58",
+   "actualizado": "2026-12-24 v59",
    "muro": [
     [
      "#ffe14d",
@@ -336,7 +336,7 @@
    "bytes": 2311528,
    "clubes": 289,
    "paises": 12,
-   "actualizado": "2026-12-24 v58",
+   "actualizado": "2026-12-24 v59",
    "muro": [
     [
      "#0000df",
@@ -496,7 +496,7 @@
    "bytes": 1363214,
    "clubes": 196,
    "paises": 10,
-   "actualizado": "2026-12-24 v58",
+   "actualizado": "2026-12-24 v59",
    "muro": [
     [
      "#cc0000",
